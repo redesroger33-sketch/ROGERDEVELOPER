@@ -1,0 +1,309 @@
+{
+ "id": "2026-11-29-rinoncitos-al-vino",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-11-29_rinoncitos_al_vino.mp4",
+ "fecha": "29 NOV 2026",
+ "seccion": "CLÁSICO CRIOLLO",
+ "titular": [
+  "RIÑONCITOS AL VINO:",
+  "¡EL AMOR PROHIBIDO!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:rinones_guiso|RIÑONCITOS AL VINO",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un plato de valientes: ¡*riñoncitos al vino*!",
+   "voz": "¡Hola, cocineros! Hoy, un plato de valientes: ¡riñoncitos al vino!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:rinones_guiso|RIÑONCITOS AL VINO"
+  },
+  {
+   "quien": "tito",
+   "texto": "El *gran chef* cuenta que a los *diez años* los compraba con su *propina* y corría a cocinarlos.",
+   "voz": "Gastón Acurio cuenta que a los diez años los compraba con su propina, y corría a cocinarlos.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "SU AMOR PROHIBIDO",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y por qué *prohibido*, chef?",
+   "voz": "¿Y por qué prohibido, chef?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Porque en su casa los riñones *no eran bienvenidos*… ¡así que se los comía *todos* él solito!",
+   "voz": "Porque en su casa los riñones no eran bienvenidos… ¡así que se los comía todos él solito!",
+   "expr": {
+    "tito": "laugh",
+    "rosita": "laugh"
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Igualito que yo con la *torta* de cumpleaños de mi hermano!",
+   "voz": "¡Igualito que yo con la torta de cumpleaños de mi hermano!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para cuatro: *un kilo* de riñones de novillo, *los más chicos*.",
+   "voz": "Para cuatro: un kilo de riñones de novillo, los más chicos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:rinon_crudo|1 KG DE RIÑONES"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y además: *dos tazas* de cebolla roja en tiras finas, ajo, mantequilla, *una cucharada* de harina, *un vaso* de vino tinto y perejil.",
+   "voz": "Y además: dos tazas de cebolla roja en tiras finas, ajo, mantequilla, una cucharada de harina, un vaso de vino tinto, y perejil.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:cebolla_roja_2,mantequilla,vino_tinto|2 TAZAS CEBOLLA|MANTEQUILLA|1 VASO DE VINO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: remoja los riñones *una hora* en agua con un chorro de *vinagre* y un puñado de sal.",
+   "voz": "Paso uno: remoja los riñones una hora en agua, con un chorro de vinagre y un puñado de sal.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:rinon_crudo|PASO 1: REMOJAR 1 HORA",
+   "tarjeta": {
+    "label": "REMOJO",
+    "valor": "AGUA + VINAGRE + SAL",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Lávalos, ábrelos y quítales los *nervios* y la grasa de adentro. Córtalos en trozos medianos.",
+   "voz": "Lávalos, ábrelos, y quítales los nervios y la grasa de adentro. Córtalos en trozos medianos.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: mantequilla en la sartén, y los riñones con ajo, sal y pimienta. ¡A fuego *fuerte*, solo *un minuto*! Y los retiras.",
+   "voz": "Paso dos: mantequilla en la sartén, y los riñones con ajo, sal y pimienta. ¡A fuego fuerte, solo un minuto! Y los retiras.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 2: 1 MINUTO",
+   "tarjeta": {
+    "label": "FUEGO FUERTE",
+    "valor": "¡SOLO 1 MINUTO!",
+    "delay": 4.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Anotado: *fuego fuerte* y un minutito, nada más!",
+   "voz": "¡Anotado: fuego fuerte, y un minutito, nada más!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: en la misma sartén, la cebolla con otro trozo de mantequilla.",
+   "voz": "Paso tres: en la misma sartén, la cebolla con otro trozo de mantequilla.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:cebolla_roja_2|PASO 3: LA CEBOLLA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Agrega ajo, sal, pimienta, comino, una pizca de *azúcar* y la harina. Un minuto más… ¡y el *vino tinto*!",
+   "voz": "Agrega ajo, sal, pimienta, comino, una pizca de azúcar, y la harina. Un minuto más… ¡y el vino tinto!",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:vino_tinto|¡EL VINO TINTO!"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y el vino es para la sartén… o para el cocinero?",
+   "voz": "¿Y el vino es para la sartén… o para el cocinero?",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Para la sartén, Beto! Cuando rompa a hervir, regresa los riñones y cocina *tres minutos* más.",
+   "voz": "¡Para la sartén, Beto! Cuando rompa a hervir, regresa los riñones, y cocina tres minutos más.",
+   "expr": {
+    "tito": "happy",
+    "beto": "sad"
+   },
+   "fuego": true,
+   "pantalla": "foto:rinones_guiso|PASO 4: 3 MINUTOS",
+   "tarjeta": {
+    "label": "AL FINAL",
+    "valor": "3 MINUTOS MÁS",
+    "delay": 3.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Termina con un buen puñado de *perejil* picado. ¡Listo!",
+   "voz": "Termina con un buen puñado de perejil picado. ¡Listo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "foto:perejil|+ PEREJIL"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que son ricos en *proteínas* y *hierro*, y bajos en grasa.",
+   "voz": "La nutricionista del programa dice que son ricos en proteínas y hierro, y bajos en grasa.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:rinones_guiso_3|PROTEÍNA + HIERRO",
+   "tarjeta": {
+    "label": "RIÑONCITOS",
+    "valor": "PROTEÍNA + HIERRO",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: acompáñalos con un *puré de papa amarilla* casero, con *bastante mantequilla*.",
+   "voz": "Y el secreto de Gastón: acompáñalos con un puré de papa amarilla casero, con bastante mantequilla.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "foto:pure_papa|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "PURÉ DE PAPA AMARILLA",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:rinones_guiso|¡A LA MESA!"
+  }
+ ]
+}

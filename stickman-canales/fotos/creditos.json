@@ -1582,5 +1582,53 @@
   "autor": "Mmaua1",
   "lic": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Traditional_Boiled_Cassava.jpg"
+ },
+ "rinones_guiso": {
+  "title": "File:Riñones al Jerez.jpg",
+  "autor": "Juan Emilio Prades Bel",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ri%C3%B1ones_al_Jerez.jpg"
+ },
+ "rinones_guiso_2": {
+  "title": "File:Riñones al jugo.jpg",
+  "autor": "Martha Astroña Escobar",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ri%C3%B1ones_al_jugo.jpg"
+ },
+ "rinones_guiso_3": {
+  "title": "File:Riñones al jerez.jpg",
+  "autor": "https://www.flickr.com/photos/bocadorada/",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ri%C3%B1ones_al_jerez.jpg"
+ },
+ "rinon_crudo": {
+  "title": "File:BeefKidney-nyrky.jpg",
+  "autor": "Kagor",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BeefKidney-nyrky.jpg"
+ },
+ "vino_tinto": {
+  "title": "File:Wine being poured into a glass.jpg",
+  "autor": "Fabio Ingrosso",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wine_being_poured_into_a_glass.jpg"
+ },
+ "perejil": {
+  "title": "File:Perejil (Petroselinum crispum).jpg",
+  "autor": "Horacio Cambeiro",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Perejil_(Petroselinum_crispum).jpg"
+ },
+ "pure_papa": {
+  "title": "File:MashedPotatoes.jpg",
+  "autor": "Renee Comet (photographer)",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:MashedPotatoes.jpg"
+ },
+ "mantequilla": {
+  "title": "File:Butter block.JPG",
+  "autor": "Meanos",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Butter_block.JPG"
  }
 }
