@@ -1,0 +1,315 @@
+{
+ "id": "2026-11-30-tallarin-rojo",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-11-30_tallarin_rojo.mp4",
+ "fecha": "30 NOV 2026",
+ "seccion": "CLÁSICO CASERO",
+ "titular": [
+  "TALLARÍN ROJO:",
+  "¡CON POLLO!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:tallarin_rojo|TALLARÍN ROJO CON POLLO",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un clásico de casa: ¡*tallarín rojo con pollo*!",
+   "voz": "¡Hola, cocineros! Hoy, un clásico de casa: ¡tallarín rojo con pollo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:tallarin_rojo|TALLARÍN ROJO CON POLLO"
+  },
+  {
+   "quien": "tito",
+   "texto": "El *gran chef* dice que los *fideos* nunca faltan en la cocina peruana, y compartió esta receta casera.",
+   "voz": "Gastón Acurio dice que los fideos nunca faltan en la cocina peruana, y compartió esta receta casera.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "RECETA CASERA",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Chef, yo también tengo una receta casera de fideos: *tres minutos* y agua caliente!",
+   "voz": "¡Chef, yo también tengo una receta casera de fideos: tres minutos y agua caliente!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Eso no cuenta, Beto! Aquí hay salsa de verdad.",
+   "voz": "¡Eso no cuenta, Beto! Aquí hay salsa de verdad.",
+   "expr": {
+    "tito": "laugh",
+    "beto": "sad"
+   },
+   "pose": {
+    "tito": "point"
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para cuatro: *un pollo chico* cortado en cuatro presas.",
+   "voz": "Para cuatro: un pollo chico, cortado en cuatro presas.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:pollo_presas|1 POLLO EN 4 PRESAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La salsa: *dos tazas* de cebolla roja, *dos cucharadas* de ajo, *un cuarto de taza* de ají panca licuado…",
+   "voz": "La salsa: dos tazas de cebolla roja, dos cucharadas de ajo, un cuarto de taza de ají panca licuado…",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:cebolla_roja_2,ajo_0,aji_panca|2 TAZAS CEBOLLA|2 CDAS AJO|¼ TAZA AJÍ PANCA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "…*dos tazas* de tomate licuado, *una taza* de zanahoria rallada, *dos hojas* de laurel y *un hongo seco*.",
+   "voz": "…dos tazas de tomate licuado, una taza de zanahoria rallada, dos hojas de laurel, y un hongo seco.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:tomate_1,zanahoria,laurel|2 TAZAS TOMATE|1 TAZA ZANAHORIA|2 HOJAS LAUREL"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: dora las presas con sal y pimienta en una olla, y retíralas.",
+   "voz": "Paso uno: dora las presas con sal y pimienta en una olla, y retíralas.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:pollo_presas|PASO 1: DORAR LAS PRESAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: en la *misma olla*, suda la cebolla *cinco minutos*, y el ajo *dos minutos* más.",
+   "voz": "Paso dos: en la misma olla, suda la cebolla cinco minutos, y el ajo dos minutos más.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 2: CEBOLLA Y AJO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Agrega el ají panca. A los cinco minutos, el *tomate licuado* con la *zanahoria* rallada.",
+   "voz": "Agrega el ají panca. A los cinco minutos, el tomate licuado con la zanahoria rallada.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "fotos:aji_panca,tomate_1,zanahoria|AJÍ PANCA|TOMATE|ZANAHORIA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: el laurel y el *hongo seco*. Deja cocer un buen rato, a *fuego lento*.",
+   "voz": "Paso tres: el laurel y el hongo seco. Deja cocer un buen rato, a fuego lento.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:hongo_seco|PASO 3: LAUREL + HONGO SECO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y qué hago mientras, chef?",
+   "voz": "¿Y qué hago mientras, chef?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Raspa el fondo de la olla, para que *no se queme*!",
+   "voz": "¡Raspa el fondo de la olla, para que no se queme!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "RASPA EL FONDO",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: regresa las presas para que terminen de cocinarse. Si quieres, unas *arvejas*. Y prueba la sal.",
+   "voz": "Paso cuatro: regresa las presas para que terminen de cocinarse. Si quieres, unas arvejas. Y prueba la sal.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:arvejas|PASO 4: + ARVEJAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Ese *olorcito* ya llegó hasta la sala, chef!",
+   "voz": "¡Ese olorcito ya llegó hasta la sala, chef!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Al final: los fideos que más te gusten, la salsa, las presas encima… ¡y *más salsa*!",
+   "voz": "Al final: los fideos que más te gusten, la salsa, las presas encima… ¡y más salsa!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "foto:tallarin_rojo|¡Y MÁS SALSA!"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que la *zanahoria* aporta vitaminas *A, B y C*, y *fibra*.",
+   "voz": "La nutricionista del programa dice que la zanahoria aporta vitaminas A, B y C, y fibra.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:zanahoria|ZANAHORIA",
+   "tarjeta": {
+    "label": "ZANAHORIA",
+    "valor": "VITAMINAS A · B · C",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: un puñado de *queso rallado* encima… o, si hay hambre, ¡unas *papas a la huancaína* al lado!",
+   "voz": "Y el secreto de Gastón: un puñado de queso rallado encima… o, si hay hambre, ¡unas papas a la huancaína al lado!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "fotos:parmesano,huancaina|QUESO RALLADO|PAPA A LA HUANCAÍNA",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "QUESO O HUANCAÍNA",
+    "delay": 3.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Chef, yo siempre tengo hambre! ¡Las dos cosas, por favor!",
+   "voz": "¡Chef, yo siempre tengo hambre! ¡Las dos cosas, por favor!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:tallarin_rojo|¡A LA MESA!"
+  }
+ ]
+}
