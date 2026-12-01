@@ -1,0 +1,303 @@
+{
+ "id": "2026-12-01-ensalada-navidena",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-01_ensalada_navidena.mp4",
+ "fecha": "1 DIC 2026",
+ "seccion": "ESPECIAL NAVIDAD",
+ "titular": [
+  "ENSALADA NAVIDEÑA:",
+  "¡LA RECETA DE MAMÁ!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:familia_mesa|ENSALADA NAVIDEÑA",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Ya es *diciembre*, y hoy traemos una receta de familia: ¡la *ensalada navideña*!",
+   "voz": "¡Hola, cocineros! Ya es diciembre, y hoy traemos una receta de familia: ¡la ensalada navideña!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:familia_mesa|ENSALADA NAVIDEÑA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta de la *mamá* del *gran chef*. Él cuenta que ella no se emocionaba con la cocina en todo el año…",
+   "voz": "Es la receta de la mamá de Gastón Acurio. Él cuenta que ella no se emocionaba con la cocina en todo el año…",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "LA RECETA DE SU MAMÁ",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "…pero en Navidad entraba *entusiasmada* a preparar esta ensalada, ¡el *tesoro* de la mesa!",
+   "voz": "…pero en Navidad entraba entusiasmada a preparar esta ensalada, ¡el tesoro de la mesa!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Dice que era un manjar que dejaba al *pavo* en la *indiferencia*.",
+   "voz": "Dice que era un manjar que dejaba al pavo en la indiferencia.",
+   "expr": {
+    "rosita": "surprised",
+    "tito": "laugh"
+   },
+   "pantalla": "foto:pavo_navidad|¿Y EL PAVO?"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Pobre pavo! ¡Todo el año engordando para que nadie lo mire!",
+   "voz": "¡Pobre pavo! ¡Todo el año engordando para que nadie lo mire!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "rosita",
+   "texto": "Necesitas solo cuatro cosas: *dos paltas*, cremosas pero no muy maduras, para picarlas sin que se hagan puré.",
+   "voz": "Necesitas solo cuatro cosas: dos paltas, cremosas pero no muy maduras, para picarlas sin que se hagan puré.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:palta|2 PALTAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Dos choclos* serranos grandes, desgranados, y *dos tazas* de piña dulce y jugosa.",
+   "voz": "Dos choclos serranos grandes, desgranados, y dos tazas de piña dulce y jugosa.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:choclo,pina|2 CHOCLOS|2 TAZAS DE PIÑA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y *una taza* de mayonesa casera, bien espesa.",
+   "voz": "Y una taza de mayonesa casera, bien espesa.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "foto:mayonesa|1 TAZA DE MAYONESA CASERA"
+  },
+  {
+   "quien": "tito",
+   "texto": "La mayonesa se hace con *huevos*, aceite, sal, gotitas de *limón*, un toque de *mostaza* y pimienta.",
+   "voz": "La mayonesa se hace con huevos, aceite, sal, gotitas de limón, un toque de mostaza, y pimienta.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "lista:MAYONESA CASERA|Huevos y aceite|Sal y pimienta|Gotitas de limón|Un toque de mostaza"
+  },
+  {
+   "quien": "tito",
+   "texto": "El gran chef dice que la palta, el choclo y la piña son *súper alimentos*, y que comprarlos apoya a los *pequeños productores* del Perú.",
+   "voz": "Gastón dice que la palta, el choclo y la piña son súper alimentos, y que comprarlos apoya a los pequeños productores del Perú.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pantalla": "foto:choclo|PEQUEÑOS PRODUCTORES",
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "APOYA AL PRODUCTOR",
+    "delay": 3.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: en un bol, el choclo desgranado, la piña *picada finita* y la mayonesa.",
+   "voz": "Paso uno: en un bol, el choclo desgranado, la piña picada finita, y la mayonesa.",
+   "expr": {
+    "tito": "serious",
+    "beto": "happy"
+   },
+   "pantalla": "foto:pina|PASO 1: CHOCLO + PIÑA + MAYONESA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: condimenta y mezcla.",
+   "voz": "Paso dos: condimenta y mezcla.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: la palta en *cubos*, y vuelves a mezclar… ¡con *delicadeza*!",
+   "voz": "Paso tres: la palta en cubos, y vuelves a mezclar… ¡con delicadeza!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:palta|PASO 3: CON DELICADEZA"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Con delicadeza? Chef, ¡yo mezclo como si estuviera batiendo *chicha*!",
+   "voz": "¿Con delicadeza? Chef, ¡yo mezclo como si estuviera batiendo chicha!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Así se te hace puré la palta, Beto! Despacito. ¡Y listo!",
+   "voz": "¡Así se te hace puré la palta, Beto! Despacito. ¡Y listo!",
+   "expr": {
+    "tito": "laugh",
+    "beto": "sad"
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa recomienda *tres frutas* y *dos porciones* de verdura al día, y aprovechar los productos de *estación*.",
+   "voz": "La nutricionista del programa recomienda tres frutas y dos porciones de verdura al día, y aprovechar los productos de estación.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:ensalada_frutas|FRUTAS + VERDURAS",
+   "tarjeta": {
+    "label": "CADA DÍA",
+    "valor": "3 FRUTAS + 2 VERDURAS",
+    "delay": 3.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: también puedes agregar *duraznos al jugo*, pechuga de pavo cocida, *tocino* delgado y *huevo* cocido, todo picado.",
+   "voz": "Y el secreto de Gastón: también puedes agregar duraznos al jugo, pechuga de pavo cocida, tocino delgado, y huevo cocido, todo picado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "fotos:duraznos,huevo_duro|DURAZNOS|HUEVO COCIDO",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "+ DURAZNO · PAVO · HUEVO",
+    "delay": 3.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Ahí sí! ¡El pavo vuelve a la fiesta!",
+   "voz": "¡Ahí sí! ¡El pavo vuelve a la fiesta!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:beto"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:familia_mesa|¡FELIZ DICIEMBRE!"
+  }
+ ]
+}
