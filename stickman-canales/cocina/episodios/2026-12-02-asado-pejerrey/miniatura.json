@@ -1,0 +1,4 @@
+{"canal":"cocina","banda":"SECRETOS DE UN CHEF PERUANO","titulo":["ASADO PEJERREY","¡NO ES PESCADO!"],"programa":["COCINA","STICKMAN"],
+ "fondo1":"FFF1DC","fondo2":"FFD7A8","locutor":"tito","elenco":["rosita","tito","beto"],"foto":"asado_pure","marco":"E63946",
+ "estados":{"rosita":{"pose":"up","expr":"surprised"},"tito":{"pose":"rest","expr":"happy"},"beto":{"pose":"shrug","expr":"surprised"}},
+ "fx":["stars:tito"],"sello":{"texto":"¡ES UN GUISO!","size":46,"x":880,"y":800},"franja":"EL SECRETO DEL GRAN CHEF"}

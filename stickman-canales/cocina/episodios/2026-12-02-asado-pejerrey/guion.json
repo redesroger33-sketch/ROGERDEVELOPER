@@ -1,0 +1,306 @@
+{
+ "id": "2026-12-02-asado-pejerrey",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-02_asado_pejerrey.mp4",
+ "fecha": "2 DIC 2026",
+ "seccion": "CLÁSICO CASERO",
+ "titular": [
+  "ASADO PEJERREY:",
+  "¡NO ES PESCADO!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:asado_pure|ASADO PEJERREY",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un guiso de casa: ¡el *asado pejerrey*!",
+   "voz": "¡Hola, cocineros! Hoy, un guiso de casa: ¡el asado pejerrey!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:asado_pure|ASADO PEJERREY"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿*Pejerrey*? Chef, ¿y dónde está el *pescado*?",
+   "voz": "¿Pejerrey? Chef, ¿y dónde está el pescado?",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4,
+   "pantalla": "foto:pescado_fresco|¿Y EL PESCADO?"
+  },
+  {
+   "quien": "tito",
+   "texto": "¡No hay pescado, Beto! Es un *corte de res*. El *gran chef* explica que en realidad es un *guisado*.",
+   "voz": "¡No hay pescado, Beto! Es un corte de res. Gastón Acurio explica que en realidad es un guisado.",
+   "expr": {
+    "tito": "happy",
+    "beto": "sad"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:carne_res_0|CORTE DE RES",
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "¡ES UN GUISADO!",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso uno, *dos horas antes*: un cuarto de taza de sal en *dos litros* de agua, y ahí sumerges el corte entero.",
+   "voz": "Paso uno, dos horas antes: un cuarto de taza de sal en dos litros de agua, y ahí sumerges el corte entero.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "lista:PASO 1: SALMUERA|2 horas antes|¼ de taza de sal|2 litros de agua|El corte entero"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: en una olla ancha de fondo grueso, dora el asado con un chorro de aceite, a *fuego suave*, por todos lados. Y lo retiras.",
+   "voz": "Paso dos: en una olla ancha de fondo grueso, dora el asado con un chorro de aceite, a fuego suave, por todos lados. Y lo retiras.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:carne_res_0|PASO 2: DORAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: *dos cebollas*, una roja y una blanca, a fuego *muy lento*, hasta que se vean frágiles.",
+   "voz": "Paso tres: dos cebollas, una roja y una blanca, a fuego muy lento, hasta que se vean frágiles.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:cebolla_roja_2|PASO 3: 2 CEBOLLAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Agrega *una cucharada* de ajo y *dos cucharadas* de ají panca licuado. Suda hasta que desprenda un *aroma amable*.",
+   "voz": "Agrega una cucharada de ajo y dos cucharadas de ají panca licuado. Suda hasta que desprenda un aroma amable.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "fotos:ajo_0,aji_panca|1 CDA AJO|2 CDAS AJÍ PANCA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Mientras, licúa *una zanahoria* rallada, *un pimiento* rojo y *cuatro tomates*.",
+   "voz": "Mientras, licúa una zanahoria rallada, un pimiento rojo y cuatro tomates.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "fotos:zanahoria,pimiento_zanahoria,tomate_1|1 ZANAHORIA|1 PIMIENTO|4 TOMATES"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: regresa el asado a la olla, un chorro del *vino* que más te guste, y el licuado.",
+   "voz": "Paso cuatro: regresa el asado a la olla, un chorro del vino que más te guste, y el licuado.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:vino_tinto|PASO 4: VINO + LICUADO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Una hoja de *laurel*, una rama de *romero*, una de perejil, y una pizca de orégano y de comino.",
+   "voz": "Una hoja de laurel, una rama de romero, una de perejil, y una pizca de orégano y de comino.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:laurel,romero,oregano|LAUREL|ROMERO|ORÉGANO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Cubre con un poco de *caldo* o agua.",
+   "voz": "Cubre con un poco de caldo, o agua.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Y cocina a fuego *muy lento* unos *cuarenta y cinco minutos*, hasta que la carne esté suave, pero con cierta *firmeza*.",
+   "voz": "Y cocina a fuego muy lento unos cuarenta y cinco minutos, hasta que la carne esté suave, pero con cierta firmeza.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "FUEGO MUY LENTO",
+    "valor": "45 MINUTOS",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Cuarenta y cinco minutos? ¡Chef, mi estómago ya está guisando solito!",
+   "voz": "¿Cuarenta y cinco minutos? ¡Chef, mi estómago ya está guisando solito!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "fuego": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "Mientras, el puré: papas amarillas cocidas, con piel, pasadas *calientes* por el prensapapas. Luego leche, y *mantequilla generosa*.",
+   "voz": "Mientras, el puré: papas amarillas cocidas, con piel, pasadas calientes por el prensapapas. Luego leche, y mantequilla generosa.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:prensapapas,pure_papa|PRENSAPAPAS|PURÉ"
+  },
+  {
+   "quien": "tito",
+   "texto": "Al final, *corta* el asado y regrésalo a su jugo, para que se mantenga caliente.",
+   "voz": "Al final, corta el asado y regrésalo a su jugo, para que se mantenga caliente.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "foto:asado_pure|CORTA Y A SU JUGO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Sírvelo como quieras: solo, con puré, con ensalada, salsa criolla o arroz blanco.",
+   "voz": "Sírvelo como quieras: solo, con puré, con ensalada, salsa criolla, o arroz blanco.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:pure_papa,salsa_criolla,arroz_blanco_0|PURÉ|SALSA CRIOLLA|ARROZ"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y la nutricionista del programa dice que es el corte con *menos grasa*, y aporta *hierro* y vitaminas del grupo *B*.",
+   "voz": "Y la nutricionista del programa dice que es el corte con menos grasa, y aporta hierro y vitaminas del grupo B.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:asado_pure|HIERRO + VITAMINAS B",
+   "tarjeta": {
+    "label": "ASADO PEJERREY",
+    "valor": "MENOS GRASA + HIERRO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: en su casa lo servían sobre una fuente de *tallarines con mantequilla* y un puñado de *queso rallado*.",
+   "voz": "Y el secreto de Gastón: en su casa lo servían sobre una fuente de tallarines con mantequilla, y un puñado de queso rallado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "fotos:mantequilla,parmesano|MANTEQUILLA|QUESO RALLADO",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "SOBRE TALLARINES",
+    "delay": 3.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:asado_pure|¡A LA MESA!"
+  }
+ ]
+}
