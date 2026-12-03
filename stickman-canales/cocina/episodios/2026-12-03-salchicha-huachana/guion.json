@@ -1,0 +1,328 @@
+{
+ "id": "2026-12-03-salchicha-huachana",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-03_salchicha_huachana.mp4",
+ "fecha": "3 DIC 2026",
+ "seccion": "DESAYUNO PERUANO",
+ "titular": [
+  "SALCHICHA HUACHANA:",
+  "¡DESAYUNO DE DOMINGO!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:revuelto_huachana|SALCHICHA DOMINGUERA",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, desayuno de domingo: ¡*salchicha huachana* con huevo y yuca!",
+   "voz": "¡Hola, cocineros! Hoy, desayuno de domingo: ¡salchicha huachana con huevo y yuca!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:revuelto_huachana|SALCHICHA DOMINGUERA"
+  },
+  {
+   "quien": "tito",
+   "texto": "El *gran chef* cuenta que en su casa el desayuno del domingo es un *ritual*: pancitos, café de *Puno*, queso de *Huarochirí*, jamones del norte hechos por *manos artesanas*…",
+   "voz": "Gastón Acurio cuenta que en su casa el desayuno del domingo es un ritual: pancitos, café de Puno, queso de Huarochirí, jamones del norte hechos por manos artesanas…",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pantalla": "fotos:pan_frances,cafe_taza,queso_fresco|PANCITOS|CAFÉ|QUESO",
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "EL RITUAL DEL DOMINGO",
+    "delay": 3.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "…y dice que es una oportunidad hermosa para *unir a la familia*, olvidar las penas y *sonreírle a la vida*.",
+   "voz": "…y dice que es una oportunidad hermosa para unir a la familia, olvidar las penas, y sonreírle a la vida.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "foto:familia_mesa|UNIR A LA FAMILIA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y la *salchicha huachana* es una de sus favoritas!",
+   "voz": "¡Y la salchicha huachana es una de sus favoritas!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:salchicha_huacho|SALCHICHA DE HUACHO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡La mía también! Aunque yo la desayuno, la almuerzo *y* la ceno.",
+   "voz": "¡La mía también! Aunque yo la desayuno, la almuerzo, y la ceno.",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para cuatro, solo tres ingredientes: *ocho huevos*, *dos tazas* de yuca frita en dados, y *cuatro salchichas* de Huacho.",
+   "voz": "Para cuatro, solo tres ingredientes: ocho huevos, dos tazas de yuca frita en dados, y cuatro salchichas de Huacho.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "lista:PARA 4|8 huevos|2 tazas de yuca frita en dados|4 salchichas de Huacho"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: cocina la yuca en agua y córtala en dados. Luego fríela hasta que quede *dorada*, y la reservas.",
+   "voz": "Paso uno: cocina la yuca en agua, y córtala en dados. Luego fríela hasta que quede dorada, y la reservas.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:yuca_frita|PASO 1: YUCA DORADA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: *desmenuza* la salchicha y dórala en la sartén en pedacitos.",
+   "voz": "Paso dos: desmenuza la salchicha, y dórala en la sartén en pedacitos.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:salchicha_huacho|PASO 2: DESMENUZAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: echa la yuca frita y deja que se vaya *mezclando* con la salchicha. ¡Muévelo bien!",
+   "voz": "Paso tres: echa la yuca frita, y deja que se vaya mezclando con la salchicha. ¡Muévelo bien!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "PASO 3",
+    "valor": "YUCA + SALCHICHA",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: los huevos *ligeramente batidos* con tenedor, con sal y pimienta suavecito.",
+   "voz": "Paso cuatro: los huevos ligeramente batidos con tenedor, con sal y pimienta suavecito.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:huevos|PASO 4: LOS HUEVOS"
+  },
+  {
+   "quien": "tito",
+   "texto": "A *fuego bajo*, deja que cuajen mientras le das una movidita.",
+   "voz": "A fuego bajo, deja que cuajen mientras le das una movidita.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "FUEGO BAJO",
+    "valor": "QUE CUAJEN",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Mmm, ese *olorcito* ya huele a domingo, chef!",
+   "voz": "¡Mmm, ese olorcito ya huele a domingo, chef!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y a servir, con *pan* al lado!",
+   "voz": "¡Y a servir, con pan al lado!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:revuelto_huachana|¡CON PAN!"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y si no consigo buena yuca, chef? ¿Se cancela el domingo?",
+   "voz": "¿Y si no consigo buena yuca, chef? ¿Se cancela el domingo?",
+   "expr": {
+    "beto": "sad",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡No, Beto! Ese es justo el *secreto del gran chef*: si no hay buena yuca, hazla *sin yuca*, solo salchicha y huevo.",
+   "voz": "¡No, Beto! Ese es justo el secreto de Gastón: si no hay buena yuca, hazla sin yuca, solo salchicha y huevo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "fotos:salchicha_huacho,huevos|SALCHICHA|HUEVO",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "¿SIN YUCA? ¡IGUAL VA!",
+    "delay": 3.2
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Salvado el domingo!",
+   "voz": "¡Salvado el domingo!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:beto"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Eso sí: la nutricionista del programa dice que la salchicha tiene muchas *calorías*, grasa y *sodio*.",
+   "voz": "Eso sí: la nutricionista del programa dice que la salchicha tiene muchas calorías, grasa y sodio.",
+   "expr": {
+    "rosita": "serious",
+    "beto": "sad"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:salchicha_huacho|CON MODERACIÓN",
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "CALORÍAS · GRASA · SODIO",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Que *no se abuse*: de vez en cuando, y en poca cantidad.",
+   "voz": "Que no se abuse: de vez en cuando, y en poca cantidad.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "tarjeta": {
+    "label": "RECOMENDACIÓN",
+    "valor": "DE VEZ EN CUANDO",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Por eso es desayuno de *domingo*, ¡no de todos los días!",
+   "voz": "Por eso es desayuno de domingo, ¡no de todos los días!",
+   "expr": {
+    "tito": "happy",
+    "beto": "laugh"
+   },
+   "pose": {
+    "tito": "point"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:revuelto_huachana|¡A LA MESA!"
+  }
+ ]
+}
