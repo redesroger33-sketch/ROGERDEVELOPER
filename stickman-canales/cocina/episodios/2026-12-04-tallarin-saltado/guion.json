@@ -1,0 +1,310 @@
+{
+ "id": "2026-12-04-tallarin-saltado",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-04_tallarin_saltado.mp4",
+ "fecha": "4 DIC 2026",
+ "seccion": "CLÁSICO CASERO",
+ "titular": [
+  "TALLARÍN SALTADO:",
+  "¡CON POLLO A LA CRIOLLA!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:tallarin_saltado|TALLARÍN SALTADO",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, al wok: ¡*tallarín saltado* con pollo a la criolla!",
+   "voz": "¡Hola, cocineros! Hoy, al wok: ¡tallarín saltado con pollo a la criolla!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:tallarin_saltado|TALLARÍN SALTADO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es otra de las recetas caseras de fideos que compartió el *gran chef*.",
+   "voz": "Es otra de las recetas caseras de fideos que compartió Gastón Acurio.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "RECETA CASERA",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para cuatro: *cuatro piernas enteras* de pollo con hueso, cortadas en cinco o seis pedazos.",
+   "voz": "Para cuatro: cuatro piernas enteras de pollo con hueso, cortadas en cinco o seis pedazos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:pollo_presas|4 PIERNAS DE POLLO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y: *cuatro tomates*, *dos cebollas* rojas, una cucharadita de ajo, *un ají* y *dos cabezas* de cebollita china. Todo en tiras.",
+   "voz": "Y: cuatro tomates, dos cebollas rojas, una cucharadita de ajo, un ají, y dos cabezas de cebollita china. Todo en tiras.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:tomate_1,cebolla_roja_2,cebolla_china|4 TOMATES|2 CEBOLLAS|CEBOLLITA CHINA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: fríe el pollo y déjalo *bien dorado*, para que en la salsa quede *jugoso*.",
+   "voz": "Paso uno: fríe el pollo, y déjalo bien dorado, para que en la salsa quede jugoso.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:pollo_presas|PASO 1: BIEN DORADO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Chef, yo dejo el pollo *tan dorado* que parece *carbón*!",
+   "voz": "¡Chef, yo dejo el pollo tan dorado que parece carbón!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5,
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Dorado, Beto, no *quemado*!",
+   "voz": "¡Dorado, Beto, no quemado!",
+   "expr": {
+    "tito": "laugh",
+    "beto": "sad"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: en otra sartén, fríe los tomates en tiras y deja que *suelten su jugo*.",
+   "voz": "Paso dos: en otra sartén, fríe los tomates en tiras, y deja que suelten su jugo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:tomate_1|PASO 2: LOS TOMATES"
+  },
+  {
+   "quien": "tito",
+   "texto": "Luego, las cebollas, el ajo, el ají y la cebollita china. ¡*Saltea*!",
+   "voz": "Luego, las cebollas, el ajo, el ají y la cebollita china. ¡Saltea!",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|¡A SALTEAR!"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: agrega el pollo frito, pimienta, *vino* al gusto, un chorro de *vinagre* y una cucharadita de *salsa de ostión*.",
+   "voz": "Paso tres: agrega el pollo frito, pimienta, vino al gusto, un chorro de vinagre, y una cucharadita de salsa de ostión.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "lista:PASO 3: AL WOK|Pollo frito|Pimienta y vino al gusto|Un chorro de vinagre|1 cdta. de salsa de ostión"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: los fideos a la sartén, dales una vuelta y prueba la sal.",
+   "voz": "Paso cuatro: los fideos a la sartén, dales una vuelta, y prueba la sal.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:tallarin_saltado_2|PASO 4: LOS FIDEOS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y cómo hago que todo se *junte* bien, chef?",
+   "voz": "¿Y cómo hago que todo se junte bien, chef?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Al final, máximo *dos cucharadas* del *agua donde cocinaste los fideos*. Así todo se une con más facilidad.",
+   "voz": "Al final, máximo dos cucharadas del agua donde cocinaste los fideos. Así todo se une con más facilidad.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "EL TRUCO",
+    "valor": "2 CDAS DE AGUA DE FIDEOS",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y para terminar: *culantro* y *ají limo* picado.",
+   "voz": "Y para terminar: culantro, y ají limo picado.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "foto:culantro_1|+ CULANTRO + AJÍ LIMO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que la pasta da *energía*, pero no es un alimento completo: hay que *combinarla* con carne, huevo, pescado o *verduras*.",
+   "voz": "La nutricionista del programa dice que la pasta da energía, pero no es un alimento completo: hay que combinarla con carne, huevo, pescado o verduras.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:tallarin_saltado|PASTA + PROTEÍNA + VERDURAS",
+   "tarjeta": {
+    "label": "LA PASTA",
+    "valor": "SIEMPRE ACOMPAÑADA",
+    "delay": 3.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: si te sobran trozos de *zanahoria*, *col* o *apio*, córtalos en tiras y agrégalos al saltado.",
+   "voz": "Y el secreto de Gastón: si te sobran trozos de zanahoria, col, o apio, córtalos en tiras, y agrégalos al saltado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "fotos:zanahoria,apio|ZANAHORIA|APIO",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "¡APROVECHA LO QUE SOBRA!",
+    "delay": 3.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Dice que es un plato *tan noble* que acoge a todos los ingredientes.",
+   "voz": "Dice que es un plato tan noble que acoge a todos los ingredientes.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "UN PLATO NOBLE",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Como yo en una pollada: acojo *todo* lo que me sirvan!",
+   "voz": "¡Como yo en una pollada: acojo todo lo que me sirvan!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:tallarin_saltado|¡A LA MESA!"
+  }
+ ]
+}
