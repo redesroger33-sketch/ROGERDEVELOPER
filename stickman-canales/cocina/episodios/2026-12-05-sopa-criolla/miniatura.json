@@ -1,4 +1,4 @@
 {"canal":"cocina","banda":"SECRETOS DE UN CHEF PERUANO","titulo":["SOPA CRIOLLA","¡PARA EL ALMA!"],"programa":["COCINA","STICKMAN"],
- "fondo1":"FFF1DC","fondo2":"FFD7A8","locutor":"tito","elenco":["rosita","tito","beto"],"foto":"cabello_angel","marco":"E63946",
+ "fondo1":"FFF1DC","fondo2":"FFD7A8","locutor":"tito","elenco":["rosita","tito","beto"],"foto":"tomate_1","marco":"E63946",
  "estados":{"rosita":{"pose":"up","expr":"surprised"},"tito":{"pose":"rest","expr":"happy"},"beto":{"pose":"up","expr":"laugh"}},
  "fx":["stars:tito"],"sello":{"texto":"¡NO MUEVAS EL HUEVO!","size":36,"x":880,"y":800},"franja":"EL SECRETO DEL GRAN CHEF"}
