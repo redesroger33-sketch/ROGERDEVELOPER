@@ -1,0 +1,309 @@
+{
+ "id": "2026-12-05-sopa-criolla",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-05_sopa_criolla.mp4",
+ "fecha": "5 DIC 2026",
+ "seccion": "CLÁSICO CRIOLLO",
+ "titular": [
+  "SOPA CRIOLLA:",
+  "¡PARA EL ALMA!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "fotos:carne_res_0,cabello_angel,huevos|CARNE|FIDEOS|HUEVO",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, una sopa para *reconfortar el alma*: ¡la *sopa criolla*!",
+   "voz": "¡Hola, cocineros! Hoy, una sopa para reconfortar el alma: ¡la sopa criolla!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "fotos:carne_res_0,cabello_angel,huevos|CARNE|FIDEOS|HUEVO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Así la llama el *gran chef*, que la compartió como una receta fácil para cocinar en casa.",
+   "voz": "Así la llama Gastón Acurio, que la compartió como una receta fácil para cocinar en casa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "PARA RECONFORTAR EL ALMA",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para cuatro: *dos tazas* de cebolla roja picadita, *dos cucharadas* de ajo, y *ocho tomates* pelados y picados.",
+   "voz": "Para cuatro: dos tazas de cebolla roja picadita, dos cucharadas de ajo, y ocho tomates pelados y picados.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:cebolla_roja_2,ajo_0,tomate_1|2 TAZAS CEBOLLA|2 CDAS AJO|8 TOMATES"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Dos cucharadas de *ají panca*, dos cucharaditas de *ají mirasol*, dos cucharadas de *pasta de tomate*, y orégano.",
+   "voz": "Dos cucharadas de ají panca, dos cucharaditas de ají mirasol, dos cucharadas de pasta de tomate, y orégano.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:aji_panca,aji_mirasol,pasta_tomate|AJÍ PANCA|AJÍ MIRASOL|PASTA DE TOMATE"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y: *quinientos gramos* de bistec, *seis tazas* de caldo, fideos cabello de ángel, leche evaporada y *cuatro huevos*.",
+   "voz": "Y: quinientos gramos de bistec, seis tazas de caldo, fideos cabello de ángel, leche evaporada, y cuatro huevos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "lista:Y ADEMÁS|500 g de bistec picadito|6 tazas de caldo de carne|Fideos cabello de ángel|Leche evaporada y 4 huevos"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: en una olla con un chorro de aceite, suda la cebolla y el ajo a fuego lento, *cinco minutos*.",
+   "voz": "Paso uno: en una olla con un chorro de aceite, suda la cebolla y el ajo a fuego lento, cinco minutos.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 1: CEBOLLA Y AJO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: los tomates, los ajíes, la pasta de tomate y el orégano. Sal, pimienta y comino.",
+   "voz": "Paso dos: los tomates, los ajíes, la pasta de tomate, y el orégano. Sal, pimienta y comino.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:tomate_1,oregano|TOMATE|ORÉGANO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: el bistec *picado muy chiquito*, y cocina *diez minutos*.",
+   "voz": "Paso tres: el bistec picado muy chiquito, y cocina diez minutos.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:carne_res_0|PASO 3: EL BISTEC"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: las *seis tazas* de caldo, y que hierva *diez minutos* más.",
+   "voz": "Paso cuatro: las seis tazas de caldo, y que hierva diez minutos más.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "EL CALDO",
+    "valor": "6 TAZAS · 10 MIN",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "El gran chef dice que el caldo lo puedes hacer con *huesos de res* días antes, y *congelarlo*.",
+   "voz": "Gastón dice que el caldo lo puedes hacer con huesos de res días antes, y congelarlo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "TIP",
+    "valor": "CALDO CONGELADO",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cinco: los fideos *cabello de ángel*. Cuando estén listos, ¡un *súper chorro* de leche evaporada!",
+   "voz": "Paso cinco: los fideos cabello de ángel. Cuando estén listos, ¡un súper chorro de leche evaporada!",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "pantalla": "fotos:cabello_angel,leche_evaporada|CABELLO DE ÁNGEL|LECHE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Luego, los *cuatro huevos*… y ya *no mueves* más.",
+   "voz": "Luego, los cuatro huevos… y ya no mueves más.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:huevos|4 HUEVOS: ¡NO MUEVAS!"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Ni un poquito, chef? ¡Mis manos tiemblan de las ganas!",
+   "voz": "¿Ni un poquito, chef? ¡Mis manos tiemblan de las ganas!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5,
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Quietito, Beto! Prueba la sal, y al final: *ají amarillo* cortado, más orégano y *pan frito tostado*.",
+   "voz": "¡Quietito, Beto! Prueba la sal, y al final: ají amarillo cortado, más orégano, y pan frito tostado.",
+   "expr": {
+    "tito": "happy",
+    "beto": "sad"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:aji_amarillo_2,pan_frito|AJÍ AMARILLO|PAN FRITO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que las sopas *sacian el hambre*, tienen *pocas calorías*, y suman verduras y cereales.",
+   "voz": "La nutricionista del programa dice que las sopas sacian el hambre, tienen pocas calorías, y suman verduras y cereales.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "tarjeta": {
+    "label": "LAS SOPAS",
+    "valor": "SACIAN Y SUMAN VERDURAS",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: a la carne, agrégale *salchicha de Huacho desmenuzada*. ¡Le da un sabor riquísimo!",
+   "voz": "Y el secreto de Gastón: a la carne, agrégale salchicha de Huacho desmenuzada. ¡Le da un sabor riquísimo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "foto:salchicha_huacho|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "+ SALCHICHA DE HUACHO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡La salchicha huachana de nuevo! ¡Ya somos amigos!",
+   "voz": "¡La salchicha huachana de nuevo! ¡Ya somos amigos!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Eso sí: como dijimos, la salchicha, *de vez en cuando*.",
+   "voz": "Eso sí: como dijimos, la salchicha, de vez en cuando.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "sad"
+   },
+   "pose": {
+    "rosita": "point"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:familia_mesa|¡A LA MESA!"
+  }
+ ]
+}
