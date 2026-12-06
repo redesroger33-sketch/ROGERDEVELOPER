@@ -1,0 +1,321 @@
+{
+ "id": "2026-12-06-arroz-tapado",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-06_arroz_tapado.mp4",
+ "fecha": "6 DIC 2026",
+ "seccion": "CLÁSICO CASERO",
+ "titular": [
+  "ARROZ TAPADO:",
+  "¡EL CLÁSICO DE CASA!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:arroz_tapado|ARROZ TAPADO",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un clásico de lonchera y de casa: ¡el *arroz tapado*!",
+   "voz": "¡Hola, cocineros! Hoy, un clásico de lonchera y de casa: ¡el arroz tapado!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:arroz_tapado|ARROZ TAPADO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es otra de las recetas fáciles que el *gran chef* compartió para cocinar en casa.",
+   "voz": "Es otra de las recetas fáciles que Gastón Acurio compartió para cocinar en casa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "EL ENCANTO DEL ARROZ TAPADO",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Arroz *tapado*? ¡Chef, el mío siempre sale *destapado*!",
+   "voz": "¿Arroz tapado? ¡Chef, el mío siempre sale destapado!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "rosita",
+   "texto": "El aderezo: *dos tazas* de cebolla roja picada, *dos cucharadas* de ajo y *una cucharada* de ají panca.",
+   "voz": "El aderezo: dos tazas de cebolla roja picada, dos cucharadas de ajo, y una cucharada de ají panca.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:cebolla_roja_2,ajo_0,aji_panca|2 TAZAS CEBOLLA|2 CDAS AJO|1 CDA AJÍ PANCA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "El relleno: *una taza* de tomate picadito y *dos tazas* de bistec picado o carne molida.",
+   "voz": "El relleno: una taza de tomate picadito, y dos tazas de bistec picado o carne molida.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:tomate_1,carne_molida|1 TAZA TOMATE|2 TAZAS CARNE"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y además: *dos cucharadas* de pasas, perejil, aceitunas y huevo duro.",
+   "voz": "Y además: dos cucharadas de pasas, perejil, aceitunas, y huevo duro.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:pasas,aceitunas,huevo_duro|2 CDAS PASAS|ACEITUNAS|HUEVO DURO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: cocina el aderezo *diez minutos*.",
+   "voz": "Paso uno: cocina el aderezo diez minutos.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 1: 10 MINUTOS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: el tomate y la carne. Cuando el aderezo coja su punto: sal, pimienta, orégano, comino, un punto de *pimentón* y perejil.",
+   "voz": "Paso dos: el tomate y la carne. Cuando el aderezo coja su punto: sal, pimienta, orégano, comino, un punto de pimentón, y perejil.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:carne_molida|PASO 2: LA CARNE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: las *pasas* y más perejil picado. Prueba la sal.",
+   "voz": "Paso tres: las pasas, y más perejil picado. Prueba la sal.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:pasas|PASO 3: LAS PASAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y las aceitunas y el huevo, chef?",
+   "voz": "¿Y las aceitunas y el huevo, chef?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Deja *entibiar* el relleno, y recién ahí agrega aceitunas al gusto y el *huevo duro picado*.",
+   "voz": "Deja entibiar el relleno, y recién ahí agrega aceitunas al gusto, y el huevo duro picado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:aceitunas,huevo_duro|ACEITUNAS|HUEVO DURO",
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "PRIMERO QUE ENTIBIE",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Ahora a *moldear*! Una capa de arroz blanco *hirviendo*, *bastante* relleno, y otra capa igual de arroz.",
+   "voz": "¡Ahora a moldear! Una capa de arroz blanco hirviendo, bastante relleno, y otra capa igual de arroz.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "lista:A MOLDEAR|Capa de arroz hirviendo|Bastante relleno|Otra capa de arroz"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Mira cómo queda, chef! ¡Paradito, como una *torta*!",
+   "voz": "¡Mira cómo queda, chef! ¡Paradito, como una torta!",
+   "expr": {
+    "rosita": "surprised",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:arroz_tapado|¡COMO UNA TORTA!"
+  },
+  {
+   "quien": "tito",
+   "texto": "Desmoldas… ¡y a la mesa con *huevitos* y *plátano de la isla* frito!",
+   "voz": "Desmoldas… ¡y a la mesa con huevitos, y plátano de la isla frito!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "fotos:huevo_frito,platano_frito|HUEVITO|PLÁTANO FRITO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Ahí sí, chef! ¡Mi arroz por fin quedó *tapado*… con huevo!",
+   "voz": "¡Ahí sí, chef! ¡Mi arroz por fin quedó tapado… con huevo!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que la carne molida da *proteínas*, *hierro*, ácido fólico y vitamina A, pero tiene grasa: basta *una vez por semana* o cada quince días.",
+   "voz": "La nutricionista del programa dice que la carne molida da proteínas, hierro, ácido fólico y vitamina A, pero tiene grasa: basta una vez por semana, o cada quince días.",
+   "expr": {
+    "rosita": "serious",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:carne_molida|CON MODERACIÓN",
+   "tarjeta": {
+    "label": "CARNE MOLIDA",
+    "valor": "1 VEZ POR SEMANA",
+    "delay": 3.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: un arroz *amarillito*, que le da un color *festivo* al arroz blanco de todos los días.",
+   "voz": "Y el secreto de Gastón: un arroz amarillito, que le da un color festivo al arroz blanco de todos los días.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "foto:achiote|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "ARROZ AMARILLITO",
+    "delay": 3.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "A veces le pone *palillo*, y otras, *achiote*.",
+   "voz": "A veces le pone palillo, y otras, achiote.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "tarjeta": {
+    "label": "PARA EL COLOR",
+    "valor": "PALILLO O ACHIOTE",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Así mi lonchera se ve de *fiesta*!",
+   "voz": "¡Así mi lonchera se ve de fiesta!",
+   "expr": {
+    "rosita": "laugh",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:arroz_tapado|¡A LA MESA!"
+  }
+ ]
+}
