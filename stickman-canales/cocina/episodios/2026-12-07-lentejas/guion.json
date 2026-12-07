@@ -1,0 +1,320 @@
+{
+ "id": "2026-12-07-lentejas",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-07_lentejas.mp4",
+ "fecha": "7 DIC 2026",
+ "seccion": "MENESTRAS",
+ "titular": [
+  "LENTEJAS:",
+  "¡CON PESCADO FRITO!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:lentejas_guiso|LENTEJAS",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un clásico de lunes: ¡*lentejas*… con pescado frito!",
+   "voz": "¡Hola, cocineros! Hoy, un clásico de lunes: ¡lentejas… con pescado frito!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:lentejas_guiso|LENTEJAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es una de las recetas de menestras que el *gran chef* compartió para cocinar en casa.",
+   "voz": "Es una de las recetas de menestras que Gastón Acurio compartió para cocinar en casa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "RECETA DE MENESTRAS",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Las *menestras*: una comida básica peruana, *infalible* para cuando no sabes qué cocinar!",
+   "voz": "¡Las menestras: una comida básica peruana, infalible para cuando no sabes qué cocinar!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:lentejas_secas|COMIDA BÁSICA E INFALIBLE"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Chef, en mi casa las lentejas son *lunes*, *miércoles* y *viernes*!",
+   "voz": "¡Chef, en mi casa las lentejas son lunes, miércoles y viernes!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "rosita",
+   "texto": "Necesitas: *medio kilo* de lentejas, *remojadas* antes.",
+   "voz": "Necesitas: medio kilo de lentejas, remojadas antes.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:lentejas_secas|½ KG DE LENTEJAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para el aderezo: *una taza* de cebolla picada fina y *una cucharada* de ajo molido.",
+   "voz": "Para el aderezo: una taza de cebolla picada fina, y una cucharada de ajo molido.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:cebolla_roja_2,ajo_0|1 TAZA CEBOLLA|1 CDA AJO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y: *una cucharada* de pasta de tomate, *media zanahoria* picada fina, laurel, orégano, comino, y un chorro de caldo o agua.",
+   "voz": "Y: una cucharada de pasta de tomate, media zanahoria picada fina, laurel, orégano, comino, y un chorro de caldo o agua.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:pasta_tomate,zanahoria,laurel|PASTA DE TOMATE|½ ZANAHORIA|LAUREL"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: en una olla, el aderezo con la cebolla y el ajo.",
+   "voz": "Paso uno: en una olla, el aderezo con la cebolla y el ajo.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 1: EL ADEREZO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Si quieres, *un cuarto de taza* de tocino, o un trozo de costilla ahumada. Es *opcional*.",
+   "voz": "Si quieres, un cuarto de taza de tocino, o un trozo de costilla ahumada. Es opcional.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:tocino|TOCINO (OPCIONAL)"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Opcional? ¡Chef, para mí el tocino *nunca* es opcional!",
+   "voz": "¿Opcional? ¡Chef, para mí el tocino nunca es opcional!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: la pasta de tomate, sal, pimienta, comino, laurel y orégano. Luego la *zanahoria*, y el chorro de caldo.",
+   "voz": "Paso dos: la pasta de tomate, sal, pimienta, comino, laurel y orégano. Luego la zanahoria, y el chorro de caldo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "lista:PASO 2: A LA OLLA|Pasta de tomate|Sal, pimienta, comino|Laurel y orégano|Zanahoria y caldo"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: cuando hierva, prueba la sal y echa las lentejas remojadas.",
+   "voz": "Paso tres: cuando hierva, prueba la sal, y echa las lentejas remojadas.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:lentejas_secas|PASO 3: LAS LENTEJAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Cocina hasta que estén *ligeramente espesas*. Prueba la sal, y termina con un chorro de *aceite de oliva*.",
+   "voz": "Cocina hasta que estén ligeramente espesas. Prueba la sal, y termina con un chorro de aceite de oliva.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:lentejas_guiso_2|¡LIGERAMENTE ESPESAS!"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que la lenteja tiene vitaminas *B1* y *B2*, *hierro* y *fibra*, y ayuda a *bajar el colesterol*.",
+   "voz": "La nutricionista del programa dice que la lenteja tiene vitaminas B1 y B2, hierro y fibra, y ayuda a bajar el colesterol.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:lentejas_secas|HIERRO + FIBRA",
+   "tarjeta": {
+    "label": "LA LENTEJA",
+    "valor": "HIERRO · FIBRA · VITAMINAS B",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y si soy *vegetariano*, chef? ¿Me quedo sin hierro?",
+   "voz": "¿Y si soy vegetariano, chef? ¿Me quedo sin hierro?",
+   "expr": {
+    "beto": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "beto": "think"
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Al contrario! Para los vegetarianos, la lenteja es una fuente *importante de hierro*. Y tiene cobre, magnesio, fósforo y zinc.",
+   "voz": "¡Al contrario! Para los vegetarianos, la lenteja es una fuente importante de hierro. Y tiene cobre, magnesio, fósforo y zinc.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "tarjeta": {
+    "label": "VEGETARIANOS",
+    "valor": "HIERRO DE LA LENTEJA",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y sin carne, con *arroz* y *huevo*, ¡se vuelve una fuente importante de *proteína*!",
+   "voz": "Y sin carne, con arroz y huevo, ¡se vuelve una fuente importante de proteína!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:arroz_blanco_0,huevos|ARROZ|HUEVO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: acompañar las lentejas con un *pescado frito*… ¡especialmente *cojinova*!",
+   "voz": "Y el secreto de Gastón: acompañar las lentejas con un pescado frito… ¡especialmente cojinova!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "foto:pescado_frito_2|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "+ COJINOVA FRITA",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Lentejas con pescado! ¡Ahora sí quiero que sea *lunes*!",
+   "voz": "¡Lentejas con pescado! ¡Ahora sí quiero que sea lunes!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:beto"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:lentejas_guiso|¡A LA MESA!"
+  }
+ ]
+}
