@@ -1810,5 +1810,35 @@
   "autor": "Joy",
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Diced_bacon.jpg"
+ },
+ "mollejitas": {
+  "title": "File:Mollejitas lima.jpg",
+  "autor": "rat_racer",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mollejitas_lima.jpg"
+ },
+ "mollejas_crudas": {
+  "title": "File:Chicken gizzards.jpg",
+  "autor": "Harald the Bard",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_gizzards.jpg"
+ },
+ "loche": {
+  "title": "File:Zapallo loche.jpg",
+  "autor": "Miguel Alan Córdova Silva",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zapallo_loche.jpg"
+ },
+ "loche_picado": {
+  "title": "File:Loche picado.jpg",
+  "autor": "MiguelAlanCS",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loche_picado.jpg"
+ },
+ "corazones_pollo": {
+  "title": "File:Chicken hearts.jpg",
+  "autor": "Fumikas Sagisavas",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_hearts.jpg"
  }
 }

@@ -1,0 +1,349 @@
+{
+ "id": "2026-12-08-guiso-de-mollejitas",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-08_guiso_de_mollejitas.mp4",
+ "fecha": "8 DIC 2026",
+ "seccion": "SABOR DEL NORTE",
+ "titular": [
+  "GUISO DE MOLLEJITAS:",
+  "¡CON LOCHE!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:loche|GUISO DE MOLLEJITAS",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un guiso con sabor del norte: ¡*guiso de mollejitas* con *loche*!",
+   "voz": "¡Hola, cocineros! Hoy, un guiso con sabor del norte: ¡guiso de mollejitas con loche!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:loche|GUISO DE MOLLEJITAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "El *gran chef* lo presentó así: *las menudencias también son gourmet*.",
+   "voz": "Gastón Acurio lo presentó así: las menudencias también son gourmet.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "MENUDENCIAS GOURMET",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Mollejitas *gourmet*? ¡Chef, yo pensé que solo eran para el *anticucho* de la esquina!",
+   "voz": "¿Mollejitas gourmet? ¡Chef, yo pensé que solo eran para el anticucho de la esquina!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5,
+   "pantalla": "foto:mollejas_crudas|¿MOLLEJITAS GOURMET?"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Necesitas: *medio kilo* de mollejitas de pollo.",
+   "voz": "Necesitas: medio kilo de mollejitas de pollo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:mollejas_crudas|½ KG DE MOLLEJITAS"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Medio kilo? ¡Chef, eso no me alcanza ni para el *aperitivo*!",
+   "voz": "¿Medio kilo? ¡Chef, eso no me alcanza ni para el aperitivo!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "El aderezo: *una taza* de cebolla roja muy finita, *una cucharada* de ajo, *cuatro cabezas* de cebolla china y *una taza* de ají amarillo licuado.",
+   "voz": "El aderezo: una taza de cebolla roja muy finita, una cucharada de ajo, cuatro cabezas de cebolla china, y una taza de ají amarillo licuado.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:cebolla_roja_2,cebolla_china,aji_amarillo_2|1 TAZA CEBOLLA|4 CEBOLLAS CHINAS|1 TAZA AJÍ AMARILLO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y la estrella: *media taza* de *loche* rallado, ¡con su cascarita!",
+   "voz": "Y la estrella: media taza de loche rallado, ¡con su cascarita!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:loche_picado|½ TAZA DE LOCHE",
+   "tarjeta": {
+    "label": "LA ESTRELLA",
+    "valor": "LOCHE CON CÁSCARA",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: suda la cebolla *despacito*, cinco minutos. Luego el ajo, dos minutos más.",
+   "voz": "Paso uno: suda la cebolla despacito, cinco minutos. Luego el ajo, dos minutos más.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 1: CEBOLLA Y AJO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: la cebolla china, el ají amarillo y el loche. Suda *diez minutos* más, y agrega culantro picado.",
+   "voz": "Paso dos: la cebolla china, el ají amarillo y el loche. Suda diez minutos más, y agrega culantro picado.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:loche_picado,culantro_1|LOCHE|CULANTRO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: sal, pimienta, comino, las mollejitas, y un chorro de buena *chicha de jora*.",
+   "voz": "Paso tres: sal, pimienta, comino, las mollejitas, y un chorro de buena chicha de jora.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:chicha_jora|PASO 3: + CHICHA DE JORA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Cubre con agua, y cocina a *fuego lento*.",
+   "voz": "Cubre con agua, y cocina a fuego lento.",
+   "expr": {
+    "tito": "serious",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "A FUEGO LENTO",
+    "valor": "CUBIERTO CON AGUA",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y cómo sé cuándo están listas, chef?",
+   "voz": "¿Y cómo sé cuándo están listas, chef?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Cuando puedas *cortar las mollejas con las manos*, con facilidad!",
+   "voz": "¡Cuando puedas cortar las mollejas con las manos, con facilidad!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "EL PUNTO",
+    "valor": "SE CORTAN CON LA MANO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Con las manos! ¡Esa prueba sí me gusta, chef!",
+   "voz": "¡Con las manos! ¡Esa prueba sí me gusta, chef!",
+   "expr": {
+    "rosita": "laugh",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso final: una rodaja de *rocoto*, prueba la sal, unas *yucas cocidas*, un hervor… ¡y listo!",
+   "voz": "Paso final: una rodaja de rocoto, prueba la sal, unas yucas cocidas, un hervor… ¡y listo!",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:rocoto,yuca_cocida|ROCOTO|YUCA COCIDA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que las mollejas dan *proteína*, el *hierro* para la hemoglobina, calcio, y vitaminas *A* y *C*…",
+   "voz": "La nutricionista del programa dice que las mollejas dan proteína, el hierro para la hemoglobina, calcio, y vitaminas A y C…",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:mollejas_crudas|PROTEÍNA + HIERRO",
+   "tarjeta": {
+    "label": "MOLLEJITAS",
+    "valor": "PROTEÍNA + HIERRO",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "…pero tienen *grasa* y *colesterol*, así que con *moderación*.",
+   "voz": "…pero tienen grasa y colesterol, así que con moderación.",
+   "expr": {
+    "rosita": "serious",
+    "beto": "sad"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "CON MODERACIÓN",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: cuando las mollejas estén suaves, échales unos *corazoncitos de pollo*, y cocina un par de minutos más.",
+   "voz": "Y el secreto de Gastón: cuando las mollejas estén suaves, échales unos corazoncitos de pollo, y cocina un par de minutos más.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "foto:corazones_pollo|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "+ CORAZONCITOS",
+    "delay": 3.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Un guiso con *corazón*! ¡Qué romántico, chef!",
+   "voz": "¡Un guiso con corazón! ¡Qué romántico, chef!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Mmm, ese olor a *loche* ya llegó hasta la calle!",
+   "voz": "¡Mmm, ese olor a loche ya llegó hasta la calle!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:loche|¡A LA MESA!"
+  }
+ ]
+}
