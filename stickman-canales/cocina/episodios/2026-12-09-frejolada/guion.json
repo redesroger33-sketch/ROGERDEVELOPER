@@ -1,0 +1,316 @@
+{
+ "id": "2026-12-09-frejolada",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-09_frejolada.mp4",
+ "fecha": "9 DIC 2026",
+ "seccion": "MENESTRAS",
+ "titular": [
+  "FREJOLADA:",
+  "¡LA OLLA GRANDE!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:frejoles_chiclayo|FREJOLADA",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, una menestra de olla grande: ¡la *frejolada*!",
+   "voz": "¡Hola, cocineros! Hoy, una menestra de olla grande: ¡la frejolada!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:frejoles_chiclayo|FREJOLADA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es otra de las recetas de menestras que el *gran chef* compartió para cocinar en casa.",
+   "voz": "Es otra de las recetas de menestras que Gastón Acurio compartió para cocinar en casa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "MENESTRAS EN CASA",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Necesitas: *medio kilo* de frejol *canario*, panamito o caballero.",
+   "voz": "Necesitas: medio kilo de frejol canario, panamito, o caballero.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:frejoles_secos|½ KG DE FREJOL"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y: un buen trozo de *papada de cerdo*, y *una cebolla roja* cortada en cuatro.",
+   "voz": "Y: un buen trozo de papada de cerdo, y una cebolla roja cortada en cuatro.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:panceta,cebolla_roja_2|PAPADA DE CERDO|1 CEBOLLA ROJA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno, la *víspera*: remoja los frejoles en abundante agua, *toda la noche*.",
+   "voz": "Paso uno, la víspera: remoja los frejoles en abundante agua, toda la noche.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:frejoles_secos|PASO 1: REMOJO TODA LA NOCHE",
+   "tarjeta": {
+    "label": "LA VÍSPERA",
+    "valor": "REMOJO TODA LA NOCHE",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Toda la noche? ¡Chef, los frejoles duermen más que yo!",
+   "voz": "¿Toda la noche? ¡Chef, los frejoles duermen más que yo!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: cuélalos, llévalos a la olla y cúbrelos con agua. Cocina con la *papada* y la *cebolla*.",
+   "voz": "Paso dos: cuélalos, llévalos a la olla, y cúbrelos con agua. Cocina con la papada y la cebolla.",
+   "expr": {
+    "tito": "happy",
+    "beto": "sad"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 2: A LA OLLA"
+  },
+  {
+   "quien": "tito",
+   "texto": "A *fuego lento*, moviendo de cuando en cuando, hasta que estén *suaves*.",
+   "voz": "A fuego lento, moviendo de cuando en cuando, hasta que estén suaves.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "FUEGO LENTO",
+    "valor": "HASTA QUE ESTÉN SUAVES",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, el gran chef propone algo más para la olla, ¿no?",
+   "voz": "Chef, Gastón propone algo más para la olla, ¿no?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Sí! Al comienzo, un trozo de *costilla ahumada* de cerdo, y otro de *colita ahumada*. ¡Hasta *patitas* de cerdo cocidas!",
+   "voz": "¡Sí! Al comienzo, un trozo de costilla ahumada de cerdo, y otro de colita ahumada. ¡Hasta patitas de cerdo cocidas!",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "pantalla": "lista:OPCIONAL, AL COMIENZO|Costilla ahumada de cerdo|Colita ahumada de cerdo|Patitas de cerdo cocidas"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: saca un par de cucharones de frejol, y *licúalos* con un poco del agua de cocción y la cebolla.",
+   "voz": "Paso tres: saca un par de cucharones de frejol, y licúalos con un poco del agua de cocción, y la cebolla.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:frejoles_secos|PASO 3: LICUAR UN POCO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Regrésalo a la olla. Saca la papada, pícala *chiquita* y devuélvela al frejol.",
+   "voz": "Regrésalo a la olla. Saca la papada, pícala chiquita, y devuélvela al frejol.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:panceta|PAPADA PICADITA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Al final, un *último hervor*, sal y *pimienta blanca*. Si quieres, aceite de oliva, un aderezo de cebolla y ajo, o unas gotitas de *vinagre*.",
+   "voz": "Al final, un último hervor, sal y pimienta blanca. Si quieres, aceite de oliva, un aderezo de cebolla y ajo, o unas gotitas de vinagre.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:seco_frejoles|¡ÚLTIMO HERVOR!"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que las menestras dan *energía*, y pueden reemplazar a la carne…",
+   "voz": "La nutricionista del programa dice que las menestras dan energía, y pueden reemplazar a la carne…",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "tarjeta": {
+    "label": "LAS MENESTRAS",
+    "valor": "ENERGÍA",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "…si las *combinas* con un cereal, como el *arroz*. ¡Combinación perfecta!",
+   "voz": "…si las combinas con un cereal, como el arroz. ¡Combinación perfecta!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:arroz_blanco_0|+ ARROZ",
+   "tarjeta": {
+    "label": "COMBINACIÓN",
+    "valor": "MENESTRA + ARROZ",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: al final de la frejolada, un trozo de *chorizo* y otro de *relleno*.",
+   "voz": "Y el secreto de Gastón: al final de la frejolada, un trozo de chorizo, y otro de relleno.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "fotos:chorizo,morcilla|CHORIZO|RELLENO",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "+ CHORIZO + RELLENO",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Chorizo y relleno! ¡Chef, esta frejolada es una *fiesta*!",
+   "voz": "¡Chorizo y relleno! ¡Chef, esta frejolada es una fiesta!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:beto"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Eso sí: plato contundente, ¡para *compartir* en familia!",
+   "voz": "Eso sí: plato contundente, ¡para compartir en familia!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:frejoles_chiclayo|¡A LA MESA!"
+  }
+ ]
+}
