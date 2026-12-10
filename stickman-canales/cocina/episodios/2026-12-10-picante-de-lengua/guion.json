@@ -1,0 +1,309 @@
+{
+ "id": "2026-12-10-picante-de-lengua",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-10_picante_de_lengua.mp4",
+ "fecha": "10 DIC 2026",
+ "seccion": "CLÁSICO CRIOLLO",
+ "titular": [
+  "PICANTE DE LENGUA:",
+  "¡RECETA DE ABUELA!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:lengua_peruana|PICANTE DE LENGUA",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un plato de las abuelas: ¡*picante de lengua*!",
+   "voz": "¡Hola, cocineros! Hoy, un plato de las abuelas: ¡picante de lengua!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:lengua_peruana|PICANTE DE LENGUA"
+  },
+  {
+   "quien": "tito",
+   "texto": "El *gran chef* quiere devolverle la *buena reputación* a las menudencias.",
+   "voz": "Gastón Acurio quiere devolverle la buena reputación a las menudencias.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "MENUDENCIAS CON BUENA FAMA",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Sanas, económicas, y de cuando las abuelas buscaban *usarlo todo*!",
+   "voz": "¡Sanas, económicas, y de cuando las abuelas buscaban usarlo todo!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿*Lengua*? ¡Chef, en mi casa la lengua la usa mi suegra… para *opinar*!",
+   "voz": "¿Lengua? ¡Chef, en mi casa la lengua la usa mi suegra… para opinar!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: sazona la lengua con *abundante sal* y déjala reposar en la refri durante la mañana.",
+   "voz": "Paso uno: sazona la lengua con abundante sal, y déjala reposar en la refri durante la mañana.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:lengua_cruda|PASO 1: SAL Y REPOSO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Lávala y cocínala en agua con granos de pimienta, apio, dientes de ajo y *una cebolla*.",
+   "voz": "Lávala, y cocínala en agua con granos de pimienta, apio, dientes de ajo, y una cebolla.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:wok_fuego_0|PASO 2: A COCINAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Cuando esté *suave*, la retiras, la *pelas* y la dejas enfriar.",
+   "voz": "Cuando esté suave, la retiras, la pelas, y la dejas enfriar.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:lengua_cruda|SUAVE, PELADA Y FRÍA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "El aderezo: *una cebolla roja* picada fina, *una cucharada* de ajo y *media taza* de ají panca, con sal, pimienta y comino.",
+   "voz": "El aderezo: una cebolla roja picada fina, una cucharada de ajo, y media taza de ají panca, con sal, pimienta y comino.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "pantalla": "fotos:cebolla_roja_2,ajo_0,aji_panca|1 CEBOLLA ROJA|1 CDA AJO|½ TAZA AJÍ PANCA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Luego: *dos tazas* de lengua en cubos y *una taza* de papa blanca en cubos.",
+   "voz": "Luego: dos tazas de lengua en cubos, y una taza de papa blanca en cubos.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:lengua_peruana|2 TAZAS LENGUA + 1 TAZA PAPA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y *media taza* de cada una: arvejas, vainita, zanahoria y frejolito tierno.",
+   "voz": "Y media taza de cada una: arvejas, vainita, zanahoria, y frejolito tierno.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:arvejas,vainitas,zanahoria|ARVEJAS|VAINITA|ZANAHORIA",
+   "tarjeta": {
+    "label": "VERDURAS",
+    "valor": "½ TAZA DE CADA UNA",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Más: *un pimiento* rojo en tiras, una pizca de orégano, una rodaja de *rocoto*, y una rama de perejil y otra de culantro.",
+   "voz": "Más: un pimiento rojo en tiras, una pizca de orégano, una rodaja de rocoto, y una rama de perejil, y otra de culantro.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:pimiento_zanahoria,rocoto|PIMIENTO|ROCOTO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Cocina hasta que las verduras estén *cocidas*, y prueba la sal. Al final, si quieres, unas *gotitas de limón*.",
+   "voz": "Cocina hasta que las verduras estén cocidas, y prueba la sal. Al final, si quieres, unas gotitas de limón.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:lengua_peruana|¡LISTO!"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Chef, esto se ve tan rico que me quedé *sin lengua*!",
+   "voz": "¡Chef, esto se ve tan rico que me quedé sin lengua!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "La nutricionista del programa dice que la lengua tiene mucho *zinc*, que estimula el sistema *inmunológico*, y proteína *baja en grasa*.",
+   "voz": "La nutricionista del programa dice que la lengua tiene mucho zinc, que estimula el sistema inmunológico, y proteína baja en grasa.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:lengua_peruana|ZINC + PROTEÍNA",
+   "tarjeta": {
+    "label": "LA LENGUA",
+    "valor": "ZINC + PROTEÍNA",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y por su *hierro* y *vitamina B12*, ayuda a prevenir la *anemia*.",
+   "voz": "Y por su hierro y vitamina B12, ayuda a prevenir la anemia.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "tarjeta": {
+    "label": "CONTRA LA ANEMIA",
+    "valor": "HIERRO + B12",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y el secreto del gran chef: una *crema de huacatay*.",
+   "voz": "Y el secreto de Gastón: una crema de huacatay.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "pantalla": "foto:huacatay|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "CREMA DE HUACATAY",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Licúa huacatay con ají, rocoto, limón, una pizca de *queso fresco*, un chorro de aceite, sal, pimienta y comino. ¡Y acompaña el picante!",
+   "voz": "Licúa huacatay con ají, rocoto, limón, una pizca de queso fresco, un chorro de aceite, sal, pimienta y comino. ¡Y acompaña el picante!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "fotos:huacatay,queso_fresco|HUACATAY|QUESO FRESCO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Un plato de abuela, con *secreto de chef*!",
+   "voz": "¡Un plato de abuela, con secreto de chef!",
+   "expr": {
+    "rosita": "laugh",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:lengua_peruana|¡A LA MESA!"
+  }
+ ]
+}
