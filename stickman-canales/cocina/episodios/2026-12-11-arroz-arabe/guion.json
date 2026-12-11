@@ -1,0 +1,359 @@
+{
+ "id": "2026-12-11-arroz-arabe",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-11_arroz_arabe.mp4",
+ "fecha": "11 DIC 2026",
+ "seccion": "ESPECIAL NAVIDAD",
+ "titular": [
+  "ARROZ ÁRABE:",
+  "¡EL DE NAVIDAD!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:arroz_arabe_2|¿QUÉ LE FALTA?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "Casi todos olvidan *esto* en el arroz árabe… ¡y queda *empalagoso*!",
+   "voz": "Casi todos olvidan esto en el arroz árabe… ¡y queda empalagoso!",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:arroz_arabe_2|¿QUÉ LE FALTA?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, el acompañamiento estrella de *Navidad*: ¡*arroz árabe*!",
+   "voz": "¡Hola, cocineros! Hoy, el acompañamiento estrella de Navidad: ¡arroz árabe!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:arroz_arabe_1|ARROZ ÁRABE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef* para los que tienen *poco tiempo* antes de la cena.",
+   "voz": "Es la receta del chef Héctor Lizárraga, para los que tienen poco tiempo antes de la cena.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "RÁPIDO Y FÁCIL",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *tres tazas* de arroz, *ciento cincuenta gramos* de pecanas y *doscientos gramos* de pasas rubias.",
+   "voz": "Los insumos: tres tazas de arroz, ciento cincuenta gramos de pecanas, y doscientos gramos de pasas rubias.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:arroz_blanco_0,pecanas,pasas|3 TAZAS ARROZ|150 G PECANAS|200 G PASAS RUBIAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más: *doscientos cincuenta gramos* de tocino, *una cucharada* de ajo molido y *ciento cincuenta gramos* de fideo cabello de ángel.",
+   "voz": "Más: doscientos cincuenta gramos de tocino, una cucharada de ajo molido, y ciento cincuenta gramos de fideo cabello de ángel.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:tocino,ajo_0|250 G TOCINO|1 CDA AJO MOLIDO",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "150 G FIDEO CABELLO DE ÁNGEL",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y el líquido, chef? ¿Agua?",
+   "voz": "¿Y el líquido, chef? ¿Agua?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡No! *Tres tazas y media* de *gaseosa de cola*. ¡Por eso queda oscurito y dulce!",
+   "voz": "¡No! Tres tazas y media de gaseosa de cola. ¡Por eso queda oscurito y dulce!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "foto:gaseosa_vaso_2|3½ TAZAS DE GASEOSA",
+   "fx": [
+    "alert:rosita"
+   ]
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Arroz con gaseosa? ¡Chef, por fin una receta que *yo* sí sé preparar… la mitad!",
+   "voz": "¿Arroz con gaseosa? ¡Chef, por fin una receta que yo sí sé preparar… la mitad!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: pica el tocino, las pecanas y las pasas en *cuadraditos* pequeños.",
+   "voz": "Paso uno: pica el tocino, las pecanas, y las pasas en cuadraditos pequeños.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "lista:PASO 1|PICA EN CUADRADITOS|TOCINO|PECANAS|PASAS",
+   "sonido": [
+    "cuchillo"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: corta el fideo en *tres partes* y dóralo en la sartén, echándolo *de a pocos*.",
+   "voz": "Paso dos: corta el fideo en tres partes, y dóralo en la sartén, echándolo de a pocos.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:arroz_arabe_1|PASO 2: DORA EL FIDEO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Lo retiras, y en esa *misma sartén* tuestas las pecanas.",
+   "voz": "Lo retiras, y en esa misma sartén tuestas las pecanas.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:pecanas|TUESTA LAS PECANAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: en una olla con aceite, *dora el tocino* moviendo bien.",
+   "voz": "Paso tres: en una olla con aceite, dora el tocino moviendo bien.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:tocino|PASO 3: DORA EL TOCINO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Cuando esté dorado, agrega el *arroz*. Luego, la gaseosa con las *pasas* y las *pecanas*.",
+   "voz": "Cuando esté dorado, agrega el arroz. Luego, la gaseosa con las pasas y las pecanas.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:arroz_blanco_0,gaseosa_vaso_2,pasas|ARROZ|GASEOSA|PASAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Por último, los *fideos*. Tapa la olla y cocina a *fuego medio* unos *veinte minutos*.",
+   "voz": "Por último, los fideos. Tapa la olla, y cocina a fuego medio unos veinte minutos.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:pilav_pasas|20 MIN A FUEGO MEDIO",
+   "tarjeta": {
+    "label": "TAPADO",
+    "valor": "20 MINUTOS",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Veinte minutos! Justo lo que demoro en *encontrar* mi ropa para la cena.",
+   "voz": "¡Veinte minutos! Justo lo que demoro en encontrar mi ropa para la cena.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: ¡una *pizca de sal*!",
+   "voz": "El secreto del chef Lizárraga: ¡una pizca de sal!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:arroz_arabe_2|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "UNA PIZCA DE SAL",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "El *dulce* de la gaseosa con lo *salado* le da un sabor especial. ¡Por eso no queda empalagoso!",
+   "voz": "El dulce de la gaseosa con lo salado le da un sabor especial. ¡Por eso no queda empalagoso!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "tarjeta": {
+    "label": "EQUILIBRIO",
+    "valor": "DULCE + SALADO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Rápido, fácil y listo para *la cena de Navidad*!",
+   "voz": "¡Rápido, fácil, y listo para la cena de Navidad!",
+   "expr": {
+    "rosita": "laugh",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:arroz_arabe_2|¡A LA MESA!"
+  }
+ ]
+}
