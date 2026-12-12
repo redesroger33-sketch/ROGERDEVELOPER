@@ -1,0 +1,342 @@
+{
+ "id": "2026-12-12-panceta-al-horno",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-12_panceta_al_horno.mp4",
+ "fecha": "12 DIC 2026",
+ "seccion": "ESPECIAL NAVIDAD",
+ "titular": [
+  "PANCETA AL HORNO:",
+  "¡PIEL CROCANTE!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:panceta_horno|¿CROCANTE ASÍ?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "Con esta panceta *crocante*, tu suegra te va a pedir *el secreto*.",
+   "voz": "Con esta panceta crocante, tu suegra te va a pedir el secreto.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:panceta_horno|¿CROCANTE ASÍ?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Y quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un plato ideal para *Navidad*: ¡*panceta al horno* con papitas!",
+   "voz": "¡Hola, cocineros! Hoy, un plato ideal para Navidad: ¡panceta al horno con papitas!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:panceta_horno_3|PANCETA AL HORNO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef*: rápida, fácil, y la haces *en casa*.",
+   "voz": "Es la receta del chef Héctor Lizárraga: rápida, fácil, y la haces en casa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "RÁPIDA Y FÁCIL",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *quinientos gramos* de panceta en bloque, *sin cortar* y con piel, y *medio kilo* de papitas cóctel.",
+   "voz": "Los insumos: quinientos gramos de panceta en bloque, sin cortar y con piel, y medio kilo de papitas cóctel.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:panceta,papitas_salteadas|500 G PANCETA EN BLOQUE|½ KG PAPITAS CÓCTEL"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más: sal, pimienta, comino, paprika, aceite de oliva, *una cucharada* de mantequilla, un chorrito de *vino blanco*, perejil y arroz.",
+   "voz": "Más: sal, pimienta, comino, paprika, aceite de oliva, una cucharada de mantequilla, un chorrito de vino blanco, perejil, y arroz.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:mantequilla,vino_blanco,perejil|1 CDA MANTEQUILLA|CHORRITO DE VINO BLANCO|PEREJIL"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Vino? ¡Chef, yo me encargo del vino! Del que *sobre*, ¿no?",
+   "voz": "¿Vino? ¡Chef, yo me encargo del vino! Del que sobre, ¿no?",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: sazona bien la panceta con piel con *sal, pimienta y comino*, y déjala reposar *un par de horas*.",
+   "voz": "Paso uno: sazona bien la panceta con piel con sal, pimienta y comino, y déjala reposar un par de horas.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:panceta|PASO 1: SAZONA Y REPOSA",
+   "tarjeta": {
+    "label": "REPOSO",
+    "valor": "2 HORAS",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: ponla en una bandeja, *cúbrela con papel aluminio*, y al horno precalentado a *doscientos grados*.",
+   "voz": "Paso dos: ponla en una bandeja, cúbrela con papel aluminio, y al horno precalentado a doscientos grados.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "lista:PASO 2|BANDEJA|PAPEL ALUMINIO|HORNO A 200 °C"
+  },
+  {
+   "quien": "tito",
+   "texto": "El tiempo puede variar, pero primero déjala *una hora*.",
+   "voz": "El tiempo puede variar, pero primero déjala una hora.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "tarjeta": {
+    "label": "TAPADA",
+    "valor": "1 HORA",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: *quita el aluminio* y pon el gratinado unos *diez a quince minutos*.",
+   "voz": "Paso tres: quita el aluminio, y pon el gratinado unos diez a quince minutos.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:panceta_horno|PASO 3: GRATINA 10-15 MIN"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Siempre *vigilando* que la piel se ponga crocante y *no se queme*!",
+   "voz": "¡Siempre vigilando que la piel se ponga crocante y no se queme!",
+   "expr": {
+    "rosita": "serious",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:rosita"
+   ]
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Tranquila! Yo me quedo *mirando* el horno. ¡Mirar, sí sé!",
+   "voz": "¡Tranquila! Yo me quedo mirando el horno. ¡Mirar, sí sé!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Las papitas: sancóchalas, deja que *se enfríen* y córtalas *por la mitad*.",
+   "voz": "Las papitas: sancóchalas, deja que se enfríen, y córtalas por la mitad.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "pantalla": "foto:papitas_salteadas|LAS PAPITAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Saltéalas con aceite de oliva, la mantequilla, sal, pimienta, paprika y el chorrito de vino blanco. ¡Y termina con *perejil picadito*!",
+   "voz": "Saltéalas con aceite de oliva, la mantequilla, sal, pimienta, paprika, y el chorrito de vino blanco. ¡Y termina con perejil picadito!",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:papitas_salteadas,mantequilla,perejil|SALTEADAS|MANTEQUILLA|PEREJIL"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Sirve un pedazo de panceta con las papitas y *arroz* para acompañar.",
+   "voz": "Sirve un pedazo de panceta con las papitas, y arroz para acompañar.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:panceta_horno_3,papitas_salteadas,arroz_blanco_0|PANCETA|PAPITAS|ARROZ"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: ¡*ramitas de romero* al costado de la panceta!",
+   "voz": "El secreto del chef Lizárraga: ¡ramitas de romero al costado de la panceta!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:romero|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "RAMITAS DE ROMERO",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Así le da un *mejor sabor*. ¡Tu suegra ya tiene su secreto!",
+   "voz": "Así le da un mejor sabor. ¡Tu suegra ya tiene su secreto!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:panceta_horno|¡A LA MESA!"
+  }
+ ]
+}
