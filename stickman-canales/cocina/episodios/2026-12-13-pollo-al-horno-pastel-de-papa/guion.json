@@ -1,0 +1,363 @@
+{
+ "id": "2026-12-13-pollo-al-horno-pastel-de-papa",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-13_pollo_al_horno_pastel_de_papa.mp4",
+ "fecha": "13 DIC 2026",
+ "seccion": "CLÁSICO DE CASA",
+ "titular": [
+  "POLLO AL HORNO",
+  "CON PASTEL DE PAPA"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:pollo_horno|¿TE ATREVES?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "Hazlo *una vez así*… y nunca más lo pides por delivery.",
+   "voz": "Hazlo una vez así… y nunca más lo pides por delivery.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:pollo_horno|¿TE ATREVES?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Y quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy: ¡*pollo al horno* con *pastel de papa*!",
+   "voz": "¡Hola, cocineros! Hoy: ¡pollo al horno con pastel de papa!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "fotos:pollo_horno_2,pastel_papa_2|POLLO AL HORNO|PASTEL DE PAPA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef*: un plato peruano *rápido y fácil*.",
+   "voz": "Es la receta del chef Héctor Lizárraga: un plato peruano rápido y fácil.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "RÁPIDO Y FÁCIL",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "El pastel de papa es un plato *tradicional*, con capas de papa, que se disfruta sobre todo en *Perú y Argentina*.",
+   "voz": "El pastel de papa es un plato tradicional, con capas de papa, que se disfruta sobre todo en Perú y Argentina.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:pastel_papa_2|PASTEL DE PAPA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para el pastel: *dos kilos* de papa blanca, *medio litro* de leche evaporada y *cinco huevos*. ¡Y queso rallado!",
+   "voz": "Para el pastel: dos kilos de papa blanca, medio litro de leche evaporada, y cinco huevos. ¡Y queso rallado!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:leche_evaporada,huevos,queso_rallado|½ L LECHE EVAPORADA|5 HUEVOS|QUESO RALLADO",
+   "tarjeta": {
+    "label": "PAPA BLANCA",
+    "valor": "2 KILOS",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para el pollo: *un pollo* en presas, *dos cucharadas* de sal, pimienta, comino, paprika y *una hoja* de laurel.",
+   "voz": "Para el pollo: un pollo en presas, dos cucharadas de sal, pimienta, comino, paprika, y una hoja de laurel.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:pollo_horno,laurel|1 POLLO EN PRESAS|1 HOJA DE LAUREL"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y *dos cucharadas* de sillao, y *dos cucharadas* de ají panca.",
+   "voz": "Y dos cucharadas de sillao, y dos cucharadas de ají panca.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:sillao_1,aji_panca|2 CDAS SILLAO|2 CDAS AJÍ PANCA"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Cinco huevos? ¡Chef, con eso yo desayuno *una semana*!",
+   "voz": "¿Cinco huevos? ¡Chef, con eso yo desayuno una semana!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno, el pollo: junta todos los ingredientes, sazona las presas y deja que *tomen sabor una hora*.",
+   "voz": "Paso uno, el pollo: junta todos los ingredientes, sazona las presas, y deja que tomen sabor una hora.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:pollo_horno|PASO 1: MARINA EL POLLO",
+   "tarjeta": {
+    "label": "MARINADO",
+    "valor": "1 HORA",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos, el pastel: corta la papa en *gajos* y ponle una buena cantidad de *sal*.",
+   "voz": "Paso dos, el pastel: corta la papa en gajos, y ponle una buena cantidad de sal.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "sonido": [
+    "cuchillo"
+   ],
+   "pantalla": "foto:pastel_papa_crudo|PASO 2: PAPA EN GAJOS"
+  },
+  {
+   "quien": "tito",
+   "texto": "En un bowl, mezcla la leche evaporada con los huevos, sal y pimienta. A la papa, échale el *queso rallado*.",
+   "voz": "En un bowl, mezcla la leche evaporada con los huevos, sal y pimienta. A la papa, échale el queso rallado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "fotos:leche_evaporada,huevos,queso_rallado|LECHE|HUEVOS|QUESO"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Enmantequilla* una bandeja, pon la papa con queso, y encima, la mezcla de leche.",
+   "voz": "Enmantequilla una bandeja, pon la papa con queso, y encima, la mezcla de leche.",
+   "expr": {
+    "tito": "serious",
+    "beto": "happy"
+   },
+   "pantalla": "foto:pastel_papa_crudo|A LA BANDEJA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Al horno, *cuarenta minutos* a *doscientos cuarenta grados*.",
+   "voz": "Al horno, cuarenta minutos a doscientos cuarenta grados.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:pastel_papa_2|40 MIN A 240 °C",
+   "tarjeta": {
+    "label": "PASTEL",
+    "valor": "40 MIN · 240 °C",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y déjalo *enfriar* antes de desmoldar, porque si no, *se desarma*!",
+   "voz": "¡Y déjalo enfriar antes de desmoldar, porque si no, se desarma!",
+   "expr": {
+    "rosita": "serious",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: pon las presas en un pírex con *el jugo* del marinado, cúbrelo con papel aluminio, y al horno a *doscientos cuarenta* por *media hora*.",
+   "voz": "Paso tres: pon las presas en un pírex con el jugo del marinado, cúbrelo con papel aluminio, y al horno a doscientos cuarenta por media hora.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:pollo_horno_papas|PASO 3: POLLO AL HORNO",
+   "tarjeta": {
+    "label": "POLLO",
+    "valor": "30 MIN · 240 °C",
+    "delay": 3.2
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Media hora! Lo que demoro en decidir *qué presa* me toca.",
+   "voz": "¡Media hora! Lo que demoro en decidir qué presa me toca.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: al pastel de papa, agrégale *tocino*.",
+   "voz": "El secreto del chef Lizárraga: al pastel de papa, agrégale tocino.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:tocino|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "TOCINO EN EL PASTEL",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Le da ese *toque ahumado* que lo cambia todo!",
+   "voz": "¡Le da ese toque ahumado que lo cambia todo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "fotos:pollo_horno_2,pastel_papa_2|¡A LA MESA!|"
+  }
+ ]
+}
