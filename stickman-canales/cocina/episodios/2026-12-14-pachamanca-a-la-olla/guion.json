@@ -1,0 +1,351 @@
+{
+ "id": "2026-12-14-pachamanca-a-la-olla",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-14_pachamanca_a_la_olla.mp4",
+ "fecha": "14 DIC 2026",
+ "seccion": "CLÁSICO ANDINO",
+ "titular": [
+  "PACHAMANCA",
+  "¡A LA OLLA!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:pachamanca_res|¿SIN HUECO?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Pachamanca *sin cavar un hueco* en la tierra? ¡Sí se puede!",
+   "voz": "¿Pachamanca sin cavar un hueco en la tierra? ¡Sí se puede!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:pachamanca_res|¿SIN HUECO?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un clásico andino en tu cocina: ¡*pachamanca a la olla*!",
+   "voz": "¡Hola, cocineros! Hoy, un clásico andino en tu cocina: ¡pachamanca a la olla!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:pachamanca_1|PACHAMANCA A LA OLLA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef*, para hacerla *desde casa*.",
+   "voz": "Es la receta del chef Héctor Lizárraga, para hacerla desde casa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "DESDE TU COCINA",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Las carnes: *cinco piezas* de pollo, *kilo y medio* de panceta y *kilo y medio* de asado de tira.",
+   "voz": "Las carnes: cinco piezas de pollo, kilo y medio de panceta, y kilo y medio de asado de tira.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:pollo_presas,panceta|5 PIEZAS DE POLLO|1½ KG PANCETA",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "1½ KG ASADO DE TIRA",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Las verduras: *dos* choclos, *cinco* papas huayro, *cinco* camotes, *cinco* ocas y *trescientos gramos* de habas.",
+   "voz": "Las verduras: dos choclos, cinco papas huayro, cinco camotes, cinco ocas, y trescientos gramos de habas.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:choclo,camote,oca,habas|2 CHOCLOS|5 CAMOTES|5 OCAS|300 G HABAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "El aderezo: *un atado* de huacatay, *un atado* de chincho, *una taza* de cerveza negra y *una taza* de chicha de jora.",
+   "voz": "El aderezo: un atado de huacatay, un atado de chincho, una taza de cerveza negra, y una taza de chicha de jora.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:huacatay,chicha_jora|1 ATADO HUACATAY + 1 CHINCHO|1 TAZA CHICHA DE JORA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Más: *tres cucharadas* de ají panca, *una* de ají amarillo, *dos* de ajo, pimienta, comino, orégano, *tres* de sal y *un cuarto de taza* de vinagre.",
+   "voz": "Más: tres cucharadas de ají panca, una de ají amarillo, dos de ajo, pimienta, comino, orégano, tres de sal, y un cuarto de taza de vinagre.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:aji_panca,aji_amarillo_0,oregano|3 CDAS AJÍ PANCA|1 CDA AJÍ AMARILLO|ORÉGANO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Cerveza *y* chicha? ¡Chef, esa olla va a terminar *más alegre* que yo!",
+   "voz": "¿Cerveza y chicha? ¡Chef, esa olla va a terminar más alegre que yo!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: deshoja *medio atado* de chincho y de huacatay, y licúalo con *un poquito* de agua.",
+   "voz": "Paso uno: deshoja medio atado de chincho y de huacatay, y licúalo con un poquito de agua.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:huacatay|PASO 1: LICÚA LAS HIERBAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "En un bowl, junta esa crema con las especias y los líquidos. Ese es *el aderezo*.",
+   "voz": "En un bowl, junta esa crema con las especias y los líquidos. Ese es el aderezo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "lista:EL ADEREZO|HIERBAS LICUADAS|AJÍES Y ESPECIAS|CERVEZA + CHICHA + VINAGRE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: adereza cada carne *en su propio recipiente*, tapa con film y a la refri *de un día para otro*.",
+   "voz": "Paso dos: adereza cada carne en su propio recipiente, tapa con film, y a la refri de un día para otro.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:pollo_presas,panceta|POLLO|PANCETA",
+   "tarjeta": {
+    "label": "MARINADO",
+    "valor": "DE UN DÍA PARA OTRO",
+    "delay": 3.0
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Un día *entero*? ¡Chef, yo no aguanto ni el *comercial*!",
+   "voz": "¿Un día entero? ¡Chef, yo no aguanto ni el comercial!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: al fondo de la olla, *pancas de choclo* y las ramitas de chincho y huacatay que sobraron.",
+   "voz": "Paso tres: al fondo de la olla, pancas de choclo, y las ramitas de chincho y huacatay que sobraron.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:choclo|PASO 3: PANCAS AL FONDO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Encima, las carnes *ya doradas*, más aderezo, otra capa de panca, las verduras, aderezo… y *la última* capa de panca.",
+   "voz": "Encima, las carnes ya doradas, más aderezo, otra capa de panca, las verduras, aderezo… y la última capa de panca.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "lista:LAS CAPAS|PANCA + HIERBAS|CARNES DORADAS|PANCA|VERDURAS|PANCA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Cocina *una hora*, más o menos, a *fuego mínimo*, y vigila que *no se queme*.",
+   "voz": "Cocina una hora, más o menos, a fuego mínimo, y vigila que no se queme.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:pachamanca_cerdo|1 HORA A FUEGO MÍNIMO",
+   "tarjeta": {
+    "label": "COCCIÓN",
+    "valor": "1 HORA · FUEGO MÍNIMO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y se sirve con *ají* o la crema que más te guste!",
+   "voz": "¡Y se sirve con ají, o la crema que más te guste!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:pachamanca_res|¡CON AJÍ O CREMA!"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: si no te alcanza en una olla, ¡hazla *en dos*!",
+   "voz": "El secreto del chef Lizárraga: si no te alcanza en una olla, ¡hazla en dos!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:pachamanca_1|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "SI NO ENTRA, EN DOS OLLAS",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Tiene que estar *bien tapada*, o algunas verduras te quedan *crudas*.",
+   "voz": "Tiene que estar bien tapada, o algunas verduras te quedan crudas.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fx": [
+    "alert:tito"
+   ],
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "BIEN TAPADA",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:pachamanca_res|¡A LA MESA!"
+  }
+ ]
+}
