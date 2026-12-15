@@ -1,0 +1,381 @@
+{
+ "id": "2026-12-15-seco-de-pollo",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-15_seco_de_pollo.mp4",
+ "fecha": "15 DIC 2026",
+ "seccion": "CLÁSICO DE CASA",
+ "titular": [
+  "SECO DE POLLO:",
+  "¡BIEN JUGOSO!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:seco_pollo_2|¿JUGOSO ASÍ?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "Tu mamá no lo hace *así*… y por eso no te queda *igual de jugoso*.",
+   "voz": "Tu mamá no lo hace así… y por eso no te queda igual de jugoso.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:seco_pollo_2|¿JUGOSO ASÍ?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un clásico de casa: ¡*seco de pollo*!",
+   "voz": "¡Hola, cocineros! Hoy, un clásico de casa: ¡seco de pollo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:seco_pollo_2|SECO DE POLLO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef*: un plato peruano *rápido y fácil*.",
+   "voz": "Es la receta del chef Héctor Lizárraga: un plato peruano rápido y fácil.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "RÁPIDO Y FÁCIL",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *un kilo* de pollo en presas, *cuatro* papas amarillas o blancas y *tres* zanahorias.",
+   "voz": "Los insumos: un kilo de pollo en presas, cuatro papas amarillas o blancas, y tres zanahorias.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:pollo_presas,zanahoria|1 KG DE POLLO|3 ZANAHORIAS",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "4 PAPAS AMARILLAS",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más: *medio kilo* de arvejas, *una* cebolla en cuadraditos, ajo molido, sal y pimienta.",
+   "voz": "Más: medio kilo de arvejas, una cebolla en cuadraditos, ajo molido, sal y pimienta.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:arvejas,cebolla_roja_2,ajo_0|½ KG ARVEJAS|1 CEBOLLA|AJO MOLIDO"
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Y *cincuenta céntimos* de preparado para seco! Lo consigues en la *especería*.",
+   "voz": "¡Y cincuenta céntimos de preparado para seco! Lo consigues en la especería.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "foto:culantro_1|PREPARADO PARA SECO",
+   "tarjeta": {
+    "label": "EN LA ESPECERÍA",
+    "valor": "S/ 0.50",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Cincuenta céntimos? ¡Por fin una receta a la medida de *mi sueldo*!",
+   "voz": "¿Cincuenta céntimos? ¡Por fin una receta a la medida de mi sueldo!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno, el aderezo: en una olla caliente con aceite, la cebolla, *un poquito* de pimienta y el ajo.",
+   "voz": "Paso uno, el aderezo: en una olla caliente con aceite, la cebolla, un poquito de pimienta, y el ajo.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:cebolla_roja_2,ajo_0|CEBOLLA|AJO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Agrega el preparado para seco y mueve bien hasta que *se dore*.",
+   "voz": "Agrega el preparado para seco, y mueve bien hasta que se dore.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:culantro_1|PASO 1: EL ADEREZO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: agrega las presas y *dales la vuelta* hasta que casi todas estén cocinadas.",
+   "voz": "Paso dos: agrega las presas, y dales la vuelta hasta que casi todas estén cocinadas.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:pollo_presas|PASO 2: EL POLLO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y atento, que *no se queme*!",
+   "voz": "¡Y atento, que no se queme!",
+   "expr": {
+    "rosita": "serious",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: las arvejas y la zanahoria, en *círculos* o *cuadraditos*, para que se sancochen.",
+   "voz": "Paso tres: las arvejas y la zanahoria, en círculos o cuadraditos, para que se sancochen.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:arvejas,zanahoria|ARVEJAS|ZANAHORIA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Luego, *agua caliente* hasta tapar el guiso. Tapa la olla y deja que se cocine.",
+   "voz": "Luego, agua caliente hasta tapar el guiso. Tapa la olla, y deja que se cocine.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "lista:PASO 3|ARVEJAS Y ZANAHORIA|AGUA CALIENTE HASTA CUBRIR|TAPA LA OLLA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y *cuánta* agua, chef? ¿Lleno la olla?",
+   "voz": "¿Y cuánta agua, chef? ¿Lleno la olla?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Ah! Eso es *parte del secreto*. Te lo cuento *al final*.",
+   "voz": "¡Ah! Eso es parte del secreto. Te lo cuento al final.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: las papas van *al último*, para que *no se deshagan*. Sal al gusto, ¡y listo!",
+   "voz": "Paso cuatro: las papas van al último, para que no se deshagan. Sal al gusto, ¡y listo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:seco_pollo_2|PASO 4: PAPAS AL ÚLTIMO",
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "PAPAS AL FINAL",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Como yo en las reuniones familiares! *Siempre al último*… ¡y nadie me espera!",
+   "voz": "¡Como yo en las reuniones familiares! Siempre al último… ¡y nadie me espera!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: *buena cantidad de agua*. No es llenar la olla: solo hasta *cubrir* todo.",
+   "voz": "El secreto del chef Lizárraga: buena cantidad de agua. No es llenar la olla: solo hasta cubrir todo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:seco_pollo_2|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "AGUA HASTA CUBRIR",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y la *papa amarilla* le da espesor, ¡y un sabor *único*!",
+   "voz": "Y la papa amarilla le da espesor, ¡y un sabor único!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "tarjeta": {
+    "label": "BONUS",
+    "valor": "PAPA AMARILLA = ESPESOR",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:seco_pollo_2|¡A LA MESA!"
+  }
+ ]
+}
