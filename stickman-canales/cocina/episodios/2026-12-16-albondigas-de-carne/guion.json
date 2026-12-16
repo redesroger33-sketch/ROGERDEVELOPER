@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-16-albondigas-de-carne",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-16_albondigas_de_carne.mp4",
+ "fecha": "16 DIC 2026",
+ "seccion": "CLÁSICO DE CASA",
+ "titular": [
+  "ALBÓNDIGAS:",
+  "¡BIEN SUAVES!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:albondigas_salsa|¿DURAS? NUNCA MÁS",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Tus albóndigas salen *duras*? Un ingrediente del *desayuno* lo arregla.",
+   "voz": "¿Tus albóndigas salen duras? Un ingrediente del desayuno lo arregla.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:albondigas_salsa|¿DURAS? NUNCA MÁS",
+   "sonido": [
+    "cuchillo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un clásico de casa: ¡*albóndigas de carne*!",
+   "voz": "¡Hola, cocineros! Hoy, un clásico de casa: ¡albóndigas de carne!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:albondigas_salsa_2|ALBÓNDIGAS DE CARNE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef*, y es *facilísima*.",
+   "voz": "Es la receta del chef Israel Laura, y es facilísima.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "FACILÍSIMA",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *medio kilo* de carne molida. El gran chef mezcla *ochenta por ciento* res y *veinte* de cerdo.",
+   "voz": "Los insumos: medio kilo de carne molida. El chef mezcla ochenta por ciento res, y veinte de cerdo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:carne_molida|½ KG DE CARNE MOLIDA",
+   "tarjeta": {
+    "label": "LA MEZCLA",
+    "valor": "80% RES · 20% CERDO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más: *un* huevo, *media* cebolla picada, ajo molido, perejil, sal, pimienta y comino.",
+   "voz": "Más: un huevo, media cebolla picada, ajo molido, perejil, sal, pimienta y comino.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:huevos,cebolla_roja_2,perejil|1 HUEVO|½ CEBOLLA|PEREJIL"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y para la salsa: *una cucharada* de pasta de tomate y *media taza* de agua o caldo.",
+   "voz": "Y para la salsa: una cucharada de pasta de tomate, y media taza de agua o caldo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "foto:pasta_tomate|1 CDA PASTA DE TOMATE",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "½ TAZA DE CALDO",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y el pan? ¡Ya vi el pan! ¿Es para *mí*?",
+   "voz": "¿Y el pan? ¡Ya vi el pan! ¿Es para mí?",
+   "expr": {
+    "beto": "happy",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "point"
+   },
+   "pantalla": "foto:pan_frances|¿Y EL PAN?"
+  },
+  {
+   "quien": "tito",
+   "texto": "No, Beto. El pan *también es parte del secreto*. Te lo cuento al final.",
+   "voz": "No, Beto. El pan también es parte del secreto. Te lo cuento al final.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "sonido": [
+    "rimshot"
+   ],
+   "fx": [
+    "ja:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: en un bowl, junta la carne, el ajo, el huevo, el perejil picado, sal y pimienta.",
+   "voz": "Paso uno: en un bowl, junta la carne, el ajo, el huevo, el perejil picado, sal y pimienta.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "lista:PASO 1: LA MEZCLA|CARNE + AJO + HUEVO|PEREJIL PICADO|SAL Y PIMIENTA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Agrega el pan *desmigado*, que ya estuvo *remojando*. Y mezcla todo con las manos.",
+   "voz": "Agrega el pan desmigado, que ya estuvo remojando. Y mezcla todo con las manos.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:pan_frances,carne_molida|PAN|A MEZCLAR"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: *bolea*. Haz bolitas del mismo tamaño, para que se cocinen *parejo*.",
+   "voz": "Paso dos: bolea. Haz bolitas del mismo tamaño, para que se cocinen parejo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:albondigas_doradas|PASO 2: A BOLEAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Pásalas por *harina*, y dóralas en aceite caliente.",
+   "voz": "Pásalas por harina, y dóralas en aceite caliente.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:harina,albondigas_doradas|HARINA|A DORAR"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Ojo! *Sin cocerlas del todo*. Solo doradas por fuera.",
+   "voz": "¡Ojo! Sin cocerlas del todo. Solo doradas por fuera.",
+   "expr": {
+    "rosita": "serious",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:rosita"
+   ],
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "SOLO DORAR",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: termínalas en una *salsa de tomate*, de tallarín rojo o de seco. ¡Ahí se cocinan!",
+   "voz": "Paso tres: termínalas en una salsa de tomate, de tallarín rojo, o de seco. ¡Ahí se cocinan!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:albondigas_salsa_2|PASO 3: EN SU SALSA"
+  },
+  {
+   "quien": "tito",
+   "texto": "¿Sin tiempo para salsa? El gran chef dice que también van *solo con papas fritas*.",
+   "voz": "¿Sin tiempo para salsa? El chef dice que también van solo con papas fritas.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "foto:papas_amarillas_fritas_0|O CON PAPAS FRITAS",
+   "tarjeta": {
+    "label": "OTRA OPCIÓN",
+    "valor": "CON PAPAS FRITAS",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Papas fritas! Por fin una receta que *entiendo*.",
+   "voz": "¡Papas fritas! Por fin una receta que entiendo.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: ¡*la leche*! Remoja ahí el pan. Funciona como *ablandador*.",
+   "voz": "El secreto del chef Israel Laura: ¡la leche! Remoja ahí el pan. Funciona como ablandador.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:vaso_leche|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "PAN REMOJADO EN LECHE",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y además, la leche tiene *umami* natural: ese sabor *profundo* que te pide otra.",
+   "voz": "Y además, la leche tiene umami natural: ese sabor profundo que te pide otra.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "tarjeta": {
+    "label": "BONUS",
+    "valor": "UMAMI NATURAL",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:albondigas_salsa|¡A LA MESA!"
+  }
+ ]
+}
