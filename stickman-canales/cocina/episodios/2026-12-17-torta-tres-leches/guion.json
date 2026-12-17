@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-17-torta-tres-leches",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-17_torta_tres_leches.mp4",
+ "fecha": "17 DIC 2026",
+ "seccion": "POSTRE DE CASA",
+ "titular": [
+  "TRES LECHES:",
+  "¡BIEN JUGOSA!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:tres_leches_2|¿SECA? NUNCA MÁS",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Tu tres leches sale *seca*? Es por un *detalle* que nadie te dice.",
+   "voz": "¿Tu tres leches sale seca? Es por un detalle que nadie te dice.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:tres_leches_2|¿SECA? NUNCA MÁS",
+   "sonido": [
+    "cuchillo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, postre de casa: ¡*torta tres leches*!",
+   "voz": "¡Hola, cocineros! Hoy, postre de casa: ¡torta tres leches!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:tres_leches_3|TORTA TRES LECHES"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef*, y dice que es *muy fácil*.",
+   "voz": "Es la receta del chef Héctor Lizárraga, y dice que es muy fácil.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "MUY FÁCIL",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y como dice el gran chef: un dulce *después del almuerzo* o a *media tarde*, siempre viene bien.",
+   "voz": "Y como dice el chef: un dulce después del almuerzo o a media tarde, siempre viene bien.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Y a *medianoche* también! Pero eso no se lo digan a *mi doctor*.",
+   "voz": "¡Y a medianoche también! Pero eso no se lo digan a mi doctor.",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para el bizcocho: *cuatro* huevos, *ciento diez* gramos de harina y *doscientos veinticinco* de azúcar.",
+   "voz": "Para el bizcocho: cuatro huevos, ciento diez gramos de harina, y doscientos veinticinco de azúcar.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:huevos,harina,azucar_cubos|4 HUEVOS|110 G HARINA|225 G AZÚCAR"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más *media* cucharadita de polvo de hornear y *una* de esencia de vainilla.",
+   "voz": "Más media cucharadita de polvo de hornear, y una de esencia de vainilla.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "lista:BIZCOCHO|½ CDTA POLVO DE HORNEAR|1 CDTA VAINILLA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y las *tres leches*: *una taza* de crema de leche, *una* de evaporada y *una* de condensada.",
+   "voz": "Y las tres leches: una taza de crema de leche, una de evaporada, y una de condensada.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "lista:LAS TRES LECHES|1 TAZA CREMA DE LECHE|1 TAZA LECHE EVAPORADA|1 TAZA LECHE CONDENSADA"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Tres tazas de leche? ¡Yo me tomo *las tres* y listo el postre!",
+   "voz": "¿Tres tazas de leche? ¡Yo me tomo las tres y listo el postre!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: separa las claras y bátelas a *punto de nieve*. Luego van las yemas y el azúcar.",
+   "voz": "Paso uno: separa las claras y bátelas a punto de nieve. Luego van las yemas y el azúcar.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:claras_nieve|PASO 1: PUNTO DE NIEVE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Agrega la harina *cernida*, un chorrito de agua *helada* y la vainilla. Mezcla con espátula.",
+   "voz": "Agrega la harina cernida, un chorrito de agua helada, y la vainilla. Mezcla con espátula.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:harina,claras_nieve|HARINA CERNIDA|CON ESPÁTULA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: en molde *enmantequillado* y *enharinado*, al horno a *ciento ochenta grados*, por *veinte a veinticinco* minutos.",
+   "voz": "Paso dos: en molde enmantequillado y enharinado, al horno a ciento ochenta grados, por veinte a veinticinco minutos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "foto:tres_leches_3|PASO 2: AL HORNO",
+   "tarjeta": {
+    "label": "HORNO",
+    "valor": "180° · 20-25 MIN",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres, el truco: hazle *huequitos* al keke, para que la mezcla entre y quede *jugoso*.",
+   "voz": "Paso tres, el truco: hazle huequitos al keke, para que la mezcla entre y quede jugoso.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:tres_leches_2|PASO 3: HUEQUITOS",
+   "tarjeta": {
+    "label": "EL TRUCO",
+    "valor": "HUEQUITOS = JUGOSO",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Báñalo con las tres leches, y deja que se *enfríe* por completo.",
+   "voz": "Báñalo con las tres leches, y deja que se enfríe por completo.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "foto:leche_evaporada|LAS TRES LECHES"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro, el merengue: *cuatro* claras y *doscientos cincuenta* gramos de azúcar, a baño maría.",
+   "voz": "Paso cuatro, el merengue: cuatro claras y doscientos cincuenta gramos de azúcar, a baño maría.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:merengue|PASO 4: EL MERENGUE",
+   "tarjeta": {
+    "label": "MERENGUE",
+    "valor": "4 CLARAS · 250 G AZÚCAR",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Ojo! Ahí *no se bate*, solo se integra. Luego, a la batidora hasta que el bowl esté *frío*.",
+   "voz": "¡Ojo! Ahí no se bate, solo se integra. Luego, a la batidora hasta que el bowl esté frío.",
+   "expr": {
+    "rosita": "serious",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fx": [
+    "alert:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Decora con el merengue, y a la refri por *dos o tres horas*.",
+   "voz": "Decora con el merengue, y a la refri por dos o tres horas.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "foto:tres_leches_3|A LA REFRI",
+   "tarjeta": {
+    "label": "REPOSO",
+    "valor": "2 A 3 HORAS",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿*Tres horas*? ¡Yo no aguanto ni tres *minutos*!",
+   "voz": "¿Tres horas? ¡Yo no aguanto ni tres minutos!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: ¡ingredientes *frescos*! Así la mezcla sale *bien*.",
+   "voz": "El secreto del chef Lizárraga: ¡ingredientes frescos! Así la mezcla sale bien.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:huevos|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "INGREDIENTES FRESCOS",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:tres_leches_2|¡A LA MESA!"
+  }
+ ]
+}
