@@ -1,0 +1,382 @@
+{
+ "id": "2026-12-18-menestra-de-coliflor",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-18_menestra_de_coliflor.mp4",
+ "fecha": "18 DIC 2026",
+ "seccion": "PLATO DE CASA",
+ "titular": [
+  "MENESTRA",
+  "DE COLIFLOR"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:coliflor_2|¿CON UNA COLIFLOR?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "Reto: almuerzo *completo* con *una coliflor*. ¿Se puede?",
+   "voz": "Reto: almuerzo completo con una coliflor. ¿Se puede?",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:coliflor_2|¿CON UNA COLIFLOR?",
+   "sonido": [
+    "cuchillo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, plato de casa: ¡*menestra de coliflor*!",
+   "voz": "¡Hola, cocineros! Hoy, plato de casa: ¡menestra de coliflor!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:sopa_fideos_verduras|MENESTRA DE COLIFLOR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta del *gran chef*, con sus tips para que salga *más sabrosa*.",
+   "voz": "Es la receta del chef Israel Laura, con sus tips para que salga más sabrosa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "MÁS SABROSA",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *una* coliflor, *un* apio, *una* cebolla y *cuatro* papas blancas.",
+   "voz": "Los insumos: una coliflor, un apio, una cebolla, y cuatro papas blancas.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:coliflor,apio,cebolla_roja_2|1 COLIFLOR|1 APIO|1 CEBOLLA",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "4 PAPAS BLANCAS",
+    "delay": 2.8
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más: *un* ají, *dos cucharaditas* de pasta de tomate y *medio kilo* de fideos.",
+   "voz": "Más: un ají, dos cucharaditas de pasta de tomate, y medio kilo de fideos.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:aji_amarillo_0,pasta_tomate,fideos|1 AJÍ|2 CDTAS PASTA TOMATE|½ KG FIDEOS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y *una cucharadita* de aceite de oliva, pimienta, y queso *parmesano* al gusto.",
+   "voz": "Y una cucharadita de aceite de oliva, pimienta, y queso parmesano al gusto.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:aceite_oliva,parmesano|ACEITE DE OLIVA|PARMESANO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Coliflor? ¡Si eso es un *brócoli* que se asustó!",
+   "voz": "¿Coliflor? ¡Si eso es un brócoli que se asustó!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4,
+   "pantalla": "foto:coliflor_2|¿UN BRÓCOLI ASUSTADO?"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: corta la coliflor en *partes pequeñas* y lávala bien.",
+   "voz": "Paso uno: corta la coliflor en partes pequeñas, y lávala bien.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "sonido": [
+    "cuchillo"
+   ],
+   "pantalla": "foto:coliflor|PASO 1: LA COLIFLOR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Pica el apio, el ajo y la cebolla en *cuadraditos*, como para aderezo. Y la papa, igual.",
+   "voz": "Pica el apio, el ajo y la cebolla en cuadraditos, como para aderezo. Y la papa, igual.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:apio,ajo_0,cebolla_roja_2|APIO|AJO|CEBOLLA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: en una olla con aceite, el apio, la cebolla y el ajo.",
+   "voz": "Paso dos: en una olla con aceite, el apio, la cebolla y el ajo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "lista:PASO 2: EL ADEREZO|APIO|CEBOLLA|AJO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Hasta que estén *transparentes*. ¡Ojo! *No* que cambien de color.",
+   "voz": "Hasta que estén transparentes. ¡Ojo! No que cambien de color.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:tito"
+   ],
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "TRANSPARENTE, NO DORADO",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: la coliflor, y *agua fría* hasta cubrir. Después, la papa.",
+   "voz": "Paso tres: la coliflor, y agua fría hasta cubrir. Después, la papa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:coliflor_2|PASO 3: AGUA FRÍA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Echa sal y pimienta. *Prueba*, y si ya está a tu gusto, deja que se cocine.",
+   "voz": "Echa sal y pimienta. Prueba, y si ya está a tu gusto, deja que se cocine.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: la pasta de tomate, *mueve bien*, y al final, los fideos.",
+   "voz": "Paso cuatro: la pasta de tomate, mueve bien, y al final, los fideos.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:pasta_tomate,fideos|PASTA DE TOMATE|FIDEOS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y al servir, *parmesano* rallado encima. ¡Listo!",
+   "voz": "Y al servir, parmesano rallado encima. ¡Listo!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:parmesano|AL SERVIR: PARMESANO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y los fideos van *antes* o después del queso? ¡Pregunto para *no equivocarme*!",
+   "voz": "¿Y los fideos van antes o después del queso? ¡Pregunto para no equivocarme!",
+   "expr": {
+    "beto": "think",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "think"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Los fideos van *en la olla*, Beto. El queso, *recién al servir*, rallado encima de cada plato.",
+   "voz": "Los fideos van en la olla, Beto. El queso, recién al servir, rallado encima de cada plato.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: cuando agregues los fideos, echa *un poco más de agua*.",
+   "voz": "El secreto del chef Israel Laura: cuando agregues los fideos, echa un poco más de agua.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:fideos|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "MÁS AGUA CON LOS FIDEOS",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¿Por qué? Porque la pasta *absorbe* el líquido. ¡Y así no se te seca!",
+   "voz": "¿Por qué? Porque la pasta absorbe el líquido. ¡Y así no se te seca!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "tarjeta": {
+    "label": "¿POR QUÉ?",
+    "valor": "LA PASTA ABSORBE",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:sopa_fideos_verduras|¡A LA MESA!"
+  }
+ ]
+}
