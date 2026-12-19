@@ -714,10 +714,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pineapple_on_the_floor_(Unsplash).jpg"
  },
  "canela": {
-  "title": "File:Cinnamon sticks (1).jpg",
-  "autor": "Fumikas Sagisavas",
-  "lic": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cinnamon_sticks_(1).jpg"
+  "title": "File:Ground cinnamon.jpg",
+  "autor": "TheDeliciousLife",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ground_cinnamon.jpg"
  },
  "clavo": {
   "title": "File:Cloves on wood surface.jpg",
@@ -2080,5 +2080,23 @@
   "autor": "David Adam Kess",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg"
+ },
+ "suspiro": {
+  "title": "File:Suspiro limeño.jpg",
+  "autor": "Luisfranciscopm",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Suspiro_lime%C3%B1o.jpg"
+ },
+ "suspiro_2": {
+  "title": "File:Suspiro a la limeña Madrid.jpg",
+  "autor": "MiguelAlanCS",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Suspiro_a_la_lime%C3%B1a_Madrid.jpg"
+ },
+ "suspiro_3": {
+  "title": "File:Suspiro de limeña.JPG",
+  "autor": "No machine-readable author provided. Manuel González Olaeche",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Suspiro_de_lime%C3%B1a.JPG"
  }
 }

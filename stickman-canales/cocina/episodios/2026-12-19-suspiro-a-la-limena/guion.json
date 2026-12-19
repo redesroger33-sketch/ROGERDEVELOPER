@@ -1,0 +1,369 @@
+{
+ "id": "2026-12-19-suspiro-a-la-limena",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-19_suspiro_a_la_limena.mp4",
+ "fecha": "19 DIC 2026",
+ "seccion": "POSTRE CRIOLLO",
+ "titular": [
+  "SUSPIRO",
+  "A LA LIMEÑA"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:suspiro_3|¿SE TE ANTOJA?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "Dulce, cremoso y con *canela*: el antojo más *limeño* de todos.",
+   "voz": "Dulce, cremoso y con canela: el antojo más limeño de todos.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:suspiro_3|¿SE TE ANTOJA?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, postre criollo: ¡*suspiro a la limeña*!",
+   "voz": "¡Hola, cocineros! Hoy, postre criollo: ¡suspiro a la limeña!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:suspiro|SUSPIRO A LA LIMEÑA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Es la receta de *los grandes pasteleros*: rápida y fácil.",
+   "voz": "Es la receta de los maestros pasteleros Fernando Cortéz y Lucy Sánchez: rápida y fácil.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "LOS GRANDES PASTELEROS",
+    "valor": "RÁPIDA Y FÁCIL",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para el manjar blanco: *cuatrocientos* mililitros de leche evaporada y *cuatrocientos* gramos de leche condensada.",
+   "voz": "Para el manjar blanco: cuatrocientos mililitros de leche evaporada, y cuatrocientos gramos de leche condensada.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "lista:EL MANJAR BLANCO|400 ML LECHE EVAPORADA|400 G LECHE CONDENSADA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más *tres* yemas, *veinte* mililitros de vino y *una cucharadita* de vainilla.",
+   "voz": "Más tres yemas, veinte mililitros de vino, y una cucharadita de vainilla.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "lista:EL MANJAR BLANCO|3 YEMAS|20 ML DE VINO|1 CDTA VAINILLA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Para el merengue: *tres* claras, *ciento cincuenta* gramos de azúcar, *ochenta* mililitros de vino, y canela.",
+   "voz": "Para el merengue: tres claras, ciento cincuenta gramos de azúcar, ochenta mililitros de vino, y canela.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:claras_nieve,vino_blanco,canela|3 CLARAS|80 ML VINO|CANELA",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "150 G DE AZÚCAR",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Vino en el postre? ¡Por fin un postre *para adultos*!",
+   "voz": "¿Vino en el postre? ¡Por fin un postre para adultos!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "quien": "tito",
+   "texto": "Tranquilo, Beto. Si no te gusta el vino, *cámbialo por agua*. Lo dicen los pasteleros.",
+   "voz": "Tranquilo, Beto. Si no te gusta el vino, cámbialo por agua. Lo dicen los pasteleros.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "tarjeta": {
+    "label": "SIN VINO",
+    "valor": "CON AGUA",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: en una olla, la leche condensada y la evaporada, a fuego *alto*. Mueve para que se mezclen.",
+   "voz": "Paso uno: en una olla, la leche condensada y la evaporada, a fuego alto. Mueve para que se mezclen.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:leche_evaporada|PASO 1: LAS LECHES"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Mientras, mezcla las yemas con el vino. Y cuando la leche *hierva*, ¡ya no pares de mover!",
+   "voz": "Mientras, mezcla las yemas con el vino. Y cuando la leche hierva, ¡ya no pares de mover!",
+   "expr": {
+    "rosita": "serious",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:rosita"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: echa un poco del manjar a las yemas, y luego todo a la olla, *con la vainilla*.",
+   "voz": "Paso dos: echa un poco del manjar a las yemas, y luego todo a la olla, con la vainilla.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "lista:PASO 2|UN POCO DE MANJAR A LAS YEMAS|TODO A LA OLLA|+ VAINILLA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Pásalo por un *colador*, para quitar los grumos, y sírvelo en copas.",
+   "voz": "Pásalo por un colador, para quitar los grumos, y sírvelo en copas.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:suspiro|SIN GRUMOS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres, el merengue: el azúcar con el vino, a la olla, *hasta que hierva*.",
+   "voz": "Paso tres, el merengue: el azúcar con el vino, a la olla, hasta que hierva.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:vino_blanco|PASO 3: EL ALMÍBAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Bate las claras con ese almíbar, a velocidad media, hasta que *triplique* su volumen.",
+   "voz": "Bate las claras con ese almíbar, a velocidad media, hasta que triplique su volumen.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pantalla": "foto:claras_nieve|¡TRIPLICA SU VOLUMEN!",
+   "tarjeta": {
+    "label": "LISTO CUANDO",
+    "valor": "EL BOWL ESTÁ FRÍO",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Con manga pastelera, el merengue encima. Y al final, *canela* en polvo.",
+   "voz": "Con manga pastelera, el merengue encima. Y al final, canela en polvo.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:merengue,canela|MERENGUE|CANELA"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y puedo comérmelo *sin merengue*, directo de la olla?",
+   "voz": "¿Y puedo comérmelo sin merengue, directo de la olla?",
+   "expr": {
+    "beto": "think",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "think"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto de los grandes pasteleros: ¡*no dejes de mover* las leches! Porque se *queman rápido*.",
+   "voz": "El secreto de los maestros pasteleros: ¡no dejes de mover las leches! Porque se queman rápido.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:suspiro_3|EL SECRETO DE LOS PASTELEROS",
+   "tarjeta": {
+    "label": "EL SECRETO",
+    "valor": "NO DEJES DE MOVER",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¿Y el manjar de la bodega? Sirve, pero el sabor *no es igual*.",
+   "voz": "¿Y el manjar de la bodega? Sirve, pero el sabor no es igual.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "tarjeta": {
+    "label": "BONUS",
+    "valor": "CASERO SABE MEJOR",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:suspiro|¡A LA MESA!"
+  }
+ ]
+}
