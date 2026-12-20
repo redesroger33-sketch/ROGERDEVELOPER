@@ -1,0 +1,359 @@
+{
+ "id": "2026-12-20-cau-cau",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-20_cau_cau.mp4",
+ "fecha": "20 DIC 2026",
+ "seccion": "GUISO CRIOLLO",
+ "titular": [
+  "CAU CAU:",
+  "¡DEL ODIO AL AMOR!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:caucau|¿ODIAS EL MONDONGO?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Odias el *mondongo*? El gran chef también… *hasta que probó esto*.",
+   "voz": "¿Odias el mondongo? El gran chef también… hasta que probó esto.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:caucau|¿ODIAS EL MONDONGO?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un guiso criollo de los buenos: ¡*cau cau*!",
+   "voz": "¡Hola, cocineros! Hoy, un guiso criollo de los buenos: ¡cau cau!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:caucau_2|CAU CAU"
+  },
+  {
+   "quien": "tito",
+   "texto": "El gran chef cuenta que al principio *odiaba* su olor. Pero ese *juguito amarillo* lo conquistó.",
+   "voz": "El chef Gastón Acurio cuenta que al principio odiaba su olor. Pero ese juguito amarillo lo conquistó.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "DEL ODIO AL AMOR",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *kilo y medio* de mondongo, *una taza* de cebolla roja picada y *una cucharada* de ajo molido.",
+   "voz": "Los insumos: kilo y medio de mondongo, una taza de cebolla roja picada, y una cucharada de ajo molido.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:mondongo,cebolla_roja_2,ajo_0|1½ KG MONDONGO|1 TAZA CEBOLLA|1 CDA AJO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Más *una taza* de ají amarillo licuado, palillo, comino, sal y pimienta blanca.",
+   "voz": "Más una taza de ají amarillo licuado, palillo, comino, sal y pimienta blanca.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "fotos:aji_amarillo_0,palillo|1 TAZA AJÍ AMARILLO|PALILLO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y *dos* papas blancas grandes, o *cuatro* medianas, y *abundante* hierbabuena.",
+   "voz": "Y dos papas blancas grandes, o cuatro medianas, y abundante hierbabuena.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "foto:hierbabuena|ABUNDANTE HIERBABUENA",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "2 PAPAS GRANDES",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Mondongo? ¡Eso es lo que tengo yo *después del almuerzo*!",
+   "voz": "¿Mondongo? ¡Eso es lo que tengo yo después del almuerzo!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: cocina el mondongo en agua, *largo rato*, a fuego *muy lento*.",
+   "voz": "Paso uno: cocina el mondongo en agua, largo rato, a fuego muy lento.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:mondongo_2|PASO 1: FUEGO LENTO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Hasta cuándo, chef?",
+   "voz": "¿Hasta cuándo, chef?",
+   "expr": {
+    "rosita": "think",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "Hasta que lo puedas *cortar con las manos*, fácil. ¡Si no, queda *chicloso*!",
+   "voz": "Hasta que lo puedas cortar con las manos, fácil. ¡Si no, queda chicloso!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:tito"
+   ],
+   "tarjeta": {
+    "label": "LISTO CUANDO",
+    "valor": "SE CORTA CON LA MANO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos, el aderezo: el ajo, la cebolla, el ají amarillo, sal, pimienta, comino y palillo. *Quince minutos*.",
+   "voz": "Paso dos, el aderezo: el ajo, la cebolla, el ají amarillo, sal, pimienta, comino y palillo. Quince minutos.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "lista:PASO 2: EL ADEREZO|AJO + CEBOLLA|AJÍ AMARILLO|SAL, PIMIENTA, COMINO, PALILLO",
+   "tarjeta": {
+    "label": "ADEREZO",
+    "valor": "15 MINUTOS",
+    "delay": 3.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso tres: el mondongo picado, con *un chorro* de su caldo. Unos minutos, para que se mezcle.",
+   "voz": "Paso tres: el mondongo picado, con un chorro de su caldo. Unos minutos, para que se mezcle.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "foto:mondongo|PASO 3: CON SU CALDO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: las papas en *dados*, y abundante hierbabuena *recién picada*.",
+   "voz": "Paso cuatro: las papas en dados, y abundante hierbabuena recién picada.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:caucau|PASO 4: PAPA Y HIERBABUENA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Cuando la papa esté cocida, prueba la sal, *más hierbabuena*, y deja entibiar. ¡Con arroz blanco!",
+   "voz": "Cuando la papa esté cocida, prueba la sal, más hierbabuena, y deja entibiar. ¡Con arroz blanco!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "foto:caucau_2|CON ARROZ BLANCO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Yo me sirvo *doble arroz*! Por si el mondongo me mira *feo*.",
+   "voz": "¡Yo me sirvo doble arroz! Por si el mondongo me mira feo.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: mondongo *fresco*, que no huela fuerte. *Blanco y brillante*.",
+   "voz": "El secreto del chef Gastón Acurio: mondongo fresco, que no huela fuerte. Blanco y brillante.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:mondongo|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "BLANCO Y BRILLANTE",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y al final: *dos cucharadas* de ají amarillo *crudo*, una rodaja de ají limo, y *una gotita* de limón.",
+   "voz": "Y al final: dos cucharadas de ají amarillo crudo, una rodaja de ají limo, y una gotita de limón.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "pantalla": "fotos:aji_amarillo_0,limon|AJÍ AMARILLO CRUDO|GOTITA DE LIMÓN",
+   "tarjeta": {
+    "label": "EL TOQUE FINAL",
+    "valor": "AJÍ CRUDO + LIMÓN",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:caucau|¡A LA MESA!"
+  }
+ ]
+}
