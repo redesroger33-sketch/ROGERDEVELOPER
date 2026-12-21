@@ -1,0 +1,382 @@
+{
+ "id": "2026-12-21-arroz-con-mariscos",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-21_arroz_con_mariscos.mp4",
+ "fecha": "21 DIC 2026",
+ "seccion": "CLÁSICO CHALACO",
+ "titular": [
+  "ARROZ CON MARISCOS:",
+  "¡LISTO EN MINUTOS!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:arroz_mariscos_4|¿LLEGA TU SUEGRA?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Llega tu *suegra* y no tienes tiempo? Arroz con mariscos… *en minutos*.",
+   "voz": "¿Llega tu suegra y no tienes tiempo? Arroz con mariscos… en minutos.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:arroz_mariscos_4|¿LLEGA TU SUEGRA?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, un clásico del Callao: ¡*arroz con mariscos*!",
+   "voz": "¡Hola, cocineros! Hoy, un clásico del Callao: ¡arroz con mariscos!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:arroz_mariscos_3|ARROZ CON MARISCOS"
+  },
+  {
+   "quien": "tito",
+   "texto": "El gran chef dice que se parece al *chaufa*: se hace con arroz *ya cocido*.",
+   "voz": "El chef Gastón Acurio dice que se parece al chaufa: se hace con arroz ya cocido.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised"
+   },
+   "pantalla": "foto:arroz_blanco_3|COMO EL CHAUFA",
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "ARROZ YA COCIDO",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Primero, el caldo: *dos docenas* de choros con *una taza* de agua, olla tapada, hasta que *abran*.",
+   "voz": "Primero, el caldo: dos docenas de choros con una taza de agua, olla tapada, hasta que abran.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:choros|2 DOCENAS DE CHOROS",
+   "tarjeta": {
+    "label": "CALDO",
+    "valor": "1 TAZA",
+    "delay": 3.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Los mariscos: *doce* colas de langostino, *doce* conchas de abanico y *una taza* de calamar en tiras.",
+   "voz": "Los mariscos: doce colas de langostino, doce conchas de abanico, y una taza de calamar en tiras.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:langostinos,conchas_abanico,calamar|12 LANGOSTINOS|12 CONCHAS|1 TAZA CALAMAR"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Doce conchas? ¡Yo con *una* me pongo elegante!",
+   "voz": "¿Doce conchas? ¡Yo con una me pongo elegante!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: *cuatro* cucharadas de aceite y *dos tazas* de cebolla roja picada. *Un minuto*.",
+   "voz": "Paso uno: cuatro cucharadas de aceite, y dos tazas de cebolla roja picada. Un minuto.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:cebolla_roja_2|PASO 1: 2 TAZAS CEBOLLA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: ajo, cebolla china, *media taza* de ají amarillo y *un cuarto* de ají panca. *Cinco minutos*.",
+   "voz": "Paso dos: ajo, cebolla china, media taza de ají amarillo, y un cuarto de ají panca. Cinco minutos.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "fotos:aji_amarillo_0,aji_panca|½ TAZA AJÍ AMARILLO|¼ TAZA AJÍ PANCA",
+   "tarjeta": {
+    "label": "ADEREZO",
+    "valor": "5 MINUTOS",
+    "delay": 3.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Sal, pimienta, comino, palillo y orégano. Luego pimiento, arvejas, choclo y culantro.",
+   "voz": "Sal, pimienta, comino, palillo y orégano. Luego pimiento, arvejas, choclo y culantro.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "lista:PASO 3: AL ADEREZO|PIMIENTO Y AJÍ PICADO|1 TAZA ARVEJAS|½ TAZA CHOCLO|¼ TAZA CULANTRO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso cuatro: *un chorro* de vino blanco y la taza de caldo de choros. Hierve *cinco minutos*.",
+   "voz": "Paso cuatro: un chorro de vino blanco, y la taza de caldo de choros. Hierve cinco minutos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "fuego": true,
+   "pantalla": "fotos:vino_blanco,choros_2|CHORRO DE VINO|CALDO DE CHOROS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cinco: *cinco tazas* de arroz blanco cocido. Que chupe un poco del *juguito*.",
+   "voz": "Paso cinco: cinco tazas de arroz blanco cocido. Que chupe un poco del juguito.",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:arroz_blanco_0|PASO 5: 5 TAZAS DE ARROZ",
+   "tarjeta": {
+    "label": "ARROZ",
+    "valor": "YA COCIDO",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Por fin el arroz de *ayer* sirve para algo!",
+   "voz": "¡Por fin el arroz de ayer sirve para algo!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso seis: los langostinos, las conchas, el calamar y los choros *sin concha*. Fuego *fuerte*.",
+   "voz": "Paso seis: los langostinos, las conchas, el calamar, y los choros sin concha. Fuego fuerte.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:arroz_mariscos|PASO 6: FUEGO FUERTE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Solo *un par de minutos*. Si te pasas, el marisco queda *duro*.",
+   "voz": "Solo un par de minutos. Si te pasas, el marisco queda duro.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:tito"
+   ],
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "2 MINUTOS",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Prueba la sal y exprime *un limón*. Debe quedar *seco* y ligeramente *grasosito*.",
+   "voz": "Prueba la sal, y exprime un limón. Debe quedar seco, y ligeramente grasosito.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "foto:limon|UN LIMÓN AL FINAL"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y guarda *cuatro* choros y *cuatro* conchas *con su concha*, para decorar cada plato.",
+   "voz": "Y guarda cuatro choros y cuatro conchas con su concha, para decorar cada plato.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "foto:arroz_mariscos_4|PARA DECORAR"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: cuando hay *muchas* conchitas, *un puñado* de queso *parmesano* rallado.",
+   "voz": "El secreto del chef Gastón Acurio: cuando hay muchas conchitas, un puñado de queso parmesano rallado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:parmesano|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "PARMESANO RALLADO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Así lo hacen en el *Callao*: sabe a *conchitas a la parmesana*.",
+   "voz": "Así lo hacen en el Callao: sabe a conchitas a la parmesana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "pantalla": "foto:arroz_mariscos_3|SABOR CHALACO"
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:arroz_mariscos_4|¡A LA MESA!"
+  }
+ ]
+}
