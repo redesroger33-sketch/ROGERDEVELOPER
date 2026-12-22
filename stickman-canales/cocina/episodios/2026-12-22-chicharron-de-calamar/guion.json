@@ -1,0 +1,379 @@
+{
+ "id": "2026-12-22-chicharron-de-calamar",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-22_chicharron_de_calamar.mp4",
+ "fecha": "22 DIC 2026",
+ "seccion": "FRITURA CRIOLLA",
+ "titular": [
+  "CHICHARRÓN DE CALAMAR:",
+  "¡NADIE LOS PROBÓ!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:chicharron_calamar|¡NADIE LOS PROBÓ!",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "A los *diez años*, el gran chef hizo calamares fritos… ¡y *nadie* los quiso probar!",
+   "voz": "A los diez años, el chef Gastón Acurio hizo calamares fritos… ¡y nadie los quiso probar!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:chicharron_calamar|¡NADIE LOS PROBÓ!",
+   "sonido": [
+    "cuchillo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, crocante y sabroso: ¡*chicharrón de calamar*!",
+   "voz": "¡Hola, cocineros! Hoy, crocante y sabroso: ¡chicharrón de calamar!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:chicharron_calamar_2|CHICHARRÓN DE CALAMAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Él mismo lo cuenta: le salió una *montaña pegajosa*. ¡Los *peores* calamares de la historia!",
+   "voz": "Él mismo lo cuenta: le salió una montaña pegajosa. ¡Los peores calamares de la historia!",
+   "expr": {
+    "tito": "laugh",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "fx": [
+    "ja:beto"
+   ],
+   "tarjeta": {
+    "label": "EL GRAN CHEF A LOS 10",
+    "valor": "MONTAÑA PEGAJOSA",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Él los soñaba «siempre *crocantes*, siempre *sabrosos*». ¡Y así nos van a salir!",
+   "voz": "Él los soñaba: siempre crocantes, siempre sabrosos. ¡Y así nos van a salir!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:chicharron_calamar_3|SIEMPRE CROCANTES"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *un kilo* de calamares medianos, *ya limpios*.",
+   "voz": "Los insumos: un kilo de calamares medianos, ya limpios.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:calamar|1 KG DE CALAMARES",
+   "tarjeta": {
+    "label": "CALAMARES",
+    "valor": "1 KILO, LIMPIOS",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Sal, pimienta, ajo molido, *unas gotas* de sillao y *un poquito* de limón.",
+   "voz": "Sal, pimienta, ajo molido, unas gotas de sillao, y un poquito de limón.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:ajo_0,sillao_1,limon|AJO MOLIDO|GOTAS DE SILLAO|UN POQUITO DE LIMÓN"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y para el empanizado: huevo batido, harina sin preparar y chuño, *en partes iguales*.",
+   "voz": "Y para el empanizado: huevo batido, harina sin preparar, y chuño, en partes iguales.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:huevos,harina,maicena_agua|HUEVO|HARINA|CHUÑO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Chuño? ¡Yo pensé que el chuño era para la *mazamorra*!",
+   "voz": "¿Chuño? ¡Yo pensé que el chuño era para la mazamorra!",
+   "expr": {
+    "beto": "surprised",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "quien": "tito",
+   "texto": "¡También! Pero el gran chef lo usa aquí: *mitad* harina, *mitad* chuño.",
+   "voz": "¡También! Pero el chef lo usa aquí: mitad harina, mitad chuño.",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "tarjeta": {
+    "label": "LA MEZCLA",
+    "valor": "50% HARINA + 50% CHUÑO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: corta el calamar en rodajas de *un dedo* de ancho.",
+   "voz": "Paso uno: corta el calamar en rodajas de un dedo de ancho.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "sonido": [
+    "cuchillo"
+   ],
+   "pantalla": "foto:calamar|PASO 1: RODAJAS DE UN DEDO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: sazona con la sal, la pimienta, el ajo, el sillao y el limón.",
+   "voz": "Paso dos: sazona con la sal, la pimienta, el ajo, el sillao y el limón.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:sillao_1|PASO 2: SAZONAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: al huevo batido con sal, y luego a la mezcla de harina y chuño.",
+   "voz": "Paso tres: al huevo batido con sal, y luego a la mezcla de harina y chuño.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:huevos,maicena_agua|HUEVO CON SAL|HARINA + CHUÑO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Mezcla bien y *separa* las rodajas. ¡Que *todas* queden bien cubiertas!",
+   "voz": "Mezcla bien, y separa las rodajas. ¡Que todas queden bien cubiertas!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "SEPARA LAS RODAJAS",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: *abundante* aceite caliente, hasta la *mitad* de tu sartén.",
+   "voz": "Paso cuatro: abundante aceite caliente, hasta la mitad de tu sartén.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:fritura|PASO 4: ACEITE A MEDIA SARTÉN"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y fríe en *pocas cantidades*, para que todo se fría *parejo*.",
+   "voz": "Y fríe en pocas cantidades, para que todo se fría parejo.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:tito"
+   ],
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "POCO A POCO",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Hasta que estén *dorados* y *crocantes*. Retira y escurre.",
+   "voz": "Hasta que estén dorados y crocantes. Retira y escurre.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:chicharron_calamar|DORADOS Y CROCANTES"
+  },
+  {
+   "quien": "tito",
+   "texto": "Acompaña con una salsa tártara *casera* o con limoncito.",
+   "voz": "Acompaña con una salsa tártara casera, o con limoncito.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "fotos:salsa_tartara,limon|TÁRTARA CASERA|O LIMONCITO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Esta vez sí los pruebo! Y me como *la montaña* entera.",
+   "voz": "¡Esta vez sí los pruebo! Y me como la montaña entera.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef, de cuando era estudiante: ¡hazlo *sánguche*! Pan francés y mayonesa casera *con ajo*.",
+   "voz": "El secreto del chef Gastón Acurio, de cuando era estudiante: ¡hazlo sánguche! Pan francés, y mayonesa casera con ajo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:sanguche_calamar|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "¡HAZLO SÁNGUCHE!",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:chicharron_calamar|¡A LA MESA!"
+  }
+ ]
+}
