@@ -1,0 +1,366 @@
+{
+ "id": "2026-12-23-locro-de-zapallo",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-23_locro_de_zapallo.mp4",
+ "fecha": "23 DIC 2026",
+ "seccion": "COCINA DE CASA",
+ "titular": [
+  "LOCRO DE ZAPALLO:",
+  "¡EL SECRETO DE MAMÁ!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:locro|EL SECRETO DE MAMÁ",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "La *mamá* del gran chef es norteña… y a su locro le echaba un ingrediente *secreto*.",
+   "voz": "La mamá del chef Gastón Acurio es norteña… y a su locro le echaba un ingrediente secreto.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:locro|EL SECRETO DE MAMÁ",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, cremoso y casero: ¡*locro de zapallo*!",
+   "voz": "¡Hola, cocineros! Hoy, cremoso y casero: ¡locro de zapallo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:locro_2|LOCRO DE ZAPALLO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Para el gran chef, un locro le recuerda que «cocina es *amor* más *unión*».",
+   "voz": "Para el chef Gastón Acurio, un locro le recuerda que cocina es amor más unión.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "tarjeta": {
+    "label": "EL GRAN CHEF",
+    "valor": "AMOR + UNIÓN",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *tres tazas* de zapallo macre picado, *cuatro* papas y *una taza* de cebolla roja.",
+   "voz": "Los insumos: tres tazas de zapallo macre picado, cuatro papas, y una taza de cebolla roja.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:zapallo,papas_sancochadas,cebolla_roja_0|3 TAZAS ZAPALLO|4 PAPAS|1 TAZA CEBOLLA"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Una* cucharada de ajo, *una taza* de ají amarillo licuado, y *una taza* de habas y otra de choclo, cocidos.",
+   "voz": "Una cucharada de ajo, una taza de ají amarillo licuado, y una taza de habas y otra de choclo, cocidos.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:aji_amarillo_0,habas,choclo|1 TAZA AJÍ|1 TAZA HABAS|1 TAZA CHOCLO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y para el final: huacatay, leche evaporada, *una taza* de queso fresco y *cuatro* huevos.",
+   "voz": "Y para el final: huacatay, leche evaporada, una taza de queso fresco, y cuatro huevos.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:huacatay,queso_fresco,huevo_frito|HUACATAY|1 TAZA QUESO|4 HUEVOS"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Cuatro huevos? ¡Uno por cabeza! Ya me pido el *mío*.",
+   "voz": "¿Cuatro huevos? ¡Uno por cabeza! Ya me pido el mío.",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: un chorro de aceite y la cebolla picada *muy fina*. *Cinco minutos*. Luego el ajo, *dos minutos*.",
+   "voz": "Paso uno: un chorro de aceite, y la cebolla picada muy fina. Cinco minutos. Luego el ajo, dos minutos.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:cebolla_roja_2|PASO 1: CEBOLLA Y AJO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: el ají amarillo licuado. *Cinco minutos* a fuego *lento*.",
+   "voz": "Paso dos: el ají amarillo licuado. Cinco minutos a fuego lento.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "foto:aji_amarillo_2|PASO 2: AJÍ AMARILLO",
+   "tarjeta": {
+    "label": "FUEGO LENTO",
+    "valor": "5 MINUTOS",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: el zapallo, con caldo de verduras o agua. *Veinte minutos*.",
+   "voz": "Paso tres: el zapallo, con caldo de verduras o agua. Veinte minutos.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:zapallo_macre|PASO 3: ZAPALLO, 20 MIN",
+   "tarjeta": {
+    "label": "COCCIÓN",
+    "valor": "20 MINUTOS",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso cuatro: las papas picadas, las habas y el choclo. Sal, pimienta blanca, comino y palillo.",
+   "voz": "Paso cuatro: las papas picadas, las habas y el choclo. Sal, pimienta blanca, comino y palillo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "pantalla": "lista:PASO 4: A LA OLLA|4 PAPAS PICADAS|HABAS Y CHOCLO|SAL, PIMIENTA, COMINO, PALILLO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y *una taza* de huacatay picado. Que hierva y *coja cuerpo* y sabor.",
+   "voz": "Y una taza de huacatay picado. Que hierva, y coja cuerpo y sabor.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:huacatay|1 TAZA HUACATAY"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso cinco: un chorro de leche evaporada, el queso rallado y tiras de ají amarillo.",
+   "voz": "Paso cinco: un chorro de leche evaporada, el queso rallado, y tiras de ají amarillo.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "fotos:leche_evaporada,queso_fresco|CHORRO DE LECHE|QUESO RALLADO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Encima, los huevos: *pasados*, *pochados* o *fritos*. Más huacatay y una rodaja de rocoto.",
+   "voz": "Encima, los huevos: pasados, pochados o fritos. Más huacatay, y una rodaja de rocoto.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "fotos:huevo_frito,rocoto|HUEVO A TU GUSTO|RODAJA DE ROCOTO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Reposa *un minuto*, ¡y listo! Con arroz blanco.",
+   "voz": "Reposa un minuto, ¡y listo! Con arroz blanco.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pantalla": "foto:locro|¡LISTO! CON ARROZ"
+  },
+  {
+   "quien": "tito",
+   "texto": "Ojo al comprar: zapallo *firme*, sin partes blandas, *amarillo intenso* y sin verde a los costados.",
+   "voz": "Ojo al comprar: zapallo firme, sin partes blandas, amarillo intenso, y sin verde a los costados.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fx": [
+    "alert:tito"
+   ],
+   "pantalla": "foto:zapallo|ZAPALLO FIRME Y AMARILLO",
+   "tarjeta": {
+    "label": "AL COMPRAR",
+    "valor": "AMARILLO INTENSO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto* de mamá?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto de mamá?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: como su mamá es norteña, le echaban *loche rallado* junto al zapallo.",
+   "voz": "El secreto del chef Gastón Acurio: como su mamá es norteña, le echaban loche rallado junto al zapallo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:loche|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "LOCHE RALLADO",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Loche! Ahora sí, mi locro tiene *acento norteño*.",
+   "voz": "¡Loche! Ahora sí, mi locro tiene acento norteño.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "pantalla": "foto:loche_picado|SABOR NORTEÑO"
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:locro|¡A LA MESA!"
+  }
+ ]
+}
