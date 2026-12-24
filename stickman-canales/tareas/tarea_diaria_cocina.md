@@ -1,4 +1,6 @@
-Tarea diaria: STICKMAN COCINA para Roger Guevara ("Roy"). Escribe y notifica siempre en español de Latinoamérica. Roger aprueba cada video y lo sube él mismo: NO publiques nada en ninguna red.
+Tarea diaria: STICKMAN COCINA para Roger Guevara ("Roy"). Escribe y notifica siempre en español de Latinoamérica. Desde el 24 dic 2026 NO se espera el OK de Roger: otra tarea ("Cocina Stickman: publicar receta diaria en YouTube") sube cada día a las 3:02 a. m. el episodio más reciente de esta rama. TÚ NO publiques nada, para no duplicar.
+- Lo que produces hoy se publica MAÑANA: usa la fecha de mañana en "fecha" del guion, en el nombre de la carpeta y en los textos, y elige platos de temporada pensando en ese día.
+- Nadie revisa después de ti: haz commit y push del mp4 SOLO si pasó la revisión de cuadros, audio, cantidades y créditos de fotos.
 
 1) PREPARAR
 - cd /home/user/ROGERDEVELOPER (si no existe, clona redesroger33-sketch/rogerdeveloper ahí). git fetch origin claude/optimistic-franklin-ufuod8 && git checkout -B claude/optimistic-franklin-ufuod8 origin/claude/optimistic-franklin-ufuod8
@@ -49,5 +51,5 @@ Se mantiene la estructura: gancho, saludo, insumos, pasos, secreto y cierre, con
 
 5) ENTREGA
 - git add stickman-canales && git commit -m "Stickman Cocina <fecha>: <plato>" && git pull --rebase origin claude/optimistic-franklin-ufuod8 && git push -u origin claude/optimistic-franklin-ufuod8 (reintenta hasta 4 veces si falla la red).
-- Envía con SendUserFile (status proactive) el video y la miniatura, y en el mensaje: título, descripción breve, receta resumida y "¿Le doy el OK?".
+- Envía con SendUserFile (status proactive) el video y la miniatura, y en el mensaje: título, descripción breve, receta resumida y "Sale mañana a las 3:02 a. m. en Negocios Exitosos Diarios. Si quieres cambiar algo, avísame hoy.".
 - SUBIR A SU DRIVE (después del push): en COMPOSIO_REMOTE_WORKBENCH usa GOOGLEDRIVE_UPLOAD_FROM_URL con la cuenta googledrive_slough-madman (ia.rguevarar@gmail.com; en run_composio_tool pasa account="ia.rguevarar", y en GET_FILE_METADATA el campo es fileId) y parent_folder_id 1a_d4u8rva-17DWHr1HNJuvOqjkW9MoNa (carpeta "Stickman Cocina"). source_url = https://raw.githubusercontent.com/redesroger33-sketch/rogerdeveloper/claude/optimistic-franklin-ufuod8/stickman-canales/<ruta del archivo>. Sube el video .mp4 (sin límite de 5 MB por esta vía), la miniatura como "<Canal>_<fecha>_miniatura.jpg" y publicacion.md como "<Canal>_<fecha>_publicacion.txt". Verifica con GOOGLEDRIVE_GET_FILE_METADATA que el tamaño del video coincide. Si la cuenta aparece desconectada o con permisos insuficientes, avísale a Roger que hay que reconectar ia.rguevarar en Composio. No toques la cuenta googledrive_kitcat-folie.
