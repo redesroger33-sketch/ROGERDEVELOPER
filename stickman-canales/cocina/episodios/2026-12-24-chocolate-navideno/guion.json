@@ -1,0 +1,400 @@
+{
+ "id": "2026-12-24-chocolate-navideno",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-24_chocolate_navideno.mp4",
+ "fecha": "24 DIC 2026",
+ "seccion": "ESPECIAL NOCHEBUENA",
+ "titular": [
+  "CHOCOLATE NAVIDEÑO:",
+  "¿POR QUÉ SALE AMARGO?"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:chocolate_taza|¿SALE AMARGO?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Tu chocolate de Navidad sale *amargo*? El culpable puede ser… *la naranja*.",
+   "voz": "¿Tu chocolate de Navidad sale amargo? El culpable puede ser… la naranja.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:chocolate_taza|¿SALE AMARGO?",
+   "sonido": [
+    "cuchillo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* ¡Feliz Nochebuena! Hoy: ¡el *chocolate navideño* del gran chef!",
+   "voz": "¡Hola, cocineros! ¡Feliz Nochebuena! Hoy: ¡el chocolate navideño del chef Gastón Acurio!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:chocolate_caliente|CHOCOLATE NAVIDEÑO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *un tarro* de leche evaporada y *una taza y media* de leche fresca.",
+   "voz": "Los insumos: un tarro de leche evaporada, y una taza y media de leche fresca.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:leche_evaporada|1 TARRO + 1½ TAZAS DE LECHE",
+   "tarjeta": {
+    "label": "LECHES",
+    "valor": "1 TARRO + 1½ TAZAS",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "*Dos* ramas grandes de canela, *cinco* clavos de olor y la piel de *un cuarto* de naranja.",
+   "voz": "Dos ramas grandes de canela, cinco clavos de olor, y la piel de un cuarto de naranja.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:canela,clavo,naranja_rallada|2 RAMAS CANELA|5 CLAVOS|PIEL DE ¼ NARANJA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Doscientos cincuenta* gramos de chocolate, *diez* gotas de vainilla, azúcar y *tres cuartos* de taza de crema de leche.",
+   "voz": "Doscientos cincuenta gramos de chocolate, diez gotas de vainilla, azúcar, y tres cuartos de taza de crema de leche.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "lista:Y ADEMÁS|250 G DE CHOCOLATE|10 GOTAS DE VAINILLA|AZÚCAR AL GUSTO|¾ TAZA DE CREMA DE LECHE"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Doscientos cincuenta gramos? ¡Eso me lo como *antes* de que llegue a la olla!",
+   "voz": "¿Doscientos cincuenta gramos? ¡Eso me lo como antes de que llegue a la olla!",
+   "expr": {
+    "beto": "laugh",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Ojo con el chocolate! El gran chef recomienda que tenga entre *sesenta y setenta* por ciento de cacao.",
+   "voz": "¡Ojo con el chocolate! El chef recomienda que tenga entre sesenta y setenta por ciento de cacao.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fx": [
+    "alert:tito"
+   ],
+   "tarjeta": {
+    "label": "EL CHOCOLATE",
+    "valor": "60% A 70% CACAO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: en una olla de *fondo grueso*, las dos leches.",
+   "voz": "Paso uno: en una olla de fondo grueso, las dos leches.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "pantalla": "foto:leche_evaporada|PASO 1: OLLA DE FONDO GRUESO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: la canela, los clavos y la piel de naranja. El azúcar, *a tu gusto*.",
+   "voz": "Paso dos: la canela, los clavos, y la piel de naranja. El azúcar, a tu gusto.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "fotos:canela,clavo|PASO 2: CANELA|Y CLAVO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Mide el azúcar pensando en el chocolate: la tableta *ya trae* su dulce.",
+   "voz": "Mide el azúcar pensando en el chocolate: la tableta ya trae su dulce.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:azucar_cubos|AZÚCAR CON CUIDADO",
+   "tarjeta": {
+    "label": "AZÚCAR",
+    "valor": "LA TABLETA YA ES DULCE",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso tres: las diez gotas de vainilla, y calienta a fuego *lento*.",
+   "voz": "Paso tres: las diez gotas de vainilla, y calienta a fuego lento.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:chocolate_taza|PASO 3: FUEGO LENTO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: el chocolate picado, *poco a poco*, sin dejar de *remover*.",
+   "voz": "Paso cuatro: el chocolate picado, poco a poco, sin dejar de remover.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "pantalla": "foto:chocolate_caliente_3|PASO 4: POCO A POCO",
+   "tarjeta": {
+    "label": "NO PARES",
+    "valor": "REMUEVE SIEMPRE",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "Chef, ¿y si echo *todo* el chocolate de *un solo golpe*? ¡Es más rápido!",
+   "voz": "Chef, ¿y si echo todo el chocolate de un solo golpe? ¡Es más rápido!",
+   "expr": {
+    "beto": "happy",
+    "tito": "surprised",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "beto": "point"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡No, Beto! *Poco a poco*, como pide el gran chef. La paciencia también es *ingrediente*.",
+   "voz": "¡No, Beto! Poco a poco, como pide el chef. La paciencia también es ingrediente.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "fx": [
+    "ja:rosita"
+   ],
+   "tarjeta": {
+    "label": "EL CHOCOLATE",
+    "valor": "POCO A POCO",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso cinco: la crema de leche. Remueve hasta que *espese*.",
+   "voz": "Paso cinco: la crema de leche. Remueve hasta que espese.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:chocolate_caliente|PASO 5: HASTA QUE ESPESE"
+  },
+  {
+   "quien": "tito",
+   "texto": "Siempre a hervor *leve* y constante. Que no hierva *de más*.",
+   "voz": "Siempre a hervor leve y constante. Que no hierva de más.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "surprised"
+   },
+   "fuego": true,
+   "fx": [
+    "alert:tito"
+   ],
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "HERVOR LEVE",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y a la mesa, con su panetón! Como manda la Navidad peruana.",
+   "voz": "¡Y a la mesa, con su panetón! Como manda la Navidad peruana.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "fotos:paneton,paneton_2|CON PANETÓN|¡FELIZ NAVIDAD!"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Yo me sirvo *tres* tazas! Total, es *Nochebuena*.",
+   "voz": "¡Yo me sirvo tres tazas! Total, es Nochebuena.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Por qué sale *amargo*? ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Por qué sale amargo? ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: a la piel de naranja, quítale *toda la parte blanca*. ¡Esa es la que *amarga*!",
+   "voz": "El secreto del chef Gastón Acurio: a la piel de naranja, quítale toda la parte blanca. ¡Esa es la que amarga!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:naranja_rallada|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "SIN LA PARTE BLANCA",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Feliz Navidad, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡Feliz Navidad, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:chocolate_taza|¡FELIZ NAVIDAD!"
+  }
+ ]
+}
