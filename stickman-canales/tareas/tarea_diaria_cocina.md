@@ -23,6 +23,17 @@ Tarea diaria: STICKMAN COCINA para Roger Guevara ("Roy"). Escribe y notifica sie
 - Título y miniatura con el mismo gancho de intriga (curiosidad + emoji, máx. 100 caracteres con #Shorts); texto de miniatura de 3-5 palabras grandes (ej. "¿TU MAMÁ LO HACE ASÍ?").
 - Antes de entregar, revisa que los primeros 3 s tengan: plato en primer plano + frase de intriga + sonido llamativo. Si no, corrige y vuelve a renderizar. En el mensaje a Roger di en 1 línea cuál fue el gancho.
 
+2c) MÁS CREATIVIDAD (OBLIGATORIO, pedido de Roger el 24 dic 2026: "métele más creatividad, sonidos, efectos, música")
+Se mantiene la estructura: gancho, saludo, insumos, pasos, secreto y cierre, con Tito, Rosita y Beto. Lo nuevo:
+- FORMATO DEL DÍA: rota y no repitas dos días seguidos. Reto contra el reloj; Beto arruina el plato y Tito lo rescata; duelo "casero vs. restaurante"; la suegra jurado; detective del sabor (¿quién arruinó el guiso?); viaje a la región del plato; mito o verdad de cocina. El conflicto nace en el gancho y se resuelve con el secreto.
+- RITMO: cambio visual cada 3-5 s (zoom, corte, tarjeta, temblor, giro o foto nueva). Nunca más de 6 s con la misma imagen.
+- EFECTOS: vapor sobre el plato, chispas y fuego en la cocción, ingredientes que caen a la olla, cámara que entra al plato, cuenta regresiva antes del secreto y confeti al servir.
+- SONIDOS: además de los existentes, hervor, aceite, licuadora, mortero, campanita de "listo", "whoosh" en transiciones y mordida crujiente al final. Máximo 1-2 por escena y siempre más bajos que la voz.
+- MÚSICA: original, sin copyright, estilo viral y con sabor del plato: festejo o landó para criollos, huayno moderno para andinos, cumbia amazónica para selva, cumbia costeña para marinos, lounge para postres. Baja durante la voz, se corta antes del secreto y vuelve con fuerza al servir. No imites canciones existentes.
+- MOTOR: si falta un efecto, sonido o ritmo, agrega 1 o 2 por día a noticias-stickman/motor/render.py, prueba con un cuadro o audio corto y guarda con commit. Si una mejora falla, revierte y entrega el video sin ella: la receta diaria nunca se detiene por esto.
+- CHEFS FAMOSOS: no uses fotos, caricaturas ni imitaciones de voz de chefs reales, ni des a entender que recomiendan o participan en el canal. Su aporte entra solo como consejo publicado y dicho en la voz, según la regla del punto 2.
+- Antes de entregar califica del 1 al 10 gancho, ritmo, efectos, música y claridad de la receta. Si algo baja de 8, corrígelo una vez.
+
 3) GUION: stickman-canales/cocina/episodios/AAAA-MM-DD-plato/guion.json (plantilla: el del 2026-11-02, lomo saltado)
 - "canal":"cocina", "locutor":"tito", "elenco":["rosita","tito","beto"], "programa":["COCINA","STICKMAN"], "duracion_max":119 (dura 2:00).
 - Chef Tito explica; Rosita lee los insumos y pregunta; Beto se equivoca y bromea (1-2 chistes con "zoom" y "sonido":["rimshot"]). Saludo "¡Hola, cocineros!" (DESPUÉS del gancho del punto 2b).
