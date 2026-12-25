@@ -1,0 +1,369 @@
+{
+ "id": "2026-12-26-aeropuerto-de-pavo",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-26_aeropuerto_de_pavo.mp4",
+ "fecha": "26 DIC 2026",
+ "seccion": "DESPUÉS DE NAVIDAD",
+ "titular": [
+  "AEROPUERTO NORTEÑO:",
+  "¡CON EL PAVO QUE SOBRÓ!"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:aeropuerto_3|¿TE SOBRÓ PAVO?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Te sobró *pavo* de Navidad? El gran chef lo convierte en un *aeropuerto*.",
+   "voz": "¿Te sobró pavo de Navidad? El chef Gastón Acurio lo convierte en un aeropuerto.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:aeropuerto_3|¿TE SOBRÓ PAVO?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, con los retazos del pavo: ¡*aeropuerto norteño*!",
+   "voz": "¡Hola, cocineros! Hoy, con los retazos del pavo: ¡aeropuerto norteño!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:aeropuerto|AEROPUERTO NORTEÑO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Aeropuerto? ¿Y a qué hora *despega* mi plato?",
+   "voz": "¿Aeropuerto? ¿Y a qué hora despega mi plato?",
+   "expr": {
+    "beto": "surprised",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *media taza* de cebolla, *un cuarto* de cebolla china y *una cucharadita* de kión rallado.",
+   "voz": "Los insumos: media taza de cebolla, un cuarto de taza de cebolla china, y una cucharadita de kión rallado.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:cebolla_china,kion|¼ TAZA CEBOLLA CHINA|1 CDTA KIÓN"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Media taza* de culantro licuado y *una cucharada* de ají limo.",
+   "voz": "Media taza de culantro licuado, y una cucharada de ají limo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "foto:culantro_1|½ TAZA CULANTRO LICUADO",
+   "tarjeta": {
+    "label": "Y ADEMÁS",
+    "valor": "1 CDA AJÍ LIMO",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y *un cuarto de taza* de cada uno: arvejas, zapallo loche, ají amarillo y pimiento.",
+   "voz": "Y un cuarto de taza de cada uno: arvejas, zapallo loche, ají amarillo y pimiento.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:arvejas,loche_picado,pimiento_zanahoria|ARVEJAS|LOCHE|PIMIENTO"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Tres tazas* de arroz graneado, frejolito chino, lechuga, fideo fansi frito… ¡y los *retazos de pavo*!",
+   "voz": "Tres tazas de arroz graneado, frejolito chino, lechuga, fideo fansi frito… ¡y los retazos de pavo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:chaufa_0,frejolito_chino,pavo_rodajas|3 TAZAS ARROZ|FREJOLITO CHINO|RETAZOS DE PAVO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: el aderezo. Cebolla, ajo, cebolla china, kión y el culantro.",
+   "voz": "Paso uno: el aderezo. Cebolla, ajo, cebolla china, kión, y el culantro.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "lista:PASO 1: EL ADEREZO|CEBOLLA Y AJO|CEBOLLA CHINA|KIÓN|CULANTRO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: el ají limo, las arvejas, el loche, el ají amarillo y el pimiento. ¡A *saltear*!",
+   "voz": "Paso dos: el ají limo, las arvejas, el loche, el ají amarillo y el pimiento. ¡A saltear!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:loche_picado|PASO 2: A SALTEAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: el arroz, y sigue salteando. Ahí entran el frejolito chino y la lechuga.",
+   "voz": "Paso tres: el arroz, y sigue salteando. Ahí entran el frejolito chino y la lechuga.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "foto:frejolito_chino|PASO 3: ARROZ Y FREJOLITO",
+   "tarjeta": {
+    "label": "ARROZ",
+    "valor": "3 TAZAS GRANEADO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Sazona con sal, pimienta, *una pizca* de azúcar y aceite de ajonjolí, *al gusto*.",
+   "voz": "Sazona con sal, pimienta, una pizca de azúcar, y aceite de ajonjolí, al gusto.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:aceite_ajonjoli|ACEITE DE AJONJOLÍ"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Mmm! Ya huele a *chifa* en toda la cocina, ¿no, chef?",
+   "voz": "¡Mmm! Ya huele a chifa en toda la cocina, ¿no, chef?",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "fuego": true
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Azúcar en el arroz? ¡Eso sí es un vuelo *internacional*!",
+   "voz": "¿Azúcar en el arroz? ¡Eso sí es un vuelo internacional!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Sírvelo con rodajas de pavo *en su jugo*, y encima el fideo fansi frito.",
+   "voz": "Sírvelo con rodajas de pavo en su jugo, y encima el fideo fansi frito.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "foto:pavo_rodajas|PAVO EN SU JUGO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Nada se bota! Lo que sobró de la cena de Navidad, hoy es *almuerzo*.",
+   "voz": "¡Nada se bota! Lo que sobró de la cena de Navidad, hoy es almuerzo.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:aeropuerto|NADA SE BOTA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Cuál es el *secreto*?",
+   "voz": "Chef, ya no aguanto. ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "El toque del gran chef: una *chalaquita de mango verde* para coronar el plato.",
+   "voz": "El toque del chef Gastón Acurio: una chalaquita de mango verde, para coronar el plato.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "pantalla": "foto:mango_verde|EL TOQUE DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL TOQUE DEL GRAN CHEF",
+    "valor": "CHALAQUITA DE MANGO",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "*Medio* mango picado, cebolla roja, ají limo, culantro, sal y el jugo de *cuatro* limones.",
+   "voz": "Medio mango picado, cebolla roja, ají limo, culantro, sal, y el jugo de cuatro limones.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "pantalla": "fotos:mango_verde,limon|½ MANGO VERDE|JUGO DE 4 LIMONES"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Pasajeros del aeropuerto, *abordamos* a la mesa!",
+   "voz": "¡Pasajeros del aeropuerto, abordamos a la mesa!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "wave"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:aeropuerto_3|¡A LA MESA!"
+  }
+ ]
+}
