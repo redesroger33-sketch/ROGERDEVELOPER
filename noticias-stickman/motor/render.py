@@ -2160,6 +2160,22 @@ def synth_audio(ep, timeline, total, path):
         out *= np.minimum(1, np.linspace(3, 0, m))
         add(np.diff(np.concatenate([[0], out])), at, 0.5)
 
+    def hervor(at, dur=2.0):
+        # olla hirviendo: burbujas (chirridos cortos ascendentes) sobre un rumor grave
+        m = int(dur * SR)
+        r = np.random.default_rng(23)
+        rum = np.convolve(r.standard_normal(m), np.ones(200) / 200, mode="same") * 2.5
+        env = np.minimum(1, np.arange(m) / (0.15 * SR)) * np.minimum(1, (m - np.arange(m)) / (0.4 * SR))
+        out = rum * 0.25 * env
+        for _ in range(int(dur * 14)):
+            i0 = r.integers(0, max(1, m - 3000))
+            L = int(r.uniform(900, 2600))
+            x = np.arange(L) / SR
+            f0 = r.uniform(250, 600)
+            f = f0 * (1 + 2.5 * x / x[-1])
+            out[i0:i0 + L] += np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 40) * r.uniform(0.3, 0.8)
+        add(out, at, 0.35)
+
     # --- sonidos de gancho (Cocina): sartén, cuchillo, golpe, redoble, "uau" ---
     def chisporroteo(at, dur=2.0):
         # sartén chisporroteando: crepitar de chispas + siseo de aceite
@@ -2245,6 +2261,11 @@ def synth_audio(ep, timeline, total, path):
                 redoble(a + 0.05, min(1.6, b - a))
             if snd == "uau":
                 uau(a + 0.1)
+            if snd == "hervor":
+                hervor(a + 0.05, min(2.5, b - a))
+            if snd == "campanita":
+                add(ding(2093), a + 0.1, 0.22)
+                add(ding(2637), a + 0.28, 0.18)
         for f in sc.get("fx", []):
             if f.startswith("plop"):
                 add(boing(), a + 0.05, 0.4)

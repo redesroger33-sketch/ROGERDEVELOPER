@@ -1,0 +1,416 @@
+{
+ "id": "2026-12-27-quinua-arabe",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-27_quinua_arabe.mp4",
+ "fecha": "27 DIC 2026",
+ "seccion": "MITO O VERDAD",
+ "titular": [
+  "QUINUA ÁRABE:",
+  "¿UNA BEBIDA EN LA QUINUA?"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:quinua_ensalada_2|¿MITO O VERDAD?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "El gran chef le echa una *bebida* a su quinua. ¿*Mito* o *verdad*?",
+   "voz": "El chef Gastón Acurio le echa una bebida a su quinua. ¿Mito o verdad?",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:quinua_ensalada_2|¿MITO O VERDAD?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que la respuesta viene al último!",
+   "voz": "¡Quédate hasta el final, que la respuesta viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "MITO O VERDAD",
+    "valor": "¿UNA BEBIDA EN LA QUINUA?",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, para aprovechar el jugo del asado: ¡*quinua árabe*!",
+   "voz": "¡Hola, cocineros! Hoy, para aprovechar el jugo del asado: ¡quinua árabe!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:quinua_cocida|QUINUA ÁRABE"
+  },
+  {
+   "quien": "beto",
+   "texto": "Yo digo que es *mito*. ¡A la quinua solo le cae *agua*!",
+   "voz": "Yo digo que es mito. ¡A la quinua solo le cae agua!",
+   "expr": {
+    "beto": "happy",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3,
+   "tarjeta": {
+    "label": "BETO DICE",
+    "valor": "MITO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *media taza* de cebolla roja cortada fina y *dos cucharadas* de ajo molido.",
+   "voz": "Los insumos: media taza de cebolla roja cortada fina, y dos cucharadas de ajo molido.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:cebolla_roja_0,ajo_0|½ TAZA CEBOLLA ROJA|2 CDAS AJO"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Un cuarto* de taza de pimiento picado y *tres tazas* de quinua *ya cocida*.",
+   "voz": "Un cuarto de taza de pimiento picado, y tres tazas de quinua ya cocida.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:pimiento_zanahoria,quinua_cocida|¼ TAZA PIMIENTO|3 TAZAS QUINUA",
+   "tarjeta": {
+    "label": "LA QUINUA",
+    "valor": "YA COCIDA",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Dos cucharadas* de pasas rubias y *dos* de pecanas.",
+   "voz": "Dos cucharadas de pasas rubias, y dos de pecanas.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "foto:pecanas|2 CDAS PASAS + 2 CDAS PECANAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Un cuarto* de taza de jugo de asado, *un cuarto* de caldo de pollo… y *un cuarto* de taza de un ingrediente *sorpresa*.",
+   "voz": "Un cuarto de taza de jugo de asado, un cuarto de caldo de pollo… y un cuarto de taza de un ingrediente sorpresa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "lista:LOS LÍQUIDOS|¼ TAZA JUGO DE ASADO|¼ TAZA CALDO DE POLLO|¼ TAZA DE… ¿?",
+   "sonido": [
+    "redoble"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y para decorar: cabello de ángel *frito*. Sal, pimienta, comino y pimienta de chapa.",
+   "voz": "Y para decorar: cabello de ángel frito. Sal, pimienta, comino, y pimienta de chapa.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "foto:cabello_angel|CABELLO DE ÁNGEL FRITO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y el jugo del asado de las fiestas vuelve a la mesa! Aquí *nada se bota*.",
+   "voz": "¡Y el jugo del asado de las fiestas vuelve a la mesa! Aquí nada se bota.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:asado_pure|NADA SE BOTA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: el aderezo con la cebolla y el ajo.",
+   "voz": "Paso uno: el aderezo con la cebolla y el ajo.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:cebolla_roja_2|PASO 1: CEBOLLA Y AJO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: el pimiento picado, y que se *dore*.",
+   "voz": "Paso dos: el pimiento picado, y que se dore.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:pimiento_zanahoria|PASO 2: QUE SE DORE",
+   "tarjeta": {
+    "label": "PIMIENTO",
+    "valor": "BIEN DORADO",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: la quinua, las pasas y las pecanas. ¡A *saltear*!",
+   "voz": "Paso tres: la quinua, las pasas y las pecanas. ¡A saltear!",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:quinua_cocida,pecanas|QUINUA|PASAS Y PECANAS",
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso cuatro: el jugo de asado y el caldo de pollo, para que quede *jugosa*.",
+   "voz": "Paso cuatro: el jugo de asado y el caldo de pollo, para que quede jugosa.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:asado_pure|JUGO DEL ASADO"
+  },
+  {
+   "quien": "beto",
+   "texto": "Chef, ¿y el ingrediente sorpresa? ¿Es *agua*? ¡Dime que es agua!",
+   "voz": "Chef, ¿y el ingrediente sorpresa? ¿Es agua? ¡Dime que es agua!",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fuego": true,
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paciencia, Beto. Primero, sazona *bien*: sal, pimienta, comino y pimienta de chapa.",
+   "voz": "Paciencia, Beto. Primero, sazona bien: sal, pimienta, comino, y pimienta de chapa.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "lista:SAZONA BIEN|SAL|PIMIENTA|COMINO|PIMIENTA DE CHAPA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Mito o verdad? ¿Cuál es la *bebida*?",
+   "voz": "Chef, ya no aguanto. ¿Mito o verdad? ¿Cuál es la bebida?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "¿MITO O VERDAD?",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡*Verdad*! El toque del gran chef: un cuarto de taza de *chicha morada*, lista para tomar.",
+   "voz": "¡Verdad! El toque del chef Gastón Acurio: un cuarto de taza de chicha morada, lista para tomar.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:chicha_morada_2|EL TOQUE DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL TOQUE DEL GRAN CHEF",
+    "valor": "¡CHICHA MORADA!",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Va en el paso cuatro, *junto* al jugo de asado y el caldo, para lograr una textura *jugosa*.",
+   "voz": "Va en el paso cuatro, junto al jugo de asado y el caldo, para lograr una textura jugosa.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "pantalla": "foto:chicha_morada|¼ TAZA DE CHICHA MORADA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Sirve y decora con el cabello de ángel frito. ¡Lista!",
+   "voz": "Sirve, y decora con el cabello de ángel frito. ¡Lista!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:quinua_ensalada_2|¡LISTA!"
+  },
+  {
+   "quien": "beto",
+   "texto": "Ok, ok… era *verdad*. ¡Me tomo la chicha y me como la quinua!",
+   "voz": "Ok, ok… era verdad. ¡Me tomo la chicha, y me como la quinua!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "tarjeta": {
+    "label": "RESULTADO",
+    "valor": "¡VERDAD!",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y dime qué plato cocinamos mañana.",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y dime qué plato cocinamos mañana.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:quinua_ensalada_2|¡A LA MESA!"
+  }
+ ]
+}
