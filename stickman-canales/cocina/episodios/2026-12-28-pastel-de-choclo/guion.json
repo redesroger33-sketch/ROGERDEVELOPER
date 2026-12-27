@@ -1,0 +1,416 @@
+{
+ "id": "2026-12-28-pastel-de-choclo",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-28_pastel_de_choclo.mp4",
+ "fecha": "28 DIC 2026",
+ "seccion": "BETO LO ARRUINA, EL CHEF LO RESCATA",
+ "titular": [
+  "PASTEL DE CHOCLO",
+  "CON PAVO"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:pastel_choclo_4|¿SE PUEDE SALVAR?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "beto",
+   "texto": "¡Chef, *arruiné* el pastel de choclo! ¿Se puede salvar?",
+   "voz": "¡Chef, arruiné el pastel de choclo! ¿Se puede salvar?",
+   "expr": {
+    "beto": "surprised",
+    "tito": "surprised",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "pantalla": "foto:pastel_choclo_4|¿SE PUEDE SALVAR?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el truco viene al último!",
+   "voz": "¡Quédate hasta el final, que el truco viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "BETO VS. CHEF",
+    "valor": "¿LO RESCATA?",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy rescatamos a Beto con el pastel de choclo *Panchita*… ¡y con el pavo que sobró!",
+   "voz": "¡Hola, cocineros! Hoy rescatamos a Beto con el pastel de choclo Panchita… ¡y con el pavo que sobró!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:pastel_choclo|PASTEL DE CHOCLO CON PAVO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *una taza* de cebolla picada, que se usa en *dos mitades*, y *una cucharada* de ajo molido.",
+   "voz": "Los insumos: una taza de cebolla picada, que se usa en dos mitades, y una cucharada de ajo molido.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:cebolla_roja_0,ajo_0|1 TAZA CEBOLLA|1 CDA AJO"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Dos* choclos crudos, desgranados y licuados, y *dos cucharadas* de pasta de ají amarillo.",
+   "voz": "Dos choclos crudos, desgranados y licuados, y dos cucharadas de pasta de ají amarillo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:choclo,aji_amarillo_0|2 CHOCLOS LICUADOS|2 CDAS AJÍ AMARILLO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Tres cuartos* de taza de leche, *tres cucharadas* de mantequilla, *un* huevo y *una cucharada* de azúcar.",
+   "voz": "Tres cuartos de taza de leche, tres cucharadas de mantequilla, un huevo, y una cucharada de azúcar.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:vaso_leche,mantequilla,huevos|¾ TAZA LECHE|3 CDAS MANTEQUILLA|1 HUEVO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Para el relleno: retazos de *pavo asado*, *tres cucharadas* de pasas, y sal, pimienta y comino.",
+   "voz": "Para el relleno: retazos de pavo asado, tres cucharadas de pasas, y sal, pimienta y comino.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:pavo_rodajas,pasas|RETAZOS DE PAVO|3 CDAS PASAS",
+   "tarjeta": {
+    "label": "EL RELLENO",
+    "valor": "PAVO + PASAS",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Eso hice, chef! ¿Entonces qué *falló*?",
+   "voz": "¡Eso hice, chef! ¿Entonces qué falló?",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "quien": "tito",
+   "texto": "Vamos paso a paso. Paso uno: aderezo con *media taza* de cebolla, el ajo y el ají amarillo.",
+   "voz": "Vamos paso a paso. Paso uno: aderezo con media taza de cebolla, el ajo y el ají amarillo.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:aji_amarillo_2|PASO 1: ADEREZO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: el choclo licuado, la leche y la mantequilla. Sazona y *reserva*.",
+   "voz": "Paso dos: el choclo licuado, la leche y la mantequilla. Sazona, y reserva.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "fotos:choclo,mantequilla|CHOCLO + LECHE|MANTEQUILLA",
+   "tarjeta": {
+    "label": "PASO 2",
+    "valor": "SAZONA Y RESERVA",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Y ahí mismo, con la olla *hirviendo*, le eché el huevo!",
+   "voz": "¡Y ahí mismo, con la olla hirviendo, le eché el huevo!",
+   "expr": {
+    "beto": "happy",
+    "tito": "surprised",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fuego": true,
+   "pantalla": "foto:huevos|¿EL HUEVO… YA?",
+   "temblor": true,
+   "sonido": [
+    "golpe"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Beto… ¡*ahí* está el problema! Pero tranquilo, que esto *tiene arreglo*.",
+   "voz": "Beto… ¡ahí está el problema! Pero tranquilo, que esto tiene arreglo.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "zoom": true,
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "DETECTADO",
+    "valor": "EL ERROR DE BETO",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso tres: el relleno. Otro aderezo con la *otra media taza* de cebolla.",
+   "voz": "Paso tres: el relleno. Otro aderezo con la otra media taza de cebolla.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:cebolla_roja_2|PASO 3: OTRO ADEREZO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Ahí van el pavo, su *jugo* y las pasas. ¡Nada de lo que sobró se bota!",
+   "voz": "Ahí van el pavo, su jugo y las pasas. ¡Nada de lo que sobró se bota!",
+   "expr": {
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:pavo_rodajas,pasas|PAVO Y SU JUGO|PASAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya dinos. ¿Cuál es el *truco* para que Beto no lo arruine?",
+   "voz": "Chef, ya dinos. ¿Cuál es el truco para que Beto no lo arruine?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "EL TRUCO",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "El truco del gran chef: el huevo va *recién* cuando la mezcla esté *tibia*. Y se bate *bien*.",
+   "voz": "El truco del chef Gastón Acurio: el huevo va recién cuando la mezcla esté tibia. Y se bate bien.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:huevos|EL TRUCO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL TRUCO DEL GRAN CHEF",
+    "valor": "HUEVO CON LA MEZCLA TIBIA",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Así la mezcla queda *pareja*. ¡Rescatado, Beto!",
+   "voz": "Así la mezcla queda pareja. ¡Rescatado, Beto!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "laugh",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "tarjeta": {
+    "label": "RESULTADO",
+    "valor": "¡RESCATADO!",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: el pavo al *fondo* de la fuente, y encima, la mezcla de choclo.",
+   "voz": "Paso cuatro: el pavo al fondo de la fuente, y encima, la mezcla de choclo.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:pastel_choclo_2|PASO 4: PAVO ABAJO, CHOCLO ARRIBA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso cinco: al horno precalentado, de *150 a 160 grados*, unos *45 a 50 minutos*.",
+   "voz": "Paso cinco: al horno precalentado, de ciento cincuenta a ciento sesenta grados, unos cuarenta y cinco a cincuenta minutos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:pastel_choclo_4|150-160 °C · 45-50 MIN",
+   "tarjeta": {
+    "label": "AL HORNO",
+    "valor": "45-50 MINUTOS",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Esta vez me sale *doradito*, chef! Lo prometo.",
+   "voz": "¡Esta vez me sale doradito, chef! Lo prometo.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "pantalla": "foto:pastel_choclo|¡DORADITO!"
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y cuéntame: ¿cuál fue tu peor error en la cocina?",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y cuéntame: ¿cuál fue tu peor error en la cocina?",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:pastel_choclo_4|¡A LA MESA!"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"canal":"cocina","banda":"SECRETOS DE UN CHEF PERUANO","titulo":["¿SE PUEDE","SALVAR?"],"programa":["COCINA","STICKMAN"],
+ "fondo1":"FFF1DC","fondo2":"FFD7A8","locutor":"tito","elenco":["rosita","tito","beto"],"foto":"pastel_choclo_4","marco":"E63946",
+ "estados":{"rosita":{"pose":"up","expr":"surprised"},"tito":{"pose":"rest","expr":"happy"},"beto":{"pose":"up","expr":"surprised"}},
+ "fx":["stars:tito"],"sello":{"texto":"PASTEL DE CHOCLO","size":38,"x":880,"y":800},"franja":"EL TRUCO DEL GRAN CHEF"}
