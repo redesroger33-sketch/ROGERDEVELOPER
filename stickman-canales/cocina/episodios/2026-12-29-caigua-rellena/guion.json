@@ -1,0 +1,440 @@
+{
+ "id": "2026-12-29-caigua-rellena",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-29_caigua_rellena.mp4",
+ "fecha": "29 DIC 2026",
+ "seccion": "DETECTIVE DEL SABOR",
+ "titular": [
+  "CAIGUA RELLENA:",
+  "¿QUÉ LE ECHABA LA ABUELA?"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:caigua_rellena_3|¿QUÉ LE ECHABA LA ABUELA?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "rosita",
+   "texto": "¿Qué le echaba la *abuela* del gran chef a esta salsa? ¡Caso abierto!",
+   "voz": "¿Qué le echaba la abuela del chef Gastón Acurio a esta salsa? ¡Caso abierto!",
+   "expr": {
+    "rosita": "think",
+    "tito": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:caigua_rellena_3|¿QUÉ LE ECHABA LA ABUELA?",
+   "sonido": [
+    "cuchillo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "DETECTIVE DEL SABOR",
+    "valor": "CASO: LA SALSA",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy: *caigua rellena*, como las de la infancia del gran chef.",
+   "voz": "¡Hola, cocineros! Hoy: caigua rellena, como las de la infancia del chef.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:caigua_rellena_2|CAIGUA RELLENA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Como dice el gran chef: las de la abuela, con *sabiduría*, y las de mamá, con *amor*.",
+   "voz": "Como dice el chef: las de la abuela, con sabiduría, y las de mamá, con amor.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:caigua_rellena|CON SABIDURÍA Y CON AMOR",
+   "tarjeta": {
+    "label": "LA RECETA DE",
+    "valor": "LA ABUELA Y MAMÁ",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "Yo ya tengo sospechoso: ¡la abuela le echaba *gaseosa*!",
+   "voz": "Yo ya tengo sospechoso: ¡la abuela le echaba gaseosa!",
+   "expr": {
+    "beto": "happy",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3,
+   "tarjeta": {
+    "label": "SOSPECHOSO DE BETO",
+    "valor": "¿GASEOSA?",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Primero, las pistas. Los insumos: *ocho* caiguas y *medio kilo* de carne de res picada.",
+   "voz": "Primero, las pistas. Los insumos: ocho caiguas, y medio kilo de carne de res picada.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:caigua,carne_molida|8 CAIGUAS|½ KG CARNE DE RES"
+  },
+  {
+   "quien": "tito",
+   "texto": "Para el aderezo: *mucha* cebolla, *poco* ajo y *poco* ají panca licuado.",
+   "voz": "Para el aderezo: mucha cebolla, poco ajo, y poco ají panca licuado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:cebolla_roja_0,ajo_0,aji_panca|MUCHA CEBOLLA|POCO AJO|POCO AJÍ PANCA",
+   "tarjeta": {
+    "label": "LA REGLA",
+    "valor": "MUCHA CEBOLLA, POCO AJO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y para el relleno: maní, pasas, huevo duro y aceitunas. Sal, pimienta y comino.",
+   "voz": "Y para el relleno: maní, pasas, huevo duro y aceitunas. Sal, pimienta y comino.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:mani,pasas,huevo_duro,aceitunas|MANÍ|PASAS|HUEVO|ACEITUNA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: las caiguas en agua con sal *unos minutos*… ¡y a enfriarlas *rápido* en agua con hielo!",
+   "voz": "Paso uno: las caiguas en agua con sal unos minutos… ¡y a enfriarlas rápido en agua con hielo!",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:caigua|PASO 1: AGUA CON SAL → HIELO",
+   "tarjeta": {
+    "label": "PISTA 1",
+    "valor": "FRÍO RÁPIDO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Hielo? ¡Yo pensé que era para mi *gaseosa*, chef!",
+   "voz": "¿Hielo? ¡Yo pensé que era para mi gaseosa, chef!",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: el aderezo, *lentamente*: mucha cebolla, poco ajo, poco ají panca.",
+   "voz": "Paso dos: el aderezo, lentamente: mucha cebolla, poco ajo, poco ají panca.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:aji_panca|PASO 2: ADEREZO LENTO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Ahí va la carne picada a guisar, y *al final*, su punto de maní.",
+   "voz": "Ahí va la carne picada a guisar, y al final, su punto de maní.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:carne_molida,mani|CARNE GUISADA|PUNTO DE MANÍ",
+   "tarjeta": {
+    "label": "PISTA 2",
+    "valor": "EL MANÍ, AL FINAL",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Ajá! ¿El secreto es el *maní*? ¡Caso cerrado!",
+   "voz": "¡Ajá! ¿El secreto es el maní? ¡Caso cerrado!",
+   "expr": {
+    "beto": "happy",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fuego": true,
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "No tan rápido, detective. Sazona con sal, pimienta y comino.",
+   "voz": "No tan rápido, detective. Sazona con sal, pimienta y comino.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "fuego": true,
+   "pantalla": "lista:SAZONA|SAL|PIMIENTA|COMINO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso tres: rellena las caiguas con el guiso, las pasas, el huevo y la aceituna.",
+   "voz": "Paso tres: rellena las caiguas con el guiso, las pasas, el huevo y la aceituna.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:caigua_rellena_2|PASO 3: A RELLENAR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: a la olla, con *más relleno* y *mucho jugo*. Unos *quince minutos* a fuego bajo.",
+   "voz": "Paso cuatro: a la olla, con más relleno y mucho jugo. Unos quince minutos a fuego bajo.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:caigua_rellena_3|15 MIN · FUEGO BAJO",
+   "tarjeta": {
+    "label": "PASO 4",
+    "valor": "15 MIN A FUEGO BAJO",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ya no aguanto. ¿Qué le echaba la *abuela* a la salsa?",
+   "voz": "Chef, ya no aguanto. ¿Qué le echaba la abuela a la salsa?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "¡EL CULPABLE!",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: su abuela le echaba un chorrito *corto* de *leche evaporada*.",
+   "voz": "El secreto del chef Gastón Acurio: su abuela le echaba un chorrito corto de leche evaporada.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:leche_evaporada|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "¡LECHE EVAPORADA!",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Una movidita, un hervor… ¡y la salsa queda *lista*!",
+   "voz": "Una movidita, un hervor… ¡y la salsa queda lista!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:caigua_rellena_3|UNA MOVIDITA, UN HERVOR"
+  },
+  {
+   "quien": "tito",
+   "texto": "Sírvela con arroz, con papa, o con un pepián de choclo tierno.",
+   "voz": "Sírvela con arroz, con papa, o con un pepián de choclo tierno.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:caigua_rellena|¡A SERVIR!"
+  },
+  {
+   "quien": "beto",
+   "texto": "Ok… ni gaseosa ni maní. ¡*Caso cerrado* por la abuela!",
+   "voz": "Ok… ni gaseosa ni maní. ¡Caso cerrado por la abuela!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "tarjeta": {
+    "label": "CASO CERRADO",
+    "valor": "LECHE EVAPORADA",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y cuéntame: ¿qué secreto tiene *tu* abuela? ¡Te leo en los comentarios!",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y cuéntame: ¿qué secreto tiene tu abuela? ¡Te leo en los comentarios!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:caigua_rellena_3|¡A LA MESA!"
+  }
+ ]
+}
