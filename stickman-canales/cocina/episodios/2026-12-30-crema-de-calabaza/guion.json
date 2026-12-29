@@ -1,0 +1,433 @@
+{
+ "id": "2026-12-30-crema-de-calabaza",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-30_crema_de_calabaza.mp4",
+ "fecha": "30 DIC 2026",
+ "seccion": "DUELO: CASERO VS. RESTAURANTE",
+ "titular": [
+  "CREMA DE CALABAZA:",
+  "¿CON CURRY?"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:crema_calabaza_2|¿CREMA PERUANA CON CURRY?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Una crema *peruana* con *curry*? ¡Duelo: Beto contra el gran chef!",
+   "voz": "¿Una crema peruana con curry? ¡Duelo: Beto contra el chef Gastón Acurio!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:crema_calabaza_2|¿CREMA PERUANA CON CURRY?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "DUELO",
+    "valor": "CASERO VS. RESTAURANTE",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, para cerrar el año calientitos: ¡*crema de calabaza*!",
+   "voz": "¡Hola, cocineros! Hoy, para cerrar el año calientitos: ¡crema de calabaza!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:crema_calabaza|CREMA DE CALABAZA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Es una receta del gran chef para las fiestas: insumos *peruanos* con un toque que viaja desde *muy lejos*.",
+   "voz": "Es una receta del chef para las fiestas: insumos peruanos con un toque que viaja desde muy lejos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:crema_calabaza_2|RECETA DE FIESTAS",
+   "tarjeta": {
+    "label": "PISTA",
+    "valor": "UN TOQUE DE MUY LEJOS",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "Mi versión casera: calabaza, *agua* y sal. ¡Lista en *cinco minutos*!",
+   "voz": "Mi versión casera: calabaza, agua y sal. ¡Lista en cinco minutos!",
+   "expr": {
+    "beto": "happy",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3,
+   "tarjeta": {
+    "label": "ESQUINA DE BETO",
+    "valor": "AGUA Y SAL",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Y en la esquina del gran chef, los insumos: *una* calabaza grande, sin semillas.",
+   "voz": "Y en la esquina del gran chef, los insumos: una calabaza grande, sin semillas.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:zapallo|1 CALABAZA GRANDE"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Una taza* de cebolla roja picada fina y *dos cucharadas* de ajo molido.",
+   "voz": "Una taza de cebolla roja picada fina, y dos cucharadas de ajo molido.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:cebolla_roja_0,ajo_0|1 TAZA CEBOLLA ROJA|2 CDAS AJO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Una taza* de ají amarillo licuado y *dos* ramitas de huacatay.",
+   "voz": "Una taza de ají amarillo licuado, y dos ramitas de huacatay.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:aji_amarillo_0,huacatay|1 TAZA AJÍ AMARILLO|2 RAMITAS HUACATAY",
+   "tarjeta": {
+    "label": "SABOR",
+    "valor": "100% PERUANO",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "*Seis cucharadas* de mantequilla, *una taza* de leche evaporada… y crutones de pan.",
+   "voz": "Seis cucharadas de mantequilla, una taza de leche evaporada… y crutones de pan.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:mantequilla,leche_evaporada,crutones|6 CDAS MANTEQUILLA|1 TAZA LECHE EVAP.|CRUTONES"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Seis cucharadas de mantequilla! Chef, ya me ganaste en *cariño*.",
+   "voz": "¡Seis cucharadas de mantequilla! Chef, ya me ganaste en cariño.",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: corta la calabaza y retira las semillas.",
+   "voz": "Paso uno: corta la calabaza y retira las semillas.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "sonido": [
+    "cuchillo"
+   ],
+   "pantalla": "foto:zapallo_macre|PASO 1: SIN SEMILLAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: el aderezo con el ajo y la cebolla roja picadita. ¡Sin apuro, que ahí empieza el sabor!",
+   "voz": "Paso dos: el aderezo con el ajo y la cebolla roja picadita. ¡Sin apuro, que ahí empieza el sabor!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:cebolla_roja_2|PASO 2: ADEREZO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: *una* ramita de huacatay y el ají amarillo licuado.",
+   "voz": "Paso tres: una ramita de huacatay, y el ají amarillo licuado.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:huacatay,aji_amarillo_2|1 RAMITA HUACATAY|AJÍ AMARILLO",
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "SOLO 1 RAMITA AQUÍ",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Ahora la mantequilla y la calabaza. Cocina hasta que esté *tierna*.",
+   "voz": "Ahora la mantequilla y la calabaza. Cocina hasta que esté tierna.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:crema_calabaza_prep|HASTA QUE ESTÉ TIERNA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: tritura todo, agrega la leche evaporada y hierve hasta que *espese*.",
+   "voz": "Paso cuatro: tritura todo, agrega la leche evaporada, y hierve hasta que espese.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:leche_evaporada|PASO 4: TRITURA Y ESPESA",
+   "tarjeta": {
+    "label": "PASO 4",
+    "valor": "HASTA QUE ESPESE",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "Ok, la tuya ya está *cremosita*… pero la mía es más rápida.",
+   "voz": "Ok, la tuya ya está cremosita… pero la mía es más rápida.",
+   "expr": {
+    "beto": "shrug",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fuego": true,
+   "pantalla": "foto:crema_calabaza_prep|¿EMPATE?"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ¡el duelo no se define! ¿Cuál es el *secreto*?",
+   "voz": "Chef, ¡el duelo no se define! ¿Cuál es el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "EL SECRETO",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: al final, *curry* en polvo y *otra* ramita de huacatay.",
+   "voz": "El secreto del chef Gastón Acurio: al final, curry en polvo, y otra ramita de huacatay.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:huacatay|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "CURRY + HUACATAY",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Una última hervida, y a servir con los crutones *encima*.",
+   "voz": "Una última hervida, y a servir con los crutones encima.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:crema_calabaza|CON CRUTONES ENCIMA"
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Lista! Calientita para la última semana del año, y para recibir el Año Nuevo en familia.",
+   "voz": "¡Lista! Calientita para la última semana del año, y para recibir el Año Nuevo en familia.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:crema_calabaza_2|¡LISTA!"
+  },
+  {
+   "quien": "beto",
+   "texto": "Ok, ok… *gana el chef*. ¡Pero el próximo duelo es mío!",
+   "voz": "Ok, ok… gana el chef. ¡Pero el próximo duelo es mío!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "tarjeta": {
+    "label": "GANADOR",
+    "valor": "EL GRAN CHEF",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y cuéntame: ¿*casera* o de *restaurante*? ¡Te leo!",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y cuéntame: ¿casera o de restaurante? ¡Te leo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:crema_calabaza_2|¡A LA MESA!"
+  }
+ ]
+}
