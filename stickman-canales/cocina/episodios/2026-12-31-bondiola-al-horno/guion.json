@@ -1,0 +1,441 @@
+{
+ "id": "2026-12-31-bondiola-al-horno",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2026-12-31_bondiola_al_horno.mp4",
+ "fecha": "31 DIC 2026",
+ "seccion": "RETO CONTRA EL RELOJ",
+ "titular": [
+  "BONDIOLA AL HORNO",
+  "PARA AÑO NUEVO"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:bondiola_2|¿LLEGAS A LA MEDIANOCHE?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿Llegas con esta *bondiola* a la medianoche? ¡Reto contra el *reloj* de Año Nuevo!",
+   "voz": "¿Llegas con esta bondiola a la medianoche? ¡Reto contra el reloj de Año Nuevo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:bondiola_2|¿LLEGAS A LA MEDIANOCHE?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "RETO",
+    "valor": "CONTRA EL RELOJ",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy, la estrella del 31: ¡*bondiola al horno* del gran chef!",
+   "voz": "¡Hola, cocineros! Hoy, la estrella del 31: ¡bondiola al horno del chef Gastón Acurio!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:bondiola_3|BONDIOLA AL HORNO"
+  },
+  {
+   "quien": "beto",
+   "texto": "Fácil: la meto al horno a las *once y media* y listo.",
+   "voz": "Fácil: la meto al horno a las once y media, y listo.",
+   "expr": {
+    "beto": "happy",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3,
+   "tarjeta": {
+    "label": "PLAN DE BETO",
+    "valor": "11:30 P. M.",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Ay, Beto… La receta original es para una bondiola de *cuatro kilos*. ¡Para toda la familia!",
+   "voz": "Ay, Beto… La receta original es para una bondiola de cuatro kilos. ¡Para toda la familia!",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:bondiola|4 KG DE BONDIOLA",
+   "tarjeta": {
+    "label": "PARA 4 PERSONAS",
+    "valor": "1,5 KG Y ⅓ DEL ADOBO",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para el adobo: *un cuarto* de taza de limón, *dos cucharadas* de ajo y *dos* ramas de romero.",
+   "voz": "Para el adobo: un cuarto de taza de limón, dos cucharadas de ajo, y dos ramas de romero.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:limon,ajo_0,romero|¼ TAZA LIMÓN|2 CDAS AJO|2 RAMAS ROMERO"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Media taza* de vino blanco, *dos cucharadas* de mostaza y *un cuarto* de taza de ron.",
+   "voz": "Media taza de vino blanco, dos cucharadas de mostaza, y un cuarto de taza de ron.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:vino_blanco,mostaza|½ TAZA VINO BLANCO|2 CDAS MOSTAZA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Un cuarto* de taza de miel, *media taza* de ají panca licuado, sal y pimienta.",
+   "voz": "Un cuarto de taza de miel, media taza de ají panca licuado, sal y pimienta.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "foto:aji_panca|½ TAZA AJÍ PANCA",
+   "tarjeta": {
+    "label": "Y TAMBIÉN",
+    "valor": "¼ TAZA DE MIEL",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y un ingrediente *misterioso* que guardamos para el final.",
+   "voz": "Y un ingrediente misterioso, que guardamos para el final.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "pantalla": "lista:¿EL MISTERIO?|¿?"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso uno: sazona la carne con sal, pimienta, romero y ajo.",
+   "voz": "Paso uno: sazona la carne con sal, pimienta, romero y ajo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:romero|PASO 1: SAZONA",
+   "tarjeta": {
+    "label": "RELOJ",
+    "valor": "¡EMPIEZA!",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: mezcla el resto en un bowl y *embadurna* bien la bondiola.",
+   "voz": "Paso dos: mezcla el resto en un bowl, y embadurna bien la bondiola.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:aji_panca,mostaza|AJÍ PANCA|MOSTAZA"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y ya va al horno? ¡Rápido, que se viene el *Año Nuevo*!",
+   "voz": "¿Y ya va al horno? ¡Rápido, que se viene el Año Nuevo!",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡No! Primero, *dos horas* de reposo. Por eso Beto no llega a las doce.",
+   "voz": "¡No! Primero, dos horas de reposo. Por eso Beto no llega a las doce.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "zoom": true,
+   "pantalla": "foto:cronometro|2 HORAS DE REPOSO",
+   "tarjeta": {
+    "label": "RELOJ",
+    "valor": "+2 HORAS",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso tres: al horno, de *170 a 180 grados*, por *dos a tres horas*.",
+   "voz": "Paso tres: al horno, de ciento setenta a ciento ochenta grados, por dos a tres horas.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:bondiola_3|170-180 °C · 2-3 HORAS",
+   "tarjeta": {
+    "label": "RELOJ",
+    "valor": "+3 HORAS",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Y mientras, *rocíala* con su jugo una y otra vez, para que glasee.",
+   "voz": "Y mientras, rocíala con su jugo una y otra vez, para que glasee.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:bondiola_2|RÓCIALA CON SU JUGO"
+  },
+  {
+   "quien": "beto",
+   "texto": "O sea, chef: ¡empiezo a la hora del *almuerzo*!",
+   "voz": "O sea, chef: ¡empiezo a la hora del almuerzo!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "tarjeta": {
+    "label": "NUEVO PLAN",
+    "valor": "DESDE EL ALMUERZO",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ¿y el ingrediente *misterioso*? ¡Que se acaba el año!",
+   "voz": "Chef, ¿y el ingrediente misterioso? ¡Que se acaba el año!",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "EL SECRETO",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: el jugo de la bandeja con *mermelada de naranja*. Hierve hasta que espese.",
+   "voz": "El secreto del chef: el jugo de la bandeja con mermelada de naranja. Hierve hasta que espese.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "fuego": true,
+   "pantalla": "foto:mermelada_naranja|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "¡MERMELADA DE NARANJA!",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Y esa salsa *brillante* va encima de la bondiola!",
+   "voz": "¡Y esa salsa brillante va encima de la bondiola!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:mermelada_naranja_2|SALSA BRILLANTE"
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Lista para las doce! Y si prefieres, también va con chuletas o lomo de cerdo.",
+   "voz": "¡Lista para las doce! Y si prefieres, también va con chuletas o lomo de cerdo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:bondiola_rodajas|¡LISTA PARA LAS 12!"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Reto cumplido! Esta vez sí *llego* a la medianoche.",
+   "voz": "¡Reto cumplido! Esta vez sí llego a la medianoche.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:beto"
+   ],
+   "sonido": [
+    "aplausos"
+   ],
+   "tarjeta": {
+    "label": "RETO",
+    "valor": "¡CUMPLIDO!",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Feliz Año Nuevo, cocineros! Like, suscríbete y cuéntame: ¿qué no falta en tu mesa del 31?",
+   "voz": "¡Feliz Año Nuevo, cocineros! Like, suscríbete, y cuéntame: ¿qué no falta en tu mesa del treinta y uno?",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:bondiola_2|¡FELIZ AÑO NUEVO!"
+  }
+ ]
+}
