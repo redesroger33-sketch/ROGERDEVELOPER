@@ -1,0 +1,428 @@
+{
+ "id": "2027-01-01-caldo-de-gallina",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2027-01-01_caldo_de_gallina.mp4",
+ "fecha": "1 ENE 2027",
+ "seccion": "LA SUEGRA ES JURADO",
+ "titular": [
+  "CALDO DE GALLINA",
+  "CON WANTANES"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:caldo_gallina_2|¿LO APRUEBA LA SUEGRA?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "beto",
+   "texto": "¡Mi *suegra* es jurado de este caldo! Si no le gusta… ¡no paso el *Año Nuevo*!",
+   "voz": "¡Mi suegra es jurado de este caldo! Si no le gusta… ¡no paso el Año Nuevo!",
+   "expr": {
+    "beto": "surprised",
+    "tito": "surprised",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "pantalla": "foto:caldo_gallina_2|¿LO APRUEBA LA SUEGRA?",
+   "sonido": [
+    "cuchillo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "JURADO",
+    "valor": "LA SUEGRA DE BETO",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Feliz año, *cocineros!* Para el 1 de enero: ¡*caldo de gallina* al estilo del gran chef!",
+   "voz": "¡Feliz año, cocineros! Para el primero de enero: ¡caldo de gallina al estilo del chef Gastón Acurio!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:caldo_gallina|CALDO DE GALLINA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "La receta rinde de *seis a ocho* platos. Para *cuatro*, usamos *la mitad*.",
+   "voz": "La receta rinde de seis a ocho platos. Para cuatro, usamos la mitad.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:caldo_gallina_3|PARA 4: MEDIA RECETA",
+   "tarjeta": {
+    "label": "RINDE",
+    "valor": "6-8 PLATOS",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Los insumos: *media* gallina, *media taza* de poro picado y *media taza* de zapallo macre en cubos.",
+   "voz": "Los insumos: media gallina, media taza de poro picado, y media taza de zapallo macre en cubos.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:caldo_gallina_2,zapallo_macre|½ GALLINA|½ TAZA ZAPALLO MACRE"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Dos* papas amarillas en cubos, *un cuarto* de kilo de espagueti y *media taza* de cebolla china.",
+   "voz": "Dos papas amarillas en cubos, un cuarto de kilo de espagueti, y media taza de cebolla china.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:fideos,cebolla_china|¼ KG ESPAGUETI|½ TAZA CEBOLLA CHINA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Y para algo *especial*: kion, aceite de ajonjolí, sal, azúcar… y hojas de wantán.",
+   "voz": "Y para algo especial: kion, aceite de ajonjolí, sal, azúcar… y hojas de wantán.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:kion,aceite_ajonjoli,wantan_hojas|KION|AJONJOLÍ|HOJAS DE WANTÁN",
+   "tarjeta": {
+    "label": "PISTA",
+    "valor": "¿WANTÁN EN EL CALDO?",
+    "delay": 2.6
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Wantán? ¡Mi suegra va a decir que esto es *chifa*!",
+   "voz": "¿Wantán? ¡Mi suegra va a decir que esto es chifa!",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: separa *toda* la carne de la gallina de los huesos. ¡La carne, guárdala!",
+   "voz": "Paso uno: separa toda la carne de la gallina de los huesos. ¡La carne, guárdala!",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "sonido": [
+    "cuchillo"
+   ],
+   "pantalla": "foto:caldo_gallina_2|PASO 1: CARNE APARTE",
+   "tarjeta": {
+    "label": "OJO",
+    "valor": "GUARDA LA CARNE",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: a la olla, los huesos con el apio y el zapallo, y *un litro* de agua.",
+   "voz": "Paso dos: a la olla, los huesos con el apio y el zapallo, y un litro de agua.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "fotos:apio,zapallo_macre|APIO|ZAPALLO"
+  },
+  {
+   "quien": "tito",
+   "texto": "El zapallo le da un gusto *dulce*. Así se forma el *concentrado*.",
+   "voz": "El zapallo le da un gusto dulce. Así se forma el concentrado.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:zapallo_macre|UN GUSTO DULCE"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso tres: a media cocción, las papas. Corrige la sal y *prueba*.",
+   "voz": "Paso tres: a media cocción, las papas. Corrige la sal, y prueba.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:caldo_gallina_3|PASO 3: LAS PAPAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: los fideos, que se cocinan *en el mismo* concentrado.",
+   "voz": "Paso cuatro: los fideos, que se cocinan en el mismo concentrado.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:fideos|PASO 4: LOS FIDEOS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Con razón en Lima lo venden en huariques y chifas, y hasta de *desayuno*!",
+   "voz": "¡Con razón en Lima lo venden en huariques y chifas, y hasta de desayuno!",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "pantalla": "foto:caldo_gallina|HASTA DE DESAYUNO",
+   "tarjeta": {
+    "label": "DATO",
+    "valor": "HUARIQUES Y CHIFAS",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "Chef, mi suegra *ya llegó*. ¡Dime que hay un secreto!",
+   "voz": "Chef, mi suegra ya llegó. ¡Dime que hay un secreto!",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "temblor": true,
+   "sonido": [
+    "golpe"
+   ]
+  },
+  {
+   "quien": "rosita",
+   "texto": "¿Y la carne que guardamos, chef? ¿Para qué es?",
+   "voz": "¿Y la carne que guardamos, chef? ¿Para qué es?",
+   "expr": {
+    "rosita": "think",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "EL SECRETO",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: con esa carne, armamos *wantanes* que van *dentro* del caldo.",
+   "voz": "El secreto del chef: con esa carne, armamos wantanes que van dentro del caldo.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:wantan_armado|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "¡WANTANES DE GALLINA!",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "La carne se mezcla con gotas de ajonjolí, cebolla china, culantro, kion, sal y azúcar.",
+   "voz": "La carne se mezcla con gotas de ajonjolí, cebolla china, culantro, kion, sal y azúcar.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "fotos:aceite_ajonjoli,culantro_1,kion|AJONJOLÍ|CULANTRO|KION"
+  },
+  {
+   "quien": "tito",
+   "texto": "Se arman con las hojas de wantán, y *al caldo*, a cocinarse.",
+   "voz": "Se arman con las hojas de wantán, y al caldo, a cocinarse.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:wantan_sopa|AL CALDO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Sirve con cebollita china, huevo duro, ají limo, limón y canchita serrana.",
+   "voz": "Sirve con cebollita china, huevo duro, ají limo, limón, y canchita serrana.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "fotos:huevo_duro,limon,cancha|HUEVO DURO|LIMÓN|CANCHITA"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡La suegra dice que *aprobado*! ¡Paso el Año Nuevo!",
+   "voz": "¡La suegra dice que aprobado! ¡Paso el Año Nuevo!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "aplausos"
+   ],
+   "tarjeta": {
+    "label": "VEREDICTO",
+    "valor": "¡APROBADO!",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y cuéntame: ¿con qué arrancas tú el año? ¡Te leo en los comentarios!",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y cuéntame: ¿con qué arrancas tú el año? ¡Te leo en los comentarios!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:caldo_gallina_2|¡FELIZ 2027!"
+  }
+ ]
+}

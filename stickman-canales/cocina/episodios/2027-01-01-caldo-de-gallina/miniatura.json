@@ -1,0 +1,4 @@
+{"canal":"cocina","banda":"SECRETOS DE UN CHEF PERUANO","titulo":["¿LO APRUEBA","LA SUEGRA?"],"programa":["COCINA","STICKMAN"],
+ "fondo1":"FFF1DC","fondo2":"FFD7A8","locutor":"tito","elenco":["rosita","tito","beto"],"foto":"caldo_gallina_2","marco":"E63946",
+ "estados":{"rosita":{"pose":"up","expr":"laugh"},"tito":{"pose":"rest","expr":"happy"},"beto":{"pose":"up","expr":"surprised"}},
+ "fx":["stars:tito"],"sello":{"texto":"CALDO DE GALLINA","size":38,"x":880,"y":800},"franja":"EL SECRETO DEL GRAN CHEF"}
