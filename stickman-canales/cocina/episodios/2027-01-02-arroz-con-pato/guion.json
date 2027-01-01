@@ -1,0 +1,422 @@
+{
+ "id": "2027-01-02-arroz-con-pato",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2027-01-02_arroz_con_pato.mp4",
+ "fecha": "2 ENE 2027",
+ "seccion": "VIAJE A LA REGIÓN: CHICLAYO",
+ "titular": [
+  "ARROZ CON PATO",
+  "NORTEÑO"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:arroz_pato|¿POR QUÉ SALE TAN RICO?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "rosita",
+   "texto": "¡Nos vamos a *Chiclayo*! ¿Por qué el arroz con pato norteño sale *tan rico*?",
+   "voz": "¡Nos vamos a Chiclayo! ¿Por qué el arroz con pato norteño sale tan rico?",
+   "expr": {
+    "rosita": "happy",
+    "tito": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:arroz_pato|¿POR QUÉ SALE TAN RICO?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Quédate hasta el *final*, que el secreto viene al último!",
+   "voz": "¡Quédate hasta el final, que el secreto viene al último!",
+   "expr": {
+    "tito": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "VIAJE AL NORTE",
+    "valor": "DESTINO: CHICLAYO",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy: *arroz con pato norteño*, como en el libro del gran chef.",
+   "voz": "¡Hola, cocineros! Hoy: arroz con pato norteño, como en el libro del chef Gastón Acurio.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:chiclayo|RUMBO A CHICLAYO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Yo ya hice maleta! Llevé *arroz*… y un pato de *hule*.",
+   "voz": "¡Yo ya hice maleta! Llevé arroz… y un pato de hule.",
+   "expr": {
+    "beto": "happy",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "quien": "rosita",
+   "texto": "Los insumos: *un* pato criollo en *ocho* presas, sal y unas gotas de aceite.",
+   "voz": "Los insumos: un pato criollo en ocho presas, sal, y unas gotas de aceite.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:arroz_pato_2|1 PATO EN 8 PRESAS",
+   "tarjeta": {
+    "label": "PARA 4",
+    "valor": "2 PRESAS POR PERSONA",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "*Una* cebolla roja picada, *una cucharada* de ajo y *media taza* de ají amarillo licuado.",
+   "voz": "Una cebolla roja picada, una cucharada de ajo, y media taza de ají amarillo licuado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "fotos:cebolla_roja_0,ajo_0,aji_amarillo_0|1 CEBOLLA ROJA|1 CDA AJO|½ TAZA AJÍ AMARILLO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "El toque del norte: *una taza* de loche rallado *con cáscara*, y *media taza* en daditos.",
+   "voz": "El toque del norte: una taza de loche rallado con cáscara, y media taza en daditos.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:loche,loche_picado|1 TAZA LOCHE RALLADO|½ TAZA EN DADITOS",
+   "tarjeta": {
+    "label": "PISTA",
+    "valor": "LOCHE CON CÁSCARA",
+    "delay": 2.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "*Un* pimiento rojo, *un atado* de culantro licuado y *una* botella de cerveza negra.",
+   "voz": "Un pimiento rojo, un atado de culantro licuado, y una botella de cerveza negra.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:pimiento_zanahoria,culantro_1|1 PIMIENTO ROJO|1 ATADO DE CULANTRO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Una taza* de arvejas, *media taza* de ají amarillo en tiras, y *cuatro tazas* de arroz y de agua.",
+   "voz": "Una taza de arvejas, media taza de ají amarillo en tiras, y cuatro tazas de arroz y de agua.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pantalla": "fotos:arvejas,aji_amarillo_2|1 TAZA ARVEJAS|½ TAZA AJÍ EN TIRAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso uno: sazona las presas con sal y dóralas con unas gotas de aceite. ¡Y retíralas!",
+   "voz": "Paso uno: sazona las presas con sal, y dóralas con unas gotas de aceite. ¡Y retíralas!",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:arroz_pato_3|PASO 1: DORA EL PATO"
+  },
+  {
+   "quien": "beto",
+   "texto": "¿Y lavo la olla, chef? Quedó llena de *grasita*…",
+   "voz": "¿Y lavo la olla, chef? Quedó llena de grasita…",
+   "expr": {
+    "beto": "happy",
+    "tito": "surprised",
+    "rosita": "surprised"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fuego": true,
+   "temblor": true,
+   "sonido": [
+    "golpe"
+   ],
+   "tarjeta": {
+    "label": "¡ALTO, BETO!",
+    "valor": "NO LAVES LA OLLA",
+    "delay": 1.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Ni se te ocurra, Beto! Esa olla *no se lava*. Al final te digo por qué.",
+   "voz": "¡Ni se te ocurra, Beto! Esa olla no se lava. Al final te digo por qué.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "zoom": true,
+   "fuego": true,
+   "pantalla": "foto:arroz_pato_3|¡NO SE LAVA!"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso dos: en *esa misma* olla, cebolla *cinco minutos*; luego ajo, ají y loche, *quince*.",
+   "voz": "Paso dos: en esa misma olla, cebolla cinco minutos; luego ajo, ají y loche, quince.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:cebolla_roja_2,loche|CEBOLLA 5 MIN|+ LOCHE 15 MIN"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso tres: pimiento y culantro, un hervor, y la cerveza negra.",
+   "voz": "Paso tres: pimiento y culantro, un hervor, y la cerveza negra.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:culantro_1|PASO 3: EL VERDE",
+   "tarjeta": {
+    "label": "POR ESO",
+    "valor": "SALE VERDE",
+    "delay": 2.0
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso cuatro: las presas, con *cuatro tazas* de agua. Pechugas *quince* minutos; piernas, *diez* más.",
+   "voz": "Paso cuatro: las presas, con cuatro tazas de agua. Pechugas quince minutos; piernas, diez más.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:arroz_pato_2|PECHUGA 15 · PIERNA +10"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cinco: al caldo, arvejas, loche y ají en tiras. Prueba la sal, y el arroz *crudo*.",
+   "voz": "Paso cinco: al caldo, arvejas, loche y ají en tiras. Prueba la sal, y el arroz crudo.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "fotos:arvejas,loche_picado|ARVEJAS|LOCHE"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Fuego fuerte, luego al *mínimo*, y que seque de *doce a quince* minutos.",
+   "voz": "Fuego fuerte, luego al mínimo, y que seque de doce a quince minutos.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "pantalla": "foto:arroz_pato_4|12-15 MIN A FUEGO MÍNIMO",
+   "tarjeta": {
+    "label": "FUEGO",
+    "valor": "AL MÍNIMO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Chef, ¿y por qué *no* se lavaba la olla? ¿Ahí está el *secreto*?",
+   "voz": "Chef, ¿y por qué no se lavaba la olla? ¿Ahí está el secreto?",
+   "expr": {
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "think"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "EL SECRETO",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "El secreto del gran chef: el aderezo se hizo con la *grasa que soltó el pato*. ¡Ahí está el sabor!",
+   "voz": "El secreto del chef: el aderezo se hizo con la grasa que soltó el pato. ¡Ahí está el sabor!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:arroz_pato_3|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "LA GRASA DEL PATO",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "Regresa el pato, apaga, tapa… y mueve con un *trinche*. ¡Listo!",
+   "voz": "Regresa el pato, apaga, tapa… y mueve con un trinche. ¡Listo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:arroz_pato|¡LISTO!"
+  },
+  {
+   "quien": "beto",
+   "texto": "Ok, chef… el pato de hule se queda en la *bañera*.",
+   "voz": "Ok, chef… el pato de hule se queda en la bañera.",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ]
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y cuéntame: ¿a qué región viajamos mañana? ¡Te leo!",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y cuéntame: ¿a qué región viajamos mañana? ¡Te leo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:arroz_pato|¡A LA MESA!"
+  }
+ ]
+}
