@@ -1,0 +1,400 @@
+{
+ "id": "2027-01-03-escabeche-de-pescado",
+ "canal": "cocina",
+ "archivo": "StickmanCocina_2027-01-03_escabeche_de_pescado.mp4",
+ "fecha": "3 ENE 2027",
+ "seccion": "MITO O VERDAD",
+ "titular": [
+  "ESCABECHE DE PESCADO:",
+  "¿UNA HIERBA SECRETA?"
+ ],
+ "locutor": "tito",
+ "elenco": [
+  "rosita",
+  "tito",
+  "beto"
+ ],
+ "programa": [
+  "COCINA",
+  "STICKMAN"
+ ],
+ "pantalla_inicial": "foto:escabeche|¿MITO O VERDAD?",
+ "cierre_sub": "Mañana, otra receta peruana de verdad",
+ "duracion_max": 117.5,
+ "velocidad_voz": {
+  "tito": 1.0,
+  "rosita": 1.0,
+  "beto": 1.0
+ },
+ "escenas": [
+  {
+   "quien": "tito",
+   "texto": "¿El escabeche del gran chef lleva una *hierba* que nadie se imagina? ¿*Mito* o *verdad*?",
+   "voz": "¿El escabeche del chef Gastón Acurio lleva una hierba que nadie se imagina? ¿Mito o verdad?",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:escabeche|¿MITO O VERDAD?",
+   "sonido": [
+    "chisporroteo",
+    "golpe"
+   ],
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "¡Quédate hasta el *final*, que la respuesta viene al último!",
+   "voz": "¡Quédate hasta el final, que la respuesta viene al último!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "uau"
+   ],
+   "tarjeta": {
+    "label": "MITO O VERDAD",
+    "valor": "¿UNA HIERBA SECRETA?",
+    "delay": 1.0
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡Hola, *cocineros!* Hoy: *escabeche de pescado*, del libro del gran chef sobre la cocina de Lima.",
+   "voz": "¡Hola, cocineros! Hoy: escabeche de pescado, del libro del chef Gastón Acurio y Javier Masías sobre la cocina de Lima.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy",
+    "beto": "happy"
+   },
+   "pose": {
+    "rosita": "wave"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:escabeche|ESCABECHE DE PESCADO"
+  },
+  {
+   "quien": "beto",
+   "texto": "Yo digo *mito*. ¡La única hierba del escabeche es la *lechuga* del costado!",
+   "voz": "Yo digo mito. ¡La única hierba del escabeche es la lechuga del costado!",
+   "expr": {
+    "beto": "happy",
+    "rosita": "laugh",
+    "tito": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "zoom": true,
+   "sonido": [
+    "rimshot"
+   ],
+   "pausa": 0.3,
+   "tarjeta": {
+    "label": "BETO DICE",
+    "valor": "MITO",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "La receta ya viene *para cuatro*. Los insumos: *800 gramos* de filete de pescado con piel.",
+   "voz": "La receta ya viene para cuatro. Los insumos: ochocientos gramos de filete de pescado con piel.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "pantalla": "foto:pescado_fresco|800 G DE FILETE CON PIEL",
+   "tarjeta": {
+    "label": "PESCADO",
+    "valor": "CABRILLA, COJINOVA…",
+    "delay": 2.4
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "*Una taza* de harina, *dos tazas* de aceite para freír y *media taza* más para la salsa.",
+   "voz": "Una taza de harina, dos tazas de aceite para freír, y media taza más para la salsa.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "pantalla": "foto:harina|1 TAZA DE HARINA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Una cucharada* de ajo, *dos* de ají mirasol molido y *cuatro* ajíes amarillos molidos.",
+   "voz": "Una cucharada de ajo, dos de ají mirasol molido, y cuatro ajíes amarillos molidos.",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised"
+   },
+   "pantalla": "fotos:ajo_0,aji_mirasol,aji_amarillo_0|1 CDA AJO|2 CDAS MIRASOL|4 AJÍES AMARILLOS"
+  },
+  {
+   "quien": "tito",
+   "texto": "*Dos tazas* de cebollas chalotas en mitades, *medio* tallo de apio y *un cuarto* de taza de caldo de pescado.",
+   "voz": "Dos tazas de cebollas chalotas en mitades, medio tallo de apio, y un cuarto de taza de caldo de pescado.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "fotos:chalota_2,apio|2 TAZAS CHALOTAS|½ TALLO DE APIO"
+  },
+  {
+   "quien": "rosita",
+   "texto": "*Tres cucharadas* de vinagre de vino tinto, sal, pimienta y comino. ¡Y *una* ramita de algo *misterioso*!",
+   "voz": "Tres cucharadas de vinagre de vino tinto, sal, pimienta y comino. ¡Y una ramita de algo misterioso!",
+   "expr": {
+    "rosita": "happy",
+    "beto": "surprised",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "sonido": [
+    "redoble"
+   ],
+   "pantalla": "lista:Y TAMBIÉN|3 CDAS VINAGRE DE VINO TINTO|SAL, PIMIENTA, COMINO|1 RAMITA DE… ¿?"
+  },
+  {
+   "quien": "tito",
+   "texto": "Para servir: *un* ají amarillo en rajas, *un* huevo duro, *cinco* aceitunas negras y *cuatro* hojas de lechuga.",
+   "voz": "Para servir: un ají amarillo en rajas, un huevo duro, cinco aceitunas negras, y cuatro hojas de lechuga.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "happy"
+   },
+   "pantalla": "fotos:huevo_duro,aceitunas,lechuga|1 HUEVO DURO|5 ACEITUNAS|4 HOJAS LECHUGA"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso uno: corta el pescado en porciones de *150 gramos*, sazona con sal y pásalo por harina.",
+   "voz": "Paso uno: corta el pescado en porciones de ciento cincuenta gramos, sazona con sal, y pásalo por harina.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "sonido": [
+    "cuchillo"
+   ],
+   "pantalla": "fotos:pescado_fresco,harina|PORCIONES DE 150 G|A LA HARINA"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso dos: fríelo en las dos tazas de aceite caliente, y *reserva*.",
+   "voz": "Paso dos: fríelo en las dos tazas de aceite caliente, y reserva.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "foto:pescado_frito_2|PASO 2: A FREÍR",
+   "temblor": true
+  },
+  {
+   "quien": "rosita",
+   "texto": "Paso tres: en la media taza de aceite, ajo, mirasol, ají amarillo… la ramita *misteriosa*, el apio y el caldo.",
+   "voz": "Paso tres: en la media taza de aceite, ajo, mirasol, ají amarillo… la ramita misteriosa, el apio y el caldo.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "chisporroteo"
+   ],
+   "pantalla": "fotos:aji_mirasol,aji_amarillo_2|MIRASOL|AJÍ AMARILLO"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cuatro: las chalotas, hasta que estén *tiernas*. Sal, pimienta, comino y el vinagre.",
+   "voz": "Paso cuatro: las chalotas, hasta que estén tiernas. Sal, pimienta, comino, y el vinagre.",
+   "expr": {
+    "tito": "serious",
+    "rosita": "happy"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fuego": true,
+   "sonido": [
+    "hervor"
+   ],
+   "pantalla": "foto:chalota_2|PASO 4: CHALOTAS TIERNAS"
+  },
+  {
+   "quien": "rosita",
+   "texto": "Al final, el ají en rajas. Prueba, rectifica… y *fuera del fuego*.",
+   "voz": "Al final, el ají en rajas. Prueba, rectifica… y fuera del fuego.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy"
+   },
+   "pose": {
+    "rosita": "point"
+   },
+   "fuego": true,
+   "pantalla": "foto:aji_amarillo_2|AJÍ EN RAJAS"
+  },
+  {
+   "quien": "tito",
+   "texto": "Paso cinco: baña el pescado con la salsa y déjalo *reposar veinte minutos*.",
+   "voz": "Paso cinco: baña el pescado con la salsa, y déjalo reposar veinte minutos.",
+   "expr": {
+    "tito": "serious",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "point"
+   },
+   "pantalla": "foto:escabeche|20 MIN DE REPOSO",
+   "tarjeta": {
+    "label": "REPOSO",
+    "valor": "20 MINUTOS",
+    "delay": 1.8
+   }
+  },
+  {
+   "quien": "beto",
+   "texto": "¡Veinte minutos sin saber la respuesta! Chef, ¿*mito* o *verdad*?",
+   "voz": "¡Veinte minutos sin saber la respuesta! Chef, ¿mito o verdad?",
+   "expr": {
+    "beto": "surprised",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "shrug"
+   },
+   "fx": [
+    "ja:rosita"
+   ],
+   "sonido": [
+    "redoble"
+   ],
+   "tarjeta": {
+    "label": "EN 3, 2, 1…",
+    "valor": "¿MITO O VERDAD?",
+    "delay": 1.2
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡*Verdad*! El secreto del gran chef: una ramita de *hierbabuena* en la salsa del escabeche.",
+   "voz": "¡Verdad! El secreto del chef: una ramita de hierbabuena en la salsa del escabeche.",
+   "expr": {
+    "tito": "happy",
+    "rosita": "surprised",
+    "beto": "surprised"
+   },
+   "pose": {
+    "tito": "up"
+   },
+   "fx": [
+    "stars:tito"
+   ],
+   "zoom": true,
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:hierbabuena|EL SECRETO DEL GRAN CHEF",
+   "tarjeta": {
+    "label": "EL SECRETO DEL GRAN CHEF",
+    "valor": "¡HIERBABUENA!",
+    "delay": 1.6
+   }
+  },
+  {
+   "quien": "rosita",
+   "texto": "Para servir: el pescado con sus cebollas, el huevo en cuartos, aceitunas y lechuga.",
+   "voz": "Para servir: el pescado con sus cebollas, el huevo en cuartos, aceitunas, y lechuga.",
+   "expr": {
+    "rosita": "happy",
+    "tito": "happy",
+    "beto": "happy"
+   },
+   "fx": [
+    "confeti:rosita"
+   ],
+   "sonido": [
+    "campanita"
+   ],
+   "pantalla": "foto:escabeche|¡A SERVIR!"
+  },
+  {
+   "quien": "beto",
+   "texto": "Ok… *verdad*. ¡Pero la lechuga también cuenta como hierba!",
+   "voz": "Ok… verdad. ¡Pero la lechuga también cuenta como hierba!",
+   "expr": {
+    "beto": "laugh",
+    "tito": "laugh",
+    "rosita": "laugh"
+   },
+   "pose": {
+    "beto": "up"
+   },
+   "fx": [
+    "ja:tito"
+   ],
+   "sonido": [
+    "rimshot"
+   ],
+   "tarjeta": {
+    "label": "RESULTADO",
+    "valor": "¡VERDAD!",
+    "delay": 0.8
+   }
+  },
+  {
+   "quien": "tito",
+   "texto": "¡A la mesa, cocineros! Like, suscríbete y cuéntame: ¿tú le pones hierbabuena? ¡Te leo!",
+   "voz": "¡A la mesa, cocineros! Like, suscríbete, y cuéntame: ¿tú le pones hierbabuena? ¡Te leo!",
+   "expr": {
+    "tito": "happy",
+    "rosita": "laugh",
+    "beto": "laugh"
+   },
+   "pose": {
+    "rosita": "wave",
+    "beto": "up"
+   },
+   "fx": [
+    "confeti:tito"
+   ],
+   "pantalla": "foto:escabeche|¡A LA MESA!"
+  }
+ ]
+}
